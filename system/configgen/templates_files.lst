@@ -47,6 +47,7 @@
 \system\templates\emulationstation\about.info|\emulationstation\about.info
 \system\templates\emulationstation\arcaderoms.xml|\emulationstation\resources\arcaderoms.xml
 \system\templates\emulationstation\batocera-store.cfg|\emulationstation\batocera-store.cfg
+\system\templates\emulationstation\bezelproject.txt|\emulationstation\.emulationstation\bezelproject.txt
 \system\templates\emulationstation\emulatorLauncher.cfg|\emulationstation\emulatorLauncher.cfg
 \system\templates\emulationstation\kbhotkeysdics.json|\emulationstation\resources\kbhotkeysdics.json
 \system\templates\emulationstation\es_input.cfg|\emulationstation\.emulationstation\es_input.cfg
