@@ -38704,3 +38704,11 @@ msgstr ""
 msgctxt "game_options"
 msgid "Zorro III memory. Useful for Workbench setups and a few demos."
 msgstr ""
+
+msgctxt "game_options"
+msgid "UPDATES AND DLC"
+msgstr ""
+
+msgctxt "game_options"
+msgid "Updates and DLC of the roms\switchupdates folder are enabled. Off: the game starts without them, the choices made in Ryujinx are kept."
+msgstr ""

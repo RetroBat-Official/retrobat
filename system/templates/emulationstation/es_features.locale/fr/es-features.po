@@ -29344,6 +29344,14 @@ msgid "MOIRE"
 msgstr "MOIRÉ"
 
 msgctxt "game_options"
+msgid "UPDATES AND DLC"
+msgstr "MISES À JOUR ET DLC"
+
+msgctxt "game_options"
+msgid "Updates and DLC of the roms\switchupdates folder are enabled. Off: the game starts without them, the choices made in Ryujinx are kept."
+msgstr "Les mises à jour et DLC du dossier roms\switchupdates sont activés. Désactivé : le jeu démarre sans, les choix faits dans Ryujinx sont conservés."
+
+msgctxt "game_options"
 msgid "3D AUDIO (HRTF)"
 msgstr "AUDIO 3D (HRTF)"
 
