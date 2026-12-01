@@ -1,0 +1,314 @@
+# This file is provided with RetroBat
+# Control names of the Keisho games, shown on the generated tattoo (bezel and game center)
+# Generated from the Keisho sources (Gamepad page names, src/osd/gui.cpp) and data/games.xml,
+# Model 2 fighting games corrected from the MAME driver (doa, schamp)
+# A user version of this file can be placed in retrobat\user\inputmapping\keisho_names.yml
+#
+# Containers are named as the Keisho game family (parent set)
+# Keys : button1 to button4, gear_up, gear_down (controller buttons set by keisho.yml),
+#        rt, lt (Keisho pedals on the right / left triggers)
+# Games without a known name (only 'Button n') have no entry and no generated tattoo
+# desert : not listed, Keisho uses its own pad layout for this game
+
+airwlkrs:
+  button1: Punch
+  button2: Kick
+  button3: Guard
+bassdx:
+  button1: Cast
+  button2: Select
+  rt: Accelerator
+  lt: Line Tension
+bel:
+  button1: Trigger
+  button2: Missile
+  rt: Trigger
+  lt: Missile
+daytona:
+  button1: View 1
+  button2: View 2
+  button3: View 3
+  button4: View 4
+  gear_up: Shift Up
+  gear_down: Shift Down
+  rt: Accelerator
+  lt: Brake
+daytona2:
+  button1: VR1 (red)
+  button2: VR2 (blue)
+  button3: VR3 (yellow)
+  button4: VR4 (green)
+  gear_up: Gear Up
+  gear_down: Gear Down
+  rt: Accelerator
+  lt: Brake
+dirtdvls:
+  button1: View
+  gear_up: Gear Up
+  gear_down: Gear Down
+  rt: Accelerator
+  lt: Brake
+doa:
+  button1: Hold
+  button2: Punch
+  button3: Kick
+dynabb:
+  button1: Swing
+  button2: Bunt
+  button3: Run
+  rt: Bat
+dynamcop:
+  button1: Punch
+  button2: Kick
+  button3: Jump
+eca:
+  button1: View
+  gear_up: Gear Up
+  gear_down: Gear Down
+  rt: Accelerator
+  lt: Brake
+fvipers:
+  button1: Punch
+  button2: Kick
+  button3: Guard
+fvipers2:
+  button1: Punch
+  button2: Kick
+  button3: Guard
+  button4: Escape
+gunblade:
+  button1: Trigger
+  button2: Gun Reload
+  rt: Trigger
+  lt: Gun Reload
+harley:
+  button1: Music Select
+  button2: View
+  gear_up: Gear Up
+  gear_down: Gear Down
+  rt: Accelerator
+  lt: Brake
+hotd:
+  button1: Trigger
+  button2: Gun Reload
+  rt: Trigger
+  lt: Gun Reload
+hpyagu98:
+  button1: Swing
+  button2: Bunt
+  button3: Run
+indy500:
+  button1: View 1
+  button2: View 2
+  gear_up: Shift Up
+  gear_down: Shift Down
+  rt: Accelerator
+  lt: Brake
+lamachin:
+  button1: Trigger
+  button2: Gun Reload
+  rt: Trigger
+  lt: Gun Reload
+lastbrnx:
+  button1: Punch
+  button2: Kick
+  button3: Guard
+lemans24:
+  button1: VR1 (red)
+  button2: VR2 (blue)
+  button3: VR3 (yellow)
+  button4: VR4 (green)
+  gear_up: Gear Up
+  gear_down: Gear Down
+  rt: Accelerator
+  lt: Brake
+lostwsga:
+  button1: Trigger
+  button2: Gun Reload
+  rt: Trigger
+  lt: Gun Reload
+magtruck:
+  button1: Pedal
+manxtt:
+  gear_up: Shift Up
+  gear_down: Shift Down
+  rt: Throttle
+  lt: Brake
+motoraid:
+  button1: Punch
+  button2: Kick
+  gear_up: Shift Up
+  gear_down: Shift Down
+  rt: Throttle
+  lt: Brake
+oceanhun:
+  button1: Trigger
+  button2: Gun Reload
+  rt: Trigger
+  lt: Gun Reload
+overrev:
+  button1: View 1
+  button2: View 2
+  gear_up: Shift Up
+  gear_down: Shift Down
+  rt: Accelerator
+  lt: Brake
+pltkids:
+  button1: Shot
+  button2: Bomb
+powsled:
+  gear_up: Cancel Network
+  gear_down: Cancel Error
+  rt: Accelerator
+  lt: Brake
+rchase2:
+  button1: Trigger
+  button2: Gun Reload
+  rt: Trigger
+  lt: Gun Reload
+schamp:
+  button1: Punch
+  button2: Kick
+  button3: Barrier
+scud:
+  button1: VR1 (red)
+  button2: VR2 (blue)
+  button3: VR3 (yellow)
+  button4: VR4 (green)
+  gear_up: Gear Up
+  gear_down: Gear Down
+  rt: Accelerator
+  lt: Brake
+sgt24h:
+  button1: View
+  gear_up: Shift Up
+  gear_down: Shift Down
+  rt: Accelerator
+  lt: Brake
+skichamp:
+  button2: Select 3
+  button3: Select 1
+  button4: Select 2
+  gear_up: Right Pole
+  gear_down: Left Pole
+skytargt:
+  button1: Machine Gun
+  button2: Missile
+  button3: View
+spikeofe:
+  button1: Beat
+  button2: Charge
+  button3: Shift
+  button4: Jump
+spikeout:
+  button1: Beat
+  button2: Charge
+  button3: Shift
+  button4: Jump
+srally2:
+  button1: View
+  button2: Handbrake
+  gear_up: Gear Up
+  gear_down: Gear Down
+  rt: Accelerator
+  lt: Brake
+srallyc:
+  button1: View
+  gear_up: Shift Up
+  gear_down: Shift Down
+  rt: Accelerator
+  lt: Brake
+stcc:
+  gear_up: Shift Up
+  gear_down: Shift Down
+  rt: Accelerator
+  lt: Brake
+swa:
+  button1: Laser
+  button2: Torpedo
+  button3: View
+  rt: Torpedo
+  lt: Laser
+swtrilgy:
+  button1: Event 1
+  button2: Event 2
+  rt: Trigger 1
+  lt: Trigger 2
+vcop:
+  button1: Trigger
+  button2: Gun Reload
+  rt: Trigger
+  lt: Gun Reload
+vcop2:
+  button1: Trigger
+  button2: Gun Reload
+  rt: Trigger
+  lt: Gun Reload
+vf:
+  button1: Punch
+  button2: Kick
+  button3: Guard
+vf2:
+  button1: Punch
+  button2: Kick
+  button3: Guard
+vf3:
+  button1: Punch
+  button2: Kick
+  button3: Guard
+  button4: Escape
+von:
+  button1: Right Lever Down
+  button2: Right Lever Right
+  button3: Right Lever Left
+  button4: Right Lever Up
+  gear_up: Right Dash
+  gear_down: Left Dash
+  rt: Right Shot
+  lt: Left Shot
+von2:
+  button1: Right Lever Down
+  button2: Right Lever Right
+  button3: Right Lever Left
+  button4: Right Lever Up
+  gear_up: Right Dash
+  gear_down: Left Dash
+  rt: Right Shot
+  lt: Left Shot
+vr:
+  button1: View 1
+  button2: View 2
+  button3: View 3
+  button4: View 4
+  gear_up: Shift Up
+  gear_down: Shift Down
+  rt: Accelerator
+  lt: Brake
+vs2:
+  button1: Long Pass
+  button2: Shoot
+  button3: Short Pass
+vs298:
+  button1: Long Pass
+  button2: Shoot
+  button3: Short Pass
+vs2v991:
+  button1: Long Pass
+  button2: Shoot
+  button3: Short Pass
+vstriker:
+  button1: Long Pass
+  button2: Shoot
+  button3: Short Pass
+waverunr:
+  button1: View
+  rt: Throttle
+wingwar:
+  button1: Machine Gun
+  button2: Missile
+  button3: Smoke
+  rt: Throttle forward
+  lt: Throttle back
+zerogun:
+  button1: Shot
+  button2: Bomb

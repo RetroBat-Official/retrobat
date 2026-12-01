@@ -74,7 +74,7 @@ ngp:
 ngpc:
   shader: handheld/lcd-grid-v2-gbc-color
   ares: handheld/lcd-grid-v2-gbc-color
-gw:
+gameandwatch:
   shader: handheld/gameboy
 lynx:
   shaderGL: crt/crt-guest-dr-venom-fast

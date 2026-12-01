@@ -2,10 +2,10 @@
 <game name="bmiidxs" rom="bmiidxs">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON8" tag=":IN0" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON8">
+      <button type="P1_BUTTON8" tag=":IN0" mask="4" defvalue="4" x="30" y="60" color="Blue" function="VEFX">
         <mapping type="standard" name="NONE" />
       </button>
-      <button type="P1_BUTTON9" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_BUTTON9">
+      <button type="P1_BUTTON9" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="Effect">
         <mapping type="standard" name="NONE" />
       </button>
       <button type="P2_TRACKBALL_X" tag=":IN1" mask="255" defvalue="0" x="30" y="60" color="Blue" function="P2_TRACKBALL_X">

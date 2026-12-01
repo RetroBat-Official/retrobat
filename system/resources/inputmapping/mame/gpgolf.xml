@@ -2,7 +2,7 @@
 <game name="gpgolf" rom="gpgolf">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON1" tag=":60" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":60" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Swing">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":60" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -19,7 +19,7 @@
       </button>
     </layout>
     <layout type="modern8" joystickcolor="Black">
-      <button type="P1_BUTTON1" tag=":60" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":60" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Swing">
         <mapping type="standard" name="JOY_west" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":60" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -36,7 +36,7 @@
       </button>
     </layout>
     <layout type="8alternative" joystickcolor="Black">
-      <button type="P1_BUTTON1" tag=":60" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":60" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Swing">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":60" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -53,7 +53,7 @@
       </button>
     </layout>
     <layout type="6alternative" joystickcolor="Black">
-      <button type="P1_BUTTON1" tag=":60" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":60" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Swing">
         <mapping type="standard" name="JOY_west" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":60" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">

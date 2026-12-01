@@ -11,31 +11,31 @@
         <mapping type="standard" name="JOY_l2" />
         <mapping type="increment" name="NONE" />
       </button>
-      <button type="P1_BUTTON7" tag=":8c000" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="P1_BUTTON7">
+      <button type="P1_BUTTON7" tag=":8c000" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="Gear 1">
         <mapping type="standard" name="JOY_rsup" />
       </button>
-      <button type="P1_BUTTON8" tag=":8c000" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="P1_BUTTON8">
+      <button type="P1_BUTTON8" tag=":8c000" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="Gear 2">
         <mapping type="standard" name="JOY_rsdown" />
       </button>
-      <button type="P1_BUTTON9" tag=":8c000" mask="1048576" defvalue="1048576" x="30" y="60" color="Blue" function="P1_BUTTON9">
+      <button type="P1_BUTTON9" tag=":8c000" mask="1048576" defvalue="1048576" x="30" y="60" color="Blue" function="Gear 3">
         <mapping type="standard" name="JOY_rsleft" />
       </button>
-      <button type="P1_BUTTON10" tag=":8c000" mask="2097152" defvalue="2097152" x="30" y="60" color="Blue" function="P1_BUTTON10">
+      <button type="P1_BUTTON10" tag=":8c000" mask="2097152" defvalue="2097152" x="30" y="60" color="Blue" function="Gear 4">
         <mapping type="standard" name="JOY_rsright" />
       </button>
-      <button type="P1_BUTTON3" tag=":8e000" mask="65536" defvalue="65536" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":8e000" mask="65536" defvalue="65536" x="30" y="60" color="Blue" function="Fan">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON4" tag=":8e000" mask="131072" defvalue="131072" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":8e000" mask="131072" defvalue="131072" x="30" y="60" color="Blue" function="Tow Truck">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON5" tag=":8e000" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":8e000" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="Horn">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON2" tag=":8e000" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":8e000" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="Turbo Boost">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON6" tag=":8e000" mask="1048576" defvalue="1048576" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":8e000" mask="1048576" defvalue="1048576" x="30" y="60" color="Blue" function="Network On">
         <mapping type="standard" name="NONE" />
       </button>
       <button type="P1_PEDAL" tag=":GAS" mask="255" defvalue="0" x="30" y="60" color="Blue" function="P1_PEDAL">

@@ -178,10 +178,9 @@
   <neveroverwrite path="emulators\zquestclassic\zc.cfg"/>
   <neveroverwrite path="retrobat.ini"/>
   <actions>
-    <merge path="roms\zinc" to="roms\psxarcade"/>
-    <merge path="saves\zinc" to="saves\psxarcade"/>
-    <delete path="system\padtokey\zinc.keys"/>
-    <delete path="emulators\retroarch\cores\boom3_xp_libretro.dll"/>
-    <delete path="emulators\soh\assets"/>
+    <merge path="saves\gw" to="saves\gameandwatch"/>
+    <rename path="user\padtokey\gw.keys" to="user\padtokey\gameandwatch.keys"/>
+    <rename path="emulationstation\.emulationstation\padtokey\gw.keys" to="emulationstation\.emulationstation\padtokey\gameandwatch.keys"/>
+    <delete path="bios\supermodel\Config\Supermodel.ini"/>
   </actions>
 </upgradeinfo>

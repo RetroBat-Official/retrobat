@@ -14,7 +14,7 @@
       <button type="P1_JOYSTICK_LEFT" tag=":IN1" mask="2" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_left OR JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Microphone Input">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P2_BUTTON2" tag=":IN0" mask="2" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON2">
@@ -43,7 +43,7 @@
       <button type="P1_JOYSTICK_LEFT" tag=":IN1" mask="2" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_left OR JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Microphone Input">
         <mapping type="standard" name="JOY_r1" />
       </button>
       <button type="P2_BUTTON2" tag=":IN0" mask="2" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON2">
@@ -72,7 +72,7 @@
       <button type="P1_JOYSTICK_LEFT" tag=":IN1" mask="2" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_left OR JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Microphone Input">
         <mapping type="standard" name="JOY_r1" />
       </button>
       <button type="P2_BUTTON2" tag=":IN0" mask="2" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON2">
@@ -101,7 +101,7 @@
       <button type="P1_JOYSTICK_LEFT" tag=":IN1" mask="2" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_left OR JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Microphone Input">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P2_BUTTON2" tag=":IN0" mask="2" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON2">

@@ -6,7 +6,7 @@
         <mapping type="standard" name="JOY_r2" />
         <mapping type="increment" name="NONE" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Shift">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_PADDLE" tag=":IN1" mask="255" defvalue="127" x="30" y="60" color="Blue" function="P1_PADDLE">

@@ -18,10 +18,10 @@
       <button type="P1_JOYSTICK_LEFT" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_rsleft" />
       </button>
-      <button type="P1_BUTTON7" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON7">
+      <button type="P1_BUTTON7" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Angle">
         <mapping type="standard" name="JOY_l1" />
       </button>
-      <button type="P1_BUTTON6" tag=":IN0" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":IN0" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Accelerator (Dev)">
         <mapping type="standard" name="JOY_r1" />
       </button>
     </layout>

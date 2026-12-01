@@ -2,13 +2,13 @@
 <game name="bigrun" rom="bigrun">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":IN2" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN2" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Brake">
         <mapping type="standard" name="JOY_l2trigger" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN2" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN2" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Gear Shift">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON4" tag=":IN2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":IN2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Horn">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P1_PADDLE" tag=":IN6" mask="255" defvalue="128" x="30" y="60" color="Blue" function="P1_PADDLE">

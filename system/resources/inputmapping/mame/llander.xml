@@ -2,7 +2,7 @@
 <game name="llander" rom="llander">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":IN1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Abort">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P1_BUTTON2" tag=":IN1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON2">

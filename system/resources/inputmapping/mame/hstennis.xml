@@ -2,7 +2,7 @@
 <game name="hstennis" rom="hstennis">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON2" tag=":60" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":60" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Soft">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":60" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -17,10 +17,10 @@
       <button type="P1_JOYSTICK_UP" tag=":60" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P1_BUTTON1" tag=":60" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":60" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Hard">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":80" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":80" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Soft">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P2_JOYSTICK_RIGHT" tag=":80" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
@@ -35,12 +35,12 @@
       <button type="P2_JOYSTICK_UP" tag=":80" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON1" tag=":80" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":80" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Hard">
         <mapping type="standard" name="JOY_west" />
       </button>
     </layout>
     <layout type="modern8" joystickcolor="Black">
-      <button type="P1_BUTTON2" tag=":60" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":60" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Soft">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":60" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -55,10 +55,10 @@
       <button type="P1_JOYSTICK_UP" tag=":60" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P1_BUTTON1" tag=":60" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":60" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Hard">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":80" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":80" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Soft">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P2_JOYSTICK_RIGHT" tag=":80" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
@@ -73,12 +73,12 @@
       <button type="P2_JOYSTICK_UP" tag=":80" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON1" tag=":80" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":80" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Hard">
         <mapping type="standard" name="JOY_west" />
       </button>
     </layout>
     <layout type="8alternative" joystickcolor="Black">
-      <button type="P1_BUTTON2" tag=":60" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":60" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Soft">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":60" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -93,10 +93,10 @@
       <button type="P1_JOYSTICK_UP" tag=":60" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P1_BUTTON1" tag=":60" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":60" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Hard">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON2" tag=":80" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":80" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Soft">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P2_JOYSTICK_RIGHT" tag=":80" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
@@ -111,12 +111,12 @@
       <button type="P2_JOYSTICK_UP" tag=":80" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON1" tag=":80" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":80" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Hard">
         <mapping type="standard" name="JOY_south" />
       </button>
     </layout>
     <layout type="6alternative" joystickcolor="Black">
-      <button type="P1_BUTTON2" tag=":60" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":60" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Soft">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":60" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -131,10 +131,10 @@
       <button type="P1_JOYSTICK_UP" tag=":60" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P1_BUTTON1" tag=":60" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":60" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Hard">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":80" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":80" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Soft">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P2_JOYSTICK_RIGHT" tag=":80" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
@@ -149,7 +149,7 @@
       <button type="P2_JOYSTICK_UP" tag=":80" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON1" tag=":80" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":80" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Hard">
         <mapping type="standard" name="JOY_west" />
       </button>
     </layout>

@@ -29,10 +29,10 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":INPUTS" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="NONE" />
       </button>
-      <button type="P1_BUTTON3" tag=":INPUTS" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":INPUTS" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Clutch Pedal">
         <mapping type="standard" name="NONE" />
       </button>
-      <button type="P1_BUTTON4" tag=":INPUTS" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":INPUTS" mask="64" defvalue="64" x="30" y="60" color="Blue" function="View Change">
         <mapping type="standard" name="JOY_north" />
       </button>
     </layout>

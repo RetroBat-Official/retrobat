@@ -65,7 +65,7 @@ ngp:
 ngpc:
   shader: handheld/lcd-grid-v2
   ares: handheld/lcd-grid-v2
-gw:
+gameandwatch:
   shader: handheld/lcd-grid-v2
 lynx:
   shader: handheld/lcd-grid-v2

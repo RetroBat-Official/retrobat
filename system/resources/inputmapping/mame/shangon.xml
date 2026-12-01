@@ -17,7 +17,7 @@
         <mapping type="increment" name="NONE" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P1_BUTTON4" tag=":UNKNOWN" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":UNKNOWN" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Supercharger">
         <mapping type="standard" name="JOY_south" />
       </button>
     </layout>

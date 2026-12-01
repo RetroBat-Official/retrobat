@@ -23,10 +23,10 @@
       <button type="P1_JOYSTICK_DOWN" tag=":INPUTS" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_JOYSTICK_DOWN">
         <mapping type="standard" name="JOY_r1 OR JOY_west OR JOY_down" />
       </button>
-      <button type="P1_BUTTON3" tag=":INPUTS" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":INPUTS" mask="64" defvalue="64" x="30" y="60" color="Blue" function="View Change">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON4" tag=":INPUTS" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":INPUTS" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="Motion-Stop">
         <mapping type="standard" name="NONE" />
       </button>
     </layout>

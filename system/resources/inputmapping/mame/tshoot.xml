@@ -12,13 +12,13 @@
         <mapping type="increment" name="NONE" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN1" mask="1" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN1" mask="1" defvalue="0" x="30" y="60" color="Blue" function="Grenade">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN1" mask="2" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN1" mask="2" defvalue="0" x="30" y="60" color="Blue" function="Gobble">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON1" tag=":INP1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":INP1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Fire">
         <mapping type="standard" name="JOY_west" />
       </button>
     </layout>

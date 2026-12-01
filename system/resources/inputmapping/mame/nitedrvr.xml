@@ -2,28 +2,28 @@
 <game name="nitedrvr" rom="nitedrvr">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON5" tag=":GEARS" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":GEARS" mask="16" defvalue="0" x="30" y="60" color="Blue" function="1st Gear">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON6" tag=":GEARS" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":GEARS" mask="32" defvalue="0" x="30" y="60" color="Blue" function="2nd Gear">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON7" tag=":GEARS" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON7">
+      <button type="P1_BUTTON7" tag=":GEARS" mask="64" defvalue="0" x="30" y="60" color="Blue" function="3rd Gear">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON8" tag=":GEARS" mask="128" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON8">
+      <button type="P1_BUTTON8" tag=":GEARS" mask="128" defvalue="0" x="30" y="60" color="Blue" function="4th Gear">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON1" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="Gas">
         <mapping type="standard" name="JOY_r2trigger" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Novice Track">
         <mapping type="standard" name="JOY_left" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN0" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN0" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Expert Track">
         <mapping type="standard" name="JOY_up" />
       </button>
-      <button type="P1_BUTTON4" tag=":IN0" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":IN0" mask="64" defvalue="0" x="30" y="60" color="Blue" function="Pro Track">
         <mapping type="standard" name="JOY_right" />
       </button>
       <button type="P1_DIAL" tag=":STEER" mask="255" defvalue="0" x="30" y="60" color="Blue" function="P1_DIAL">

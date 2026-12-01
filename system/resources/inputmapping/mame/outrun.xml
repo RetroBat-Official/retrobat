@@ -17,7 +17,7 @@
         <mapping type="increment" name="JOY_east" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P1_BUTTON3" tag=":SERVICE" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":SERVICE" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Gear Shift">
         <mapping type="standard" name="JOY_north OR JOY_west OR JOY_r1" />
       </button>
     </layout>
@@ -37,7 +37,7 @@
         <mapping type="increment" name="JOY_north" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P1_BUTTON3" tag=":SERVICE" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":SERVICE" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Gear Shift">
         <mapping type="standard" name="JOY_r1" />
       </button>
     </layout>
@@ -57,7 +57,7 @@
         <mapping type="increment" name="JOY_east" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P1_BUTTON3" tag=":SERVICE" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":SERVICE" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Gear Shift">
         <mapping type="standard" name="JOY_r2trigger" />
       </button>
     </layout>
@@ -77,7 +77,7 @@
         <mapping type="increment" name="JOY_north" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P1_BUTTON3" tag=":SERVICE" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":SERVICE" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Gear Shift">
         <mapping type="standard" name="JOY_south" />
       </button>
     </layout>

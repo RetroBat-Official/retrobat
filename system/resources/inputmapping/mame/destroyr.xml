@@ -2,7 +2,7 @@
 <game name="destroyr" rom="destroyr">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON2" tag=":IN1" mask="2" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN1" mask="2" defvalue="0" x="30" y="60" color="Blue" function="Speed Control">
         <mapping type="standard" name="JOY_west" />
       </button>
       <button type="P1_BUTTON1" tag=":IN1" mask="4" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON1">

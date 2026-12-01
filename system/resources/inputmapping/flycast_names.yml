@@ -1,0 +1,1175 @@
+# Button names of the Naomi, Naomi 2 and Atomiswave games, from Flycast (core/hw/naomi/naomi_roms_input.h)
+# This file is provided with RetroBat, it is only used to draw the controls tattoo of the Flycast games
+# Key = game rom, then arcade button number (1 to 9) : name of the button
+# up, down, left, right : lever direction used as a button (gear shift...), rt, lt : analog trigger (axis 4 and 5)
+18wheelr:
+  1: Horn
+  2: Shift L/H
+  3: Shift R
+  down: View
+  lt: Brake
+  rt: Accel
+18wheelro:
+  1: Horn
+  2: Shift L/H
+  3: Shift R
+  down: View
+  lt: Brake
+  rt: Accel
+18wheelrt:
+  1: Horn
+  2: Shift L/H
+  3: Shift R
+  down: View
+  lt: Brake
+  rt: Accel
+18wheels:
+  1: Horn
+  2: Shift L/H
+  3: Shift R
+  down: View
+  lt: Brake
+  rt: Accel
+18wheelu:
+  1: Horn
+  2: Shift L/H
+  3: Shift R
+  down: View
+  lt: Brake
+  rt: Accel
+alienfnt:
+  1: Left Shot
+  2: Rotation R
+  3: Right Shot
+  4: Rotation L
+  lt: Left Pedal
+  rt: Right Pedal
+alienfnta:
+  1: Left Shot
+  2: Rotation R
+  3: Right Shot
+  4: Rotation L
+  lt: Left Pedal
+  rt: Right Pedal
+alpilot:
+  1: Landing Gear SW
+  2: View Change
+  3: Flap Switch
+  lt: Thrust Lever L
+  rt: Thrust Lever R
+alpilotj:
+  1: Landing Gear SW
+  2: View Change
+  3: Flap Switch
+  lt: Thrust Lever L
+  rt: Thrust Lever R
+asndynmt:
+  1: Punch
+  2: Kick
+  3: Jump
+asndynmto:
+  1: Punch
+  2: Kick
+  3: Jump
+ausfache:
+  1: Weak Attack
+  2: Medium Attack
+  3: Strong Attack
+azumanga:
+  1: Button A
+basschal:
+  1: Rotate Left
+  2: Rotate Right
+  left: Left Point
+  right: Right Point
+basschalo:
+  1: Rotate Left
+  2: Rotate Right
+  left: Left Point
+  right: Right Point
+bdrdown:
+  1: Shot
+  2: Laser
+  3: Speed
+beachspi:
+  1: Button A
+  2: Button B
+capsnk:
+  1: Light Punch
+  2: Heavy Punch
+  4: Light Kick
+  5: Heavy Kick
+capsnka:
+  1: Light Punch
+  2: Heavy Punch
+  4: Light Kick
+  5: Heavy Kick
+capsnkb:
+  1: Light Punch
+  2: Heavy Punch
+  4: Light Kick
+  5: Heavy Kick
+cfield:
+  1: Trg1
+  2: Trg2
+  3: Trg3
+chocomk:
+  1: Button 1
+  2: Button 2
+claychal:
+  1: Pump
+cleoftp:
+  1: Button 1
+  2: Button 2
+clubk2k3:
+  2: Bet
+  down: View
+  lt: Brake
+  rt: Accel
+clubk2kp:
+  2: Bet
+  down: View
+  lt: Brake
+  rt: Accel
+clubk2kpa:
+  2: Bet
+  down: View
+  lt: Brake
+  rt: Accel
+clubkcyc:
+  2: Bet
+  down: View
+  lt: Brake
+  rt: Accel
+clubkcyco:
+  2: Bet
+  down: View
+  lt: Brake
+  rt: Accel
+clubkprz:
+  2: Bet
+  down: View
+  lt: Brake
+  rt: Accel
+clubkpzb:
+  2: Bet
+  down: View
+  lt: Brake
+  rt: Accel
+clubkpzbp:
+  2: Bet
+  down: View
+  lt: Brake
+  rt: Accel
+clubkrt:
+  2: Bet
+  down: View
+  lt: Brake
+  rt: Accel
+clubkrta:
+  2: Bet
+  down: View
+  lt: Brake
+  rt: Accel
+clubkrtc:
+  2: Bet
+  down: View
+  lt: Brake
+  rt: Accel
+clubkrto:
+  2: Bet
+  down: View
+  lt: Brake
+  rt: Accel
+confmiss:
+  1: Trigger
+crzytaxi:
+  down: Reverse Gear
+  lt: Brake
+  rt: Accel
+  up: Drive Gear
+csmash:
+  1: Smash
+  2: Jump
+csmasho:
+  1: Smash
+  2: Jump
+cvs2:
+  1: Light Punch
+  2: Medium Punch
+  3: Heavy Punch
+  4: Light Kick
+  5: Medium Kick
+  6: Heavy Kick
+cvs2mf:
+  1: Light Punch
+  2: Medium Punch
+  3: Heavy Punch
+  4: Light Kick
+  5: Medium Kick
+  6: Heavy Kick
+cvsgd:
+  1: Light Punch
+  2: Heavy Punch
+  4: Light Kick
+  5: Heavy Kick
+demofist:
+  1: Guard
+  2: Attack
+  3: Jump
+dirtypig:
+  1: Shot1
+  2: Shot2
+  3: Shot3
+doa2:
+  1: Free
+  2: Punch
+  3: Kick
+doa2a:
+  1: Free
+  2: Punch
+  3: Kick
+doa2m:
+  1: Free
+  2: Punch
+  3: Kick
+dolphin:
+  1: Shoot
+  2: Jump
+  3: Special
+dybb99:
+  1: Btn A
+  2: Btn B
+  rt: Bat
+dybbnao:
+  1: Btn A
+  2: Btn B
+  rt: Bat
+f355:
+  1: Wing Shift L
+  2: Wing Shift R
+  3: Gear 1
+  4: Gear 2
+  5: Gear 3
+  6: Gear 4
+  7: Gear 5
+  8: Gear 6
+  down: Assist TC
+  left: Assist Abs
+  lt: Brake
+  right: Assist Ibs
+  rt: Accel
+  up: Assist SC
+f355twin:
+  1: Wing Shift L
+  2: Wing Shift R
+  3: Gear 1
+  4: Gear 2
+  5: Gear 3
+  6: Gear 4
+  7: Gear 5
+  8: Gear 6
+  down: Assist TC
+  left: Assist Abs
+  lt: Brake
+  right: Assist Ibs
+  rt: Accel
+  up: Assist SC
+f355twinp:
+  1: Wing Shift L
+  2: Wing Shift R
+  3: Gear 1
+  4: Gear 2
+  5: Gear 3
+  6: Gear 4
+  7: Gear 5
+  8: Gear 6
+  down: Assist TC
+  left: Assist Abs
+  lt: Brake
+  right: Assist Ibs
+  rt: Accel
+  up: Assist SC
+f355twn2:
+  1: Wing Shift L
+  2: Wing Shift R
+  3: Gear 1
+  4: Gear 2
+  5: Gear 3
+  6: Gear 4
+  7: Gear 5
+  8: Gear 6
+  down: Assist TC
+  left: Assist Abs
+  lt: Brake
+  right: Assist Ibs
+  rt: Accel
+  up: Assist SC
+fotns:
+  1: LP
+  2: HP
+  3: Boost
+  4: LK
+  5: HK
+ftspeed:
+  1: Boost
+  down: Low Gear
+  lt: Brake Pedal
+  rt: Gas Pedal
+  up: High Gear
+ggisuka:
+  1: Kick
+  2: Slash
+  3: Hslash
+  4: Punch
+  5: Dust Attack
+ggram2:
+  1: Attack
+  2: Hold
+  3: Throw
+  4: Move
+ggx:
+  1: Punch
+  2: Kick
+  3: Slash
+  4: Hslash
+ggx15:
+  1: Kick
+  2: Slash
+  3: Hslash
+  4: Punch
+ggxx:
+  1: Kick
+  2: Slash
+  3: Hslash
+  4: Punch
+  6: Dust Attack
+ggxxac:
+  1: Kick
+  2: Slash
+  3: Hslash
+  4: Punch
+  6: Dust Attack
+ggxxrl:
+  1: Kick
+  2: Slash
+  3: Hslash
+  4: Punch
+  6: Dust Attack
+ggxxrlo:
+  1: Kick
+  2: Slash
+  3: Hslash
+  4: Punch
+  6: Dust Attack
+ggxxsla:
+  1: Kick
+  2: Slash
+  3: Hslash
+  4: Punch
+  6: Dust Attack
+gram2000:
+  1: Attack
+  2: Hold
+  3: Throw
+  4: Move
+gundmct:
+  1: Shot1
+  2: Shot2
+  3: Shot3
+  4: Shot4
+gundmgd:
+  1: Shot1
+  2: Shot2
+  3: Shot3
+  4: Shot4
+gundmxgd:
+  1: Shot1
+  2: Shot2
+  3: Shot3
+  4: Shot4
+gunsur2:
+  1: Gun Button
+  2: Trigger
+  down: Select Down
+  up: Select Up
+gunsur2j:
+  1: Gun Button
+  2: Trigger
+  down: Select Down
+  up: Select Up
+gwing2:
+  1: Shot1
+  2: Shot2
+hmgeo:
+  1: Fire
+  2: Attack
+  3: Jump
+  4: Target
+hotd2:
+  1: Trigger
+hotd2e:
+  1: Trigger
+hotd2o:
+  1: Trigger
+hotd2p:
+  1: Trigger
+ikaruga:
+  1: Shot
+  2: Change
+illvelo:
+  1: Shot
+  2: Doll
+  3: Special
+inidv3ca:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+inidv3cy:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+initd:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+initdexp:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+initdexpo:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+initdo:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+initdv2e:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+initdv2j:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+initdv2ja:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+initdv2jo:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+initdv3e:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+initdv3j:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+initdv3jb:
+  1: Gear Up
+  2: Gear Down
+  down: View
+  lt: Brake
+  rt: Accel
+jingystm:
+  1: Guard
+  2: Punch
+  3: Kick
+karous:
+  1: Shoot
+  2: Sword
+  3: Shield/Special
+kick4csh:
+  2: View
+  3: Chance
+kingrt66:
+  1: Horn
+  2: Wiper
+  3: Shift L
+  4: Shift H
+  5: Shift R
+  6: Mic Switch
+  down: View
+  lt: Brake
+  rt: Accel
+kingrt66p:
+  1: Horn
+  2: Wiper
+  3: Shift L
+  4: Shift H
+  5: Shift R
+  6: Mic Switch
+  down: View
+  lt: Brake
+  rt: Accel
+kofnw:
+  1: LP
+  2: SP
+  3: Heat mode
+  4: LK
+  5: SK
+kofnwj:
+  1: LP
+  2: SP
+  3: Heat mode
+  4: LK
+  5: SK
+kofxi:
+  1: LP
+  2: SP
+  3: Blow-off
+  4: LK
+  5: SK
+kov7sprt:
+  1: Light Attack
+  2: Heavy Attack
+  3: Jump
+lupinsho:
+  1: Trigger
+lupinshoo:
+  1: Trigger
+mamonoro:
+  1: Shoot
+  2: Special
+mazan:
+  1: Trigger
+  down: Select Down
+  up: Select Up
+mazanj:
+  1: Trigger
+  down: Select Down
+  up: Select Up
+mazanu:
+  1: Trigger
+  down: Select Down
+  up: Select Up
+mbaa:
+  1: LAttack
+  2: MAttack
+  3: HAttack
+  4: Guard
+  6: Quick Action
+mbaao:
+  1: LAttack
+  2: MAttack
+  3: HAttack
+  4: Guard
+  6: Quick Action
+meltyb:
+  1: LAttack
+  2: MAttack
+  3: HAttack
+  4: Guard
+  6: Quick Action
+meltybld:
+  1: LAttack
+  2: MAttack
+  3: HAttack
+  4: Guard
+  6: Quick Action
+meltyblo:
+  1: LAttack
+  2: MAttack
+  3: HAttack
+  4: Guard
+  6: Quick Action
+meltybo:
+  1: LAttack
+  2: MAttack
+  3: HAttack
+  4: Guard
+  6: Quick Action
+mok:
+  1: Trigger
+mslug6:
+  1: Shoot
+  2: Jump
+  3: Grenade
+  4: Metal Slug Attack
+  5: Switch Weapons
+mushi2eo:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushi2k3:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushi2k4:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushi2k5:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushi2k61:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushi2k62:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushik2e:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushik2k:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushik4e:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushik4t:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushikc:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushike:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushikeo:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushikep:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mushikk:
+  1: Hit
+  2: Pinch
+  3: Throw
+  4: Hit P2
+mvsc2:
+  1: Light Punch
+  2: Strong Punch
+  3: Assist A
+  4: Light Kick
+  5: Strong Kick
+  6: Assist B
+mvsc2u:
+  1: Light Punch
+  2: Strong Punch
+  3: Assist A
+  4: Light Kick
+  5: Strong Kick
+  6: Assist B
+ngbc:
+  1: LP
+  2: SP
+  3: Swap
+  4: LK
+  5: SK
+ngbcj:
+  1: LP
+  2: SP
+  3: Swap
+  4: LK
+  5: SK
+ninjaslt:
+  1: Trigger
+  3: Enter
+  down: Select Down
+  up: Select Up
+ninjaslta:
+  1: Trigger
+  3: Enter
+  down: Select Down
+  up: Select Up
+ninjasltj:
+  1: Trigger
+  3: Enter
+  down: Select Down
+  up: Select Up
+ninjasltu:
+  1: Trigger
+  3: Enter
+  down: Select Down
+  up: Select Up
+otrigger:
+  1: Trigger
+  2: Change
+  3: Jump
+pjustic:
+  1: Light Punch
+  2: Heavy Punch
+  4: Light Kick
+  5: Heavy Kick
+pjustica:
+  1: Light Punch
+  2: Heavy Punch
+  4: Light Kick
+  5: Heavy Kick
+pstone:
+  1: Punch
+  2: Kick
+  3: Jump
+pstone2:
+  1: Punch
+  2: Jump
+  3: Attack
+pstone2b:
+  1: Punch
+  2: Jump
+  3: Attack
+psyvar2:
+  1: Shot
+  2: Bomb
+puyoda:
+  1: Star
+puyofev:
+  1: Rotate1
+  2: Rotate2
+puyofevj:
+  1: Rotate1
+  2: Rotate2
+puyofevp:
+  1: Rotate1
+  2: Rotate2
+radirgy:
+  1: Shoot
+  2: Sword
+  3: Shield/Special
+radirgyn:
+  1: Shoot
+  2: Sword
+  3: Shield/Special
+radirgyo:
+  1: Shoot
+  2: Sword
+  3: Shield/Special
+rangrmsn:
+  1: Pump
+rhytngk:
+  1: Shot A
+  2: Shot B
+ringout:
+  1: Bumper
+  2: Back
+  rt: Accel
+ringouto:
+  1: Bumper
+  2: Back
+  rt: Accel
+rumblef:
+  1: LP
+  2: SP
+  3: Dodge
+  4: LK
+  5: SK
+rumblef2:
+  1: LP
+  2: SP
+  3: Dodge
+  4: LK
+  5: SK
+rumblefp:
+  1: LP
+  2: SP
+  3: Dodge
+  4: LK
+  5: SK
+rumblf2p:
+  1: LP
+  2: SP
+  3: Dodge
+  4: LK
+  5: SK
+samba:
+  1: Maracas R
+  2: Maracas L
+samba2k:
+  1: Maracas R
+  2: Maracas L
+sambaa:
+  1: Maracas R
+  2: Maracas L
+sambap:
+  1: Maracas R
+  2: Maracas L
+samsptk:
+  1: Light Slash
+  2: Medium Slash
+  3: Strong Slash
+  4: Kick
+  5: Special Evasion
+senko:
+  1: Action
+  2: Main
+  3: Sub
+senkoo:
+  1: Action
+  2: Main
+  3: Sub
+senkosp:
+  1: Main
+  2: Sub
+  3: Main+Sub
+  4: Action
+  6: Over Drive
+sfz3ugd:
+  1: Light Punch
+  2: Medium Punch
+  3: Heavy Punch
+  4: Light Kick
+  5: Medium Kick
+  6: Heavy Kick
+sgdrvsim:
+  1: Turn R
+  2: Turn L
+  3: Shift 2
+  4: Shift 3
+  5: O/D Switch
+  6: S-Brake
+  7: IG-Start
+  8: Shift 0
+  9: Belt
+  down: Light 0
+  left: Light 1
+  lt: Brake
+  right: Light 2
+  rt: Accelerator
+  up: Horn
+sgtetris:
+  1: SW1
+  2: SW2
+shaktam:
+  1: Shake L
+  2: Shake R
+  3: Knock
+  down: Down
+  up: Up
+shaktamb:
+  1: Shake L
+  2: Shake R
+  3: Knock
+  down: Down
+  up: Up
+shaktmsp:
+  1: Shake L
+  2: Shake R
+  3: Knock
+  down: Down
+  up: Up
+shikgam2:
+  1: Push 1
+  2: Push 2
+  3: Push 3
+shootopl:
+  1: Top/View
+  2: Bet
+  4: Cue Roller
+  down: Zoom Out
+  up: Zoom In
+shootpl:
+  1: Top/View
+  2: Bet
+  4: Cue Roller
+  down: Zoom Out
+  up: Zoom In
+shootplm:
+  1: Top/View
+  2: Bet
+  4: Cue Roller
+  down: Zoom Out
+  up: Zoom In
+shootplmp:
+  1: Top/View
+  2: Bet
+  4: Cue Roller
+  down: Zoom Out
+  up: Zoom In
+sl2007:
+  1: Push 1
+  2: Push 2
+  3: Push 3
+slasho:
+  1: Blade
+  2: Charge
+  3: Jump
+  4: Shift
+slashout:
+  1: Blade
+  2: Charge
+  3: Jump
+  4: Shift
+smarinef:
+  rt: Reel Speed
+  up: Lure
+smlg99:
+  1: Btn A
+  2: Btn B
+  rt: Bat
+soulsurf:
+  5: Floormat
+  left: Left
+  right: Right
+spawn:
+  1: Shot1
+  2: Shot2
+  3: Shot3
+  4: Shot4
+spkrbtl:
+  1: Beat
+  2: Charge
+  3: Jump
+  4: Shift
+sprtjam:
+  1: Shot1
+  2: Shot2
+sprtshot:
+  1: Pump
+sstrkfgt:
+  1: Gun Trigger
+  2: Missile Btn
+  3: Air Brake
+  4: View Change
+  rt: Thrust Lever
+sstrkfgta:
+  1: Gun Trigger
+  2: Missile Btn
+  3: Air Brake
+  4: View Change
+  rt: Thrust Lever
+tokyobus:
+  1: Horn
+  2: Shift Reverse
+  3: Shift Front
+  5: Winker Left
+  6: Winker Right
+  down: View Change
+  left: Announce
+  lt: Brake
+  right: Door Close
+  rt: Accel
+toukon4:
+  1: Button X
+  2: Button Y
+  3: Button R
+  4: Button A
+  6: Button B
+toyfight:
+  1: Punch
+  2: Kick
+  3: Dodge
+trgheart:
+  1: Shot
+  2: Anchor
+  3: Bomb
+trghearto:
+  1: Shot
+  2: Anchor
+  3: Bomb
+trizeal:
+  1: Push 1
+  2: Push 2
+  3: Push 3
+undefeat:
+  1: Shot
+  2: Bomb
+vathlete:
+  1: Run1
+  2: Action
+  3: Run2
+vf4:
+  1: Punch
+  2: Kick
+  3: Guard
+vf4b:
+  1: Punch
+  2: Kick
+  3: Guard
+vf4cart:
+  1: Punch
+  2: Kick
+  3: Guard
+vf4evo:
+  1: Punch
+  2: Kick
+  3: Guard
+vf4evoa:
+  1: Punch
+  2: Kick
+  3: Guard
+vf4evob:
+  1: Punch
+  2: Kick
+  3: Guard
+vf4evoct:
+  1: Punch
+  2: Kick
+  3: Guard
+vf4o:
+  1: Punch
+  2: Kick
+  3: Guard
+vf4tuned:
+  1: Punch
+  2: Kick
+  3: Guard
+vf4tuneda:
+  1: Punch
+  2: Kick
+  3: Guard
+vf4tunedd:
+  1: Punch
+  2: Kick
+  3: Guard
+virnba:
+  1: Pass
+  2: Shoot
+virnbao:
+  1: Pass
+  2: Shoot
+virnbap:
+  1: Pass
+  2: Shoot
+virnbapa:
+  1: Pass
+  2: Shoot
+vonot:
+  1: L Trigger
+  2: L Turbo
+  3: R Trigger
+  4: R Turbo
+  5: R Up
+  6: R Down
+  7: R Left
+  8: R Right
+  9: QM
+  down: L Down
+  left: L Left
+  right: L Right
+  up: L Up
+vs2_2k:
+  1: Long Pass
+  2: Shoot
+  3: Short Pass
+vs2_2ko:
+  1: Long Pass
+  2: Shoot
+  3: Short Pass
+vstrik3:
+  1: Long Pass
+  2: Shoot
+  3: Short Pass
+vstrik3c:
+  1: Long Pass
+  2: Shoot
+  3: Short Pass
+vstrik3co:
+  1: Long Pass
+  2: Shoot
+  3: Short Pass
+vtennis:
+  1: Shot1
+  2: Shot2
+vtennis2:
+  1: Shot1
+  2: Shot2
+vtennisg:
+  1: Shot1
+  2: Shot2
+wldkicks:
+  1: Button
+  4: Enter
+wldkicksj:
+  1: Button
+  4: Enter
+wldkickspj:
+  1: Change
+  rt: Ball
+wldkickspw:
+  1: Change
+  rt: Ball
+wldkicksu:
+  1: Button
+  4: Enter
+wldrider:
+  down: Pull
+  lt: Front Brake
+  rt: Accelerator
+  up: Push
+wrungp:
+  rt: Throttle Lever
+  up: View
+wrungpo:
+  rt: Throttle Lever
+  up: View
+wsbbgd:
+  1: Btn A
+  2: Btn B
+  rt: Bat
+wwfroyal:
+  1: Attack
+  2: Grapple
+  3: Support
+xtrmhnt2:
+  1: Pump
+xtrmhunt:
+  1: Pump
+zerogu2:
+  1: Shot1
+  2: Shot2
+zombrvn:
+  1: Button L
+  2: Button R
+  3: Button G
+zombrvne:
+  1: Button L
+  2: Button R
+  3: Button G
+zombrvno:
+  1: Button L
+  2: Button R
+  3: Button G

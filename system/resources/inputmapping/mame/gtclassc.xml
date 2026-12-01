@@ -2,16 +2,16 @@
 <game name="gtclassc" rom="gtclassc">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON1" tag=":P1" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":P1" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="Face Left">
         <mapping type="standard" name="JOY_left" />
       </button>
-      <button type="P1_BUTTON2" tag=":P1" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":P1" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="Face Right">
         <mapping type="standard" name="JOY_right" />
       </button>
-      <button type="P2_BUTTON1" tag=":P2" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":P2" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="Face Left">
         <mapping type="standard" name="JOY_left" />
       </button>
-      <button type="P2_BUTTON2" tag=":P2" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":P2" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="Face Right">
         <mapping type="standard" name="JOY_right" />
       </button>
       <button type="P1_TRACKBALL_X" tag=":TRACKX1" mask="255" defvalue="0" x="30" y="60" color="Blue" function="P1_TRACKBALL_X">

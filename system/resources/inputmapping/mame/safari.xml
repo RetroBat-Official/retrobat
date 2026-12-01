@@ -14,10 +14,10 @@
       <button type="P1_JOYSTICK_LEFT" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_left OR JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Aim Up">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Aim Down">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P1_BUTTON1" tag=":IN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON1">
@@ -37,10 +37,10 @@
       <button type="P1_JOYSTICK_LEFT" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_left OR JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Aim Up">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Aim Down">
         <mapping type="standard" name="JOY_r1" />
       </button>
       <button type="P1_BUTTON1" tag=":IN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON1">
@@ -60,10 +60,10 @@
       <button type="P1_JOYSTICK_LEFT" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_left OR JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Aim Up">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Aim Down">
         <mapping type="standard" name="JOY_r1" />
       </button>
       <button type="P1_BUTTON1" tag=":IN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON1">
@@ -83,10 +83,10 @@
       <button type="P1_JOYSTICK_LEFT" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_left OR JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Aim Up">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Aim Down">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P1_BUTTON1" tag=":IN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON1">

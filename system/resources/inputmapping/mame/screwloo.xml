@@ -26,10 +26,10 @@
       <button type="P1_JOYSTICKRIGHT_UP" tag=":IN4" mask="8" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICKRIGHT_UP">
         <mapping type="standard" name="JOY_rsup" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN4" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN4" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Start 2P">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON1" tag=":IN4" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN4" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Start 1P">
         <mapping type="standard" name="JOY_start" />
       </button>
     </layout>

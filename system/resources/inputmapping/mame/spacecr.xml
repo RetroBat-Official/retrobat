@@ -11,7 +11,7 @@
       <button type="P1_BUTTON1" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Continue">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P2_JOYSTICK_LEFT" tag=":IN1" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_JOYSTICK_LEFT">
@@ -23,7 +23,7 @@
       <button type="P2_BUTTON1" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P2_BUTTON1">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Continue">
         <mapping type="standard" name="JOY_south" />
       </button>
     </layout>
@@ -37,7 +37,7 @@
       <button type="P1_BUTTON1" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Continue">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P2_JOYSTICK_LEFT" tag=":IN1" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_JOYSTICK_LEFT">
@@ -49,7 +49,7 @@
       <button type="P2_BUTTON1" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P2_BUTTON1">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Continue">
         <mapping type="standard" name="JOY_north" />
       </button>
     </layout>
@@ -63,7 +63,7 @@
       <button type="P1_BUTTON1" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Continue">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P2_JOYSTICK_LEFT" tag=":IN1" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_JOYSTICK_LEFT">
@@ -75,7 +75,7 @@
       <button type="P2_BUTTON1" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P2_BUTTON1">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Continue">
         <mapping type="standard" name="JOY_east" />
       </button>
     </layout>
@@ -89,7 +89,7 @@
       <button type="P1_BUTTON1" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Continue">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P2_JOYSTICK_LEFT" tag=":IN1" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_JOYSTICK_LEFT">
@@ -101,7 +101,7 @@
       <button type="P2_BUTTON1" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P2_BUTTON1">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Continue">
         <mapping type="standard" name="JOY_north" />
       </button>
     </layout>

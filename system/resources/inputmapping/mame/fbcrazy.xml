@@ -2,7 +2,7 @@
 <game name="fbcrazy" rom="fbcrazy">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON1" tag=":COMMON" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":COMMON" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Select">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_TRACKBALL_X" tag=":TRACK_X" mask="4095" defvalue="0" x="30" y="60" color="Blue" function="P1_TRACKBALL_X">

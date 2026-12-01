@@ -17,16 +17,16 @@
         <mapping type="increment" name="NONE" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P2_BUTTON2" tag=":IN0" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":IN0" mask="256" defvalue="256" x="30" y="60" color="Blue" function="Machine Gun 1 (Bomb)">
         <mapping type="standard" name="JOY_south OR MOUSE_BUTTON2" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="512" defvalue="512" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="512" defvalue="512" x="30" y="60" color="Blue" function="Cannon 1 (Bomb)">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON1" tag=":IN1" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":IN1" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Machine Gun 2 (Fire)">
         <mapping type="standard" name="JOY_west OR MOUSE_BUTTON1" />
       </button>
-      <button type="P1_BUTTON1" tag=":IN1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Cannon 2 (Fire)">
         <mapping type="standard" name="JOY_west" />
       </button>
       <button type="P2_AD_STICK_X" tag=":TRAVERSE" mask="255" defvalue="0" x="30" y="60" color="Blue" function="P2_AD_STICK_X">

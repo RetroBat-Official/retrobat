@@ -2,7 +2,7 @@
 <game name="cocoloco" rom="cocoloco">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON1" tag=":IN0" mask="4" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN0" mask="4" defvalue="0" x="30" y="60" color="Blue" function="Select / Speed-Up Button">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_JOYSTICK_LEFT" tag=":IN0" mask="8" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
@@ -19,7 +19,7 @@
       </button>
     </layout>
     <layout type="modern8" joystickcolor="Black">
-      <button type="P1_BUTTON1" tag=":IN0" mask="4" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN0" mask="4" defvalue="0" x="30" y="60" color="Blue" function="Select / Speed-Up Button">
         <mapping type="standard" name="JOY_west" />
       </button>
       <button type="P1_JOYSTICK_LEFT" tag=":IN0" mask="8" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
@@ -36,7 +36,7 @@
       </button>
     </layout>
     <layout type="8alternative" joystickcolor="Black">
-      <button type="P1_BUTTON1" tag=":IN0" mask="4" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN0" mask="4" defvalue="0" x="30" y="60" color="Blue" function="Select / Speed-Up Button">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_JOYSTICK_LEFT" tag=":IN0" mask="8" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
@@ -53,7 +53,7 @@
       </button>
     </layout>
     <layout type="6alternative" joystickcolor="Black">
-      <button type="P1_BUTTON1" tag=":IN0" mask="4" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN0" mask="4" defvalue="0" x="30" y="60" color="Blue" function="Select / Speed-Up Button">
         <mapping type="standard" name="JOY_west" />
       </button>
       <button type="P1_JOYSTICK_LEFT" tag=":IN0" mask="8" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
