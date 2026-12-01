@@ -14,10 +14,10 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON1" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Attack">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Reversal Cube">
         <mapping type="standard" name="JOY_south" />
       </button>
     </layout>
@@ -34,10 +34,10 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON1" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Attack">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Reversal Cube">
         <mapping type="standard" name="JOY_north" />
       </button>
     </layout>
@@ -54,10 +54,10 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON1" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Attack">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Reversal Cube">
         <mapping type="standard" name="JOY_east" />
       </button>
     </layout>
@@ -74,10 +74,10 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON1" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Attack">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Reversal Cube">
         <mapping type="standard" name="JOY_north" />
       </button>
     </layout>

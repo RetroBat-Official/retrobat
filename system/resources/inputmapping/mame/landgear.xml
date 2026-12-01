@@ -17,7 +17,7 @@
         <mapping type="increment" name="NONE" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P1_BUTTON2" tag=":UNUSED" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":UNUSED" mask="1" defvalue="1" x="30" y="60" color="Blue" function="View Switch">
         <mapping type="standard" name="JOY_north" />
       </button>
     </layout>

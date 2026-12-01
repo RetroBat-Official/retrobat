@@ -18,19 +18,19 @@
       <button type="P1_BUTTON2" tag=":PORT.DX" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON2">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON3" tag=":PORT.EX" mask="1" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":PORT.EX" mask="1" defvalue="0" x="30" y="60" color="Blue" function="Floor mat">
         <mapping type="standard" name="JOY_l1" />
       </button>
-      <button type="P1_BUTTON4" tag=":PORT.EX" mask="8" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":PORT.EX" mask="8" defvalue="0" x="30" y="60" color="Blue" function="Door Lock">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON5" tag=":PORT.FX" mask="1" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":PORT.FX" mask="1" defvalue="0" x="30" y="60" color="Blue" function="Seat Belt">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON6" tag=":PORT.FX" mask="4" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":PORT.FX" mask="4" defvalue="0" x="30" y="60" color="Blue" function="Home">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON7" tag=":PORT.FX" mask="8" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON7">
+      <button type="P1_BUTTON7" tag=":PORT.FX" mask="8" defvalue="0" x="30" y="60" color="Blue" function="Emergency Stop">
         <mapping type="standard" name="NONE" />
       </button>
     </layout>

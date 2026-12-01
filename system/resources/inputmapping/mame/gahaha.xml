@@ -54,7 +54,7 @@
       <button type="P1_JOYSTICK_UP" tag=":IN1" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up" />
       </button>
-      <button type="P1_BUTTON5" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Enter">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P2_BUTTON2" tag=":IN1" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P2_BUTTON2">

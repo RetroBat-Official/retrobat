@@ -2,22 +2,22 @@
 <game name="brival" rom="brival">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON5" tag=":mainpcb:EXTRA2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":mainpcb:EXTRA2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Medium Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON4" tag=":mainpcb:EXTRA2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":mainpcb:EXTRA2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Light Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON6" tag=":mainpcb:EXTRA2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":mainpcb:EXTRA2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Heavy Kick">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON1" tag=":mainpcb:P1_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":mainpcb:P1_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Light Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":mainpcb:P1_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":mainpcb:P1_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Medium Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON3" tag=":mainpcb:P1_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":mainpcb:P1_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Heavy Punch">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P1_JOYSTICK_DOWN" tag=":mainpcb:P1_A" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_JOYSTICK_DOWN">
@@ -32,22 +32,22 @@
       <button type="P1_JOYSTICK_LEFT" tag=":mainpcb:P1_A" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_left OR JOY_lsleft" />
       </button>
-      <button type="P2_BUTTON4" tag=":mainpcb:EXTRA2" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":mainpcb:EXTRA2" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Light Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON5" tag=":mainpcb:EXTRA2" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P2_BUTTON5">
+      <button type="P2_BUTTON5" tag=":mainpcb:EXTRA2" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Medium Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON6" tag=":mainpcb:EXTRA2" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P2_BUTTON6">
+      <button type="P2_BUTTON6" tag=":mainpcb:EXTRA2" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Heavy Kick">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P2_BUTTON1" tag=":mainpcb:P2_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":mainpcb:P2_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Light Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":mainpcb:P2_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":mainpcb:P2_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Medium Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON3" tag=":mainpcb:P2_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":mainpcb:P2_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Heavy Punch">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P2_JOYSTICK_DOWN" tag=":mainpcb:P2_A" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P2_JOYSTICK_DOWN">
@@ -64,22 +64,22 @@
       </button>
     </layout>
     <layout type="modern8" joystickcolor="Black">
-      <button type="P1_BUTTON5" tag=":mainpcb:EXTRA2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":mainpcb:EXTRA2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Medium Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON4" tag=":mainpcb:EXTRA2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":mainpcb:EXTRA2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Light Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON6" tag=":mainpcb:EXTRA2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":mainpcb:EXTRA2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Heavy Kick">
         <mapping type="standard" name="JOY_r2trigger" />
       </button>
-      <button type="P1_BUTTON1" tag=":mainpcb:P1_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":mainpcb:P1_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Light Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":mainpcb:P1_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":mainpcb:P1_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Medium Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON3" tag=":mainpcb:P1_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":mainpcb:P1_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Heavy Punch">
         <mapping type="standard" name="JOY_r1" />
       </button>
       <button type="P1_JOYSTICK_DOWN" tag=":mainpcb:P1_A" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_JOYSTICK_DOWN">
@@ -94,22 +94,22 @@
       <button type="P1_JOYSTICK_LEFT" tag=":mainpcb:P1_A" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_left OR JOY_lsleft" />
       </button>
-      <button type="P2_BUTTON4" tag=":mainpcb:EXTRA2" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":mainpcb:EXTRA2" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Light Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON5" tag=":mainpcb:EXTRA2" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P2_BUTTON5">
+      <button type="P2_BUTTON5" tag=":mainpcb:EXTRA2" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Medium Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON6" tag=":mainpcb:EXTRA2" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P2_BUTTON6">
+      <button type="P2_BUTTON6" tag=":mainpcb:EXTRA2" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Heavy Kick">
         <mapping type="standard" name="JOY_r2trigger" />
       </button>
-      <button type="P2_BUTTON1" tag=":mainpcb:P2_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":mainpcb:P2_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Light Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":mainpcb:P2_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":mainpcb:P2_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Medium Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON3" tag=":mainpcb:P2_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":mainpcb:P2_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Heavy Punch">
         <mapping type="standard" name="JOY_r1" />
       </button>
       <button type="P2_JOYSTICK_DOWN" tag=":mainpcb:P2_A" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P2_JOYSTICK_DOWN">
@@ -126,22 +126,22 @@
       </button>
     </layout>
     <layout type="8alternative" joystickcolor="Black">
-      <button type="P1_BUTTON5" tag=":mainpcb:EXTRA2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":mainpcb:EXTRA2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Medium Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON4" tag=":mainpcb:EXTRA2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":mainpcb:EXTRA2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Light Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON6" tag=":mainpcb:EXTRA2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":mainpcb:EXTRA2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Heavy Kick">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON1" tag=":mainpcb:P1_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":mainpcb:P1_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Light Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":mainpcb:P1_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":mainpcb:P1_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Medium Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON3" tag=":mainpcb:P1_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":mainpcb:P1_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Heavy Punch">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P1_JOYSTICK_DOWN" tag=":mainpcb:P1_A" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_JOYSTICK_DOWN">
@@ -156,22 +156,22 @@
       <button type="P1_JOYSTICK_LEFT" tag=":mainpcb:P1_A" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_left OR JOY_lsleft" />
       </button>
-      <button type="P2_BUTTON4" tag=":mainpcb:EXTRA2" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":mainpcb:EXTRA2" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Light Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON5" tag=":mainpcb:EXTRA2" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P2_BUTTON5">
+      <button type="P2_BUTTON5" tag=":mainpcb:EXTRA2" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Medium Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON6" tag=":mainpcb:EXTRA2" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P2_BUTTON6">
+      <button type="P2_BUTTON6" tag=":mainpcb:EXTRA2" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Heavy Kick">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P2_BUTTON1" tag=":mainpcb:P2_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":mainpcb:P2_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Light Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":mainpcb:P2_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":mainpcb:P2_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Medium Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON3" tag=":mainpcb:P2_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":mainpcb:P2_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Heavy Punch">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P2_JOYSTICK_DOWN" tag=":mainpcb:P2_A" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P2_JOYSTICK_DOWN">
@@ -188,22 +188,22 @@
       </button>
     </layout>
     <layout type="6alternative" joystickcolor="Black">
-      <button type="P1_BUTTON5" tag=":mainpcb:EXTRA2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":mainpcb:EXTRA2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Medium Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON4" tag=":mainpcb:EXTRA2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":mainpcb:EXTRA2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Light Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON6" tag=":mainpcb:EXTRA2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":mainpcb:EXTRA2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Heavy Kick">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON1" tag=":mainpcb:P1_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":mainpcb:P1_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Light Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":mainpcb:P1_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":mainpcb:P1_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Medium Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON3" tag=":mainpcb:P1_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":mainpcb:P1_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Heavy Punch">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P1_JOYSTICK_DOWN" tag=":mainpcb:P1_A" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_JOYSTICK_DOWN">
@@ -218,22 +218,22 @@
       <button type="P1_JOYSTICK_LEFT" tag=":mainpcb:P1_A" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">
         <mapping type="standard" name="JOY_left OR JOY_lsleft" />
       </button>
-      <button type="P2_BUTTON4" tag=":mainpcb:EXTRA2" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":mainpcb:EXTRA2" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Light Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON5" tag=":mainpcb:EXTRA2" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P2_BUTTON5">
+      <button type="P2_BUTTON5" tag=":mainpcb:EXTRA2" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Medium Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON6" tag=":mainpcb:EXTRA2" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P2_BUTTON6">
+      <button type="P2_BUTTON6" tag=":mainpcb:EXTRA2" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Heavy Kick">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P2_BUTTON1" tag=":mainpcb:P2_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":mainpcb:P2_A" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Light Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":mainpcb:P2_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":mainpcb:P2_A" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Medium Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON3" tag=":mainpcb:P2_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":mainpcb:P2_A" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Heavy Punch">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P2_JOYSTICK_DOWN" tag=":mainpcb:P2_A" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P2_JOYSTICK_DOWN">

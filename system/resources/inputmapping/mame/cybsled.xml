@@ -22,13 +22,13 @@
         <mapping type="increment" name="NONE" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P1_BUTTON3" tag=":MCUH" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":MCUH" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Viewport Change Button">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON1" tag=":MCUH" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":MCUH" mask="8" defvalue="8" x="30" y="60" color="Blue" function="Missile Button">
         <mapping type="standard" name="JOY_r2trigger" />
       </button>
-      <button type="P1_BUTTON2" tag=":MCUH" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":MCUH" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Gun Button">
         <mapping type="standard" name="JOY_l2trigger" />
       </button>
     </layout>

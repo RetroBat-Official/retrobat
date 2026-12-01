@@ -12,22 +12,22 @@
         <mapping type="increment" name="NONE" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN.0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN.0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="VR1 (Red)">
         <mapping type="standard" name="JOY_up" />
       </button>
-      <button type="P1_BUTTON4" tag=":IN.0" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":IN.0" mask="64" defvalue="64" x="30" y="60" color="Blue" function="VR2 (Blue)">
         <mapping type="standard" name="JOY_down" />
       </button>
-      <button type="P1_BUTTON5" tag=":IN.0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":IN.0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="VR3 (Yellow)">
         <mapping type="standard" name="JOY_left" />
       </button>
-      <button type="P1_BUTTON6" tag=":IN.1" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":IN.1" mask="1" defvalue="1" x="30" y="60" color="Blue" function="VR4 (Green)">
         <mapping type="standard" name="JOY_right" />
       </button>
-      <button type="P1_BUTTON7" tag=":IN.1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON7">
+      <button type="P1_BUTTON7" tag=":IN.1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shift Down">
         <mapping type="standard" name="JOY_l1 OR JOY_east" />
       </button>
-      <button type="P1_BUTTON8" tag=":IN.1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON8">
+      <button type="P1_BUTTON8" tag=":IN.1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Shift Up">
         <mapping type="standard" name="JOY_r1 OR JOY_west" />
       </button>
       <button type="P1_PADDLE" tag=":WHEEL" mask="255" defvalue="128" x="30" y="60" color="Blue" function="P1_PADDLE">

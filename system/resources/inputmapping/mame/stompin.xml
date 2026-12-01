@@ -5,25 +5,25 @@
       <button type="P1_BUTTON1" tag=":AN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON1">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON2" tag=":AN0" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":AN0" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Top">
         <mapping type="standard" name="JOY_lsup" />
       </button>
-      <button type="P1_BUTTON3" tag=":AN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":AN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Top-Left">
         <mapping type="standard" name="JOY_lsup OR JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON4" tag=":AN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":AN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Right">
         <mapping type="standard" name="JOY_lsright" />
       </button>
-      <button type="P1_BUTTON5" tag=":AN1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":AN1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Left">
         <mapping type="standard" name="JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON6" tag=":AN2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":AN2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Bot-Right">
         <mapping type="standard" name="JOY_lsdown OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON7" tag=":AN2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON7">
+      <button type="P1_BUTTON7" tag=":AN2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Bottom">
         <mapping type="standard" name="JOY_lsdown" />
       </button>
-      <button type="P1_BUTTON8" tag=":AN2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON8">
+      <button type="P1_BUTTON8" tag=":AN2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Bot-Left">
         <mapping type="standard" name="JOY_lsdown OR JOY_lsleft" />
       </button>
       <button type="P1_BUTTON1" tag=":IN1" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON1">
@@ -34,25 +34,25 @@
       <button type="P1_BUTTON1" tag=":AN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON1">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":AN0" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":AN0" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Top">
         <mapping type="standard" name="JOY_lsup" />
       </button>
-      <button type="P1_BUTTON3" tag=":AN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":AN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Top-Left">
         <mapping type="standard" name="JOY_lsup OR JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON4" tag=":AN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":AN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Right">
         <mapping type="standard" name="JOY_lsright" />
       </button>
-      <button type="P1_BUTTON5" tag=":AN1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":AN1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Left">
         <mapping type="standard" name="JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON6" tag=":AN2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":AN2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Bot-Right">
         <mapping type="standard" name="JOY_lsdown OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON7" tag=":AN2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON7">
+      <button type="P1_BUTTON7" tag=":AN2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Bottom">
         <mapping type="standard" name="JOY_lsdown" />
       </button>
-      <button type="P1_BUTTON8" tag=":AN2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON8">
+      <button type="P1_BUTTON8" tag=":AN2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Bot-Left">
         <mapping type="standard" name="JOY_lsdown OR JOY_lsleft" />
       </button>
       <button type="P1_BUTTON1" tag=":IN1" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON1">
@@ -63,25 +63,25 @@
       <button type="P1_BUTTON1" tag=":AN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON1">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON2" tag=":AN0" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":AN0" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Top">
         <mapping type="standard" name="JOY_lsup" />
       </button>
-      <button type="P1_BUTTON3" tag=":AN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":AN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Top-Left">
         <mapping type="standard" name="JOY_lsup OR JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON4" tag=":AN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":AN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Right">
         <mapping type="standard" name="JOY_lsright" />
       </button>
-      <button type="P1_BUTTON5" tag=":AN1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":AN1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Left">
         <mapping type="standard" name="JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON6" tag=":AN2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":AN2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Bot-Right">
         <mapping type="standard" name="JOY_lsdown OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON7" tag=":AN2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON7">
+      <button type="P1_BUTTON7" tag=":AN2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Bottom">
         <mapping type="standard" name="JOY_lsdown" />
       </button>
-      <button type="P1_BUTTON8" tag=":AN2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON8">
+      <button type="P1_BUTTON8" tag=":AN2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Bot-Left">
         <mapping type="standard" name="JOY_lsdown OR JOY_lsleft" />
       </button>
       <button type="P1_BUTTON1" tag=":IN1" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON1">
@@ -92,25 +92,25 @@
       <button type="P1_BUTTON1" tag=":AN0" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON1">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":AN0" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":AN0" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Top">
         <mapping type="standard" name="JOY_lsup" />
       </button>
-      <button type="P1_BUTTON3" tag=":AN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":AN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Top-Left">
         <mapping type="standard" name="JOY_lsup OR JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON4" tag=":AN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":AN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Right">
         <mapping type="standard" name="JOY_lsright" />
       </button>
-      <button type="P1_BUTTON5" tag=":AN1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":AN1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Left">
         <mapping type="standard" name="JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON6" tag=":AN2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":AN2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Bot-Right">
         <mapping type="standard" name="JOY_lsdown OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON7" tag=":AN2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON7">
+      <button type="P1_BUTTON7" tag=":AN2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Bottom">
         <mapping type="standard" name="JOY_lsdown" />
       </button>
-      <button type="P1_BUTTON8" tag=":AN2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON8">
+      <button type="P1_BUTTON8" tag=":AN2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Bot-Left">
         <mapping type="standard" name="JOY_lsdown OR JOY_lsleft" />
       </button>
       <button type="P1_BUTTON1" tag=":IN1" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON1">

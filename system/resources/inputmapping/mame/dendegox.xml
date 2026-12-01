@@ -12,7 +12,7 @@
         <mapping type="increment" name="JOY_lsup" />
         <mapping type="decrement" name="JOY_lsdown" />
       </button>
-      <button type="P1_BUTTON1" tag=":UNUSED" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":UNUSED" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Horn Pedal">
         <mapping type="standard" name="JOY_south" />
       </button>
     </layout>

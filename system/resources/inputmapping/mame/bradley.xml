@@ -5,31 +5,31 @@
       <button type="P1_BUTTON1" tag=":1808" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON1">
         <mapping type="standard" name="JOY_r2trigger" />
       </button>
-      <button type="P1_BUTTON2" tag=":1808" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":1808" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Armor Piercing (Single Shot)">
         <mapping type="standard" name="JOY_down" />
       </button>
-      <button type="P1_BUTTON3" tag=":1808" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":1808" mask="8" defvalue="8" x="30" y="60" color="Blue" function="High Explosive (Single Shot)">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON4" tag=":1808" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":1808" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Armor Piercing (Low Rate)">
         <mapping type="standard" name="JOY_left" />
       </button>
-      <button type="P1_BUTTON5" tag=":1808" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":1808" mask="32" defvalue="32" x="30" y="60" color="Blue" function="High Explosive (Low Rate)">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON6" tag=":1808" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":1808" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Armor Piercing (High Rate)">
         <mapping type="standard" name="JOY_up" />
       </button>
-      <button type="P1_BUTTON7" tag=":1808" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON7">
+      <button type="P1_BUTTON7" tag=":1808" mask="128" defvalue="128" x="30" y="60" color="Blue" function="High Explosive (High Rate)">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON9" tag=":1809" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON9">
+      <button type="P1_BUTTON9" tag=":1809" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Select TOW Missiles">
         <mapping type="standard" name="JOY_l1" />
       </button>
-      <button type="P1_BUTTON8" tag=":1809" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_BUTTON8">
+      <button type="P1_BUTTON8" tag=":1809" mask="8" defvalue="8" x="30" y="60" color="Blue" function="7.62 mm Machine Gun">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON10" tag=":1809" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON10">
+      <button type="P1_BUTTON10" tag=":1809" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Magnification Toggle">
         <mapping type="standard" name="JOY_l2trigger" />
       </button>
       <button type="P1_AD_STICK_X" tag=":AN0" mask="255" defvalue="136" x="30" y="60" color="Blue" function="P1_AD_STICK_X">

@@ -2,22 +2,22 @@
 <game name="cybstorm" rom="cybstorm">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON4" tag=":9F0000" mask="1048576" defvalue="1048576" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":9F0000" mask="1048576" defvalue="1048576" x="30" y="60" color="Blue" function="Quick Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON5" tag=":9F0000" mask="2097152" defvalue="2097152" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":9F0000" mask="2097152" defvalue="2097152" x="30" y="60" color="Blue" function="Strong Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON6" tag=":9F0000" mask="4194304" defvalue="4194304" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":9F0000" mask="4194304" defvalue="4194304" x="30" y="60" color="Blue" function="Fierce Kick">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON1" tag=":9F0000" mask="33554432" defvalue="33554432" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":9F0000" mask="33554432" defvalue="33554432" x="30" y="60" color="Blue" function="Jab Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":9F0000" mask="67108864" defvalue="67108864" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":9F0000" mask="67108864" defvalue="67108864" x="30" y="60" color="Blue" function="Strong Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON3" tag=":9F0000" mask="134217728" defvalue="134217728" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":9F0000" mask="134217728" defvalue="134217728" x="30" y="60" color="Blue" function="Fierce Punch">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":9F0000" mask="268435456" defvalue="268435456" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -32,13 +32,13 @@
       <button type="P1_JOYSTICK_UP" tag=":9F0000" mask="2147483648" defvalue="2147483648" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON1" tag=":9F0000" mask="512" defvalue="512" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":9F0000" mask="512" defvalue="512" x="30" y="60" color="Blue" function="Jab Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":9F0000" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":9F0000" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="Strong Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON3" tag=":9F0000" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":9F0000" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="Fierce Punch">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P2_JOYSTICK_RIGHT" tag=":9F0000" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
@@ -53,33 +53,33 @@
       <button type="P2_JOYSTICK_UP" tag=":9F0000" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON4" tag=":9F0000" mask="131072" defvalue="131072" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":9F0000" mask="131072" defvalue="131072" x="30" y="60" color="Blue" function="Quick Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON5" tag=":9F0000" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="P2_BUTTON5">
+      <button type="P2_BUTTON5" tag=":9F0000" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="Strong Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON6" tag=":9F0000" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="P2_BUTTON6">
+      <button type="P2_BUTTON6" tag=":9F0000" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="Fierce Kick">
         <mapping type="standard" name="JOY_r1" />
       </button>
     </layout>
     <layout type="modern8" joystickcolor="Black">
-      <button type="P1_BUTTON4" tag=":9F0000" mask="1048576" defvalue="1048576" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":9F0000" mask="1048576" defvalue="1048576" x="30" y="60" color="Blue" function="Quick Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON5" tag=":9F0000" mask="2097152" defvalue="2097152" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":9F0000" mask="2097152" defvalue="2097152" x="30" y="60" color="Blue" function="Strong Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON6" tag=":9F0000" mask="4194304" defvalue="4194304" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":9F0000" mask="4194304" defvalue="4194304" x="30" y="60" color="Blue" function="Fierce Kick">
         <mapping type="standard" name="JOY_r2trigger" />
       </button>
-      <button type="P1_BUTTON1" tag=":9F0000" mask="33554432" defvalue="33554432" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":9F0000" mask="33554432" defvalue="33554432" x="30" y="60" color="Blue" function="Jab Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":9F0000" mask="67108864" defvalue="67108864" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":9F0000" mask="67108864" defvalue="67108864" x="30" y="60" color="Blue" function="Strong Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON3" tag=":9F0000" mask="134217728" defvalue="134217728" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":9F0000" mask="134217728" defvalue="134217728" x="30" y="60" color="Blue" function="Fierce Punch">
         <mapping type="standard" name="JOY_r1" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":9F0000" mask="268435456" defvalue="268435456" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -94,13 +94,13 @@
       <button type="P1_JOYSTICK_UP" tag=":9F0000" mask="2147483648" defvalue="2147483648" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON1" tag=":9F0000" mask="512" defvalue="512" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":9F0000" mask="512" defvalue="512" x="30" y="60" color="Blue" function="Jab Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":9F0000" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":9F0000" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="Strong Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON3" tag=":9F0000" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":9F0000" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="Fierce Punch">
         <mapping type="standard" name="JOY_r1" />
       </button>
       <button type="P2_JOYSTICK_RIGHT" tag=":9F0000" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
@@ -115,33 +115,33 @@
       <button type="P2_JOYSTICK_UP" tag=":9F0000" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON4" tag=":9F0000" mask="131072" defvalue="131072" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":9F0000" mask="131072" defvalue="131072" x="30" y="60" color="Blue" function="Quick Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON5" tag=":9F0000" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="P2_BUTTON5">
+      <button type="P2_BUTTON5" tag=":9F0000" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="Strong Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON6" tag=":9F0000" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="P2_BUTTON6">
+      <button type="P2_BUTTON6" tag=":9F0000" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="Fierce Kick">
         <mapping type="standard" name="JOY_r2trigger" />
       </button>
     </layout>
     <layout type="8alternative" joystickcolor="Black">
-      <button type="P1_BUTTON4" tag=":9F0000" mask="1048576" defvalue="1048576" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":9F0000" mask="1048576" defvalue="1048576" x="30" y="60" color="Blue" function="Quick Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON5" tag=":9F0000" mask="2097152" defvalue="2097152" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":9F0000" mask="2097152" defvalue="2097152" x="30" y="60" color="Blue" function="Strong Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON6" tag=":9F0000" mask="4194304" defvalue="4194304" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":9F0000" mask="4194304" defvalue="4194304" x="30" y="60" color="Blue" function="Fierce Kick">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON1" tag=":9F0000" mask="33554432" defvalue="33554432" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":9F0000" mask="33554432" defvalue="33554432" x="30" y="60" color="Blue" function="Jab Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":9F0000" mask="67108864" defvalue="67108864" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":9F0000" mask="67108864" defvalue="67108864" x="30" y="60" color="Blue" function="Strong Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON3" tag=":9F0000" mask="134217728" defvalue="134217728" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":9F0000" mask="134217728" defvalue="134217728" x="30" y="60" color="Blue" function="Fierce Punch">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":9F0000" mask="268435456" defvalue="268435456" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -156,13 +156,13 @@
       <button type="P1_JOYSTICK_UP" tag=":9F0000" mask="2147483648" defvalue="2147483648" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON1" tag=":9F0000" mask="512" defvalue="512" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":9F0000" mask="512" defvalue="512" x="30" y="60" color="Blue" function="Jab Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":9F0000" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":9F0000" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="Strong Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON3" tag=":9F0000" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":9F0000" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="Fierce Punch">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P2_JOYSTICK_RIGHT" tag=":9F0000" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
@@ -177,33 +177,33 @@
       <button type="P2_JOYSTICK_UP" tag=":9F0000" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON4" tag=":9F0000" mask="131072" defvalue="131072" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":9F0000" mask="131072" defvalue="131072" x="30" y="60" color="Blue" function="Quick Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON5" tag=":9F0000" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="P2_BUTTON5">
+      <button type="P2_BUTTON5" tag=":9F0000" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="Strong Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON6" tag=":9F0000" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="P2_BUTTON6">
+      <button type="P2_BUTTON6" tag=":9F0000" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="Fierce Kick">
         <mapping type="standard" name="JOY_r1" />
       </button>
     </layout>
     <layout type="6alternative" joystickcolor="Black">
-      <button type="P1_BUTTON4" tag=":9F0000" mask="1048576" defvalue="1048576" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":9F0000" mask="1048576" defvalue="1048576" x="30" y="60" color="Blue" function="Quick Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON5" tag=":9F0000" mask="2097152" defvalue="2097152" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":9F0000" mask="2097152" defvalue="2097152" x="30" y="60" color="Blue" function="Strong Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON6" tag=":9F0000" mask="4194304" defvalue="4194304" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":9F0000" mask="4194304" defvalue="4194304" x="30" y="60" color="Blue" function="Fierce Kick">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON1" tag=":9F0000" mask="33554432" defvalue="33554432" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":9F0000" mask="33554432" defvalue="33554432" x="30" y="60" color="Blue" function="Jab Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":9F0000" mask="67108864" defvalue="67108864" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":9F0000" mask="67108864" defvalue="67108864" x="30" y="60" color="Blue" function="Strong Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON3" tag=":9F0000" mask="134217728" defvalue="134217728" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":9F0000" mask="134217728" defvalue="134217728" x="30" y="60" color="Blue" function="Fierce Punch">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":9F0000" mask="268435456" defvalue="268435456" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -218,13 +218,13 @@
       <button type="P1_JOYSTICK_UP" tag=":9F0000" mask="2147483648" defvalue="2147483648" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON1" tag=":9F0000" mask="512" defvalue="512" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":9F0000" mask="512" defvalue="512" x="30" y="60" color="Blue" function="Jab Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":9F0000" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":9F0000" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="Strong Punch">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON3" tag=":9F0000" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":9F0000" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="Fierce Punch">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P2_JOYSTICK_RIGHT" tag=":9F0000" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
@@ -239,13 +239,13 @@
       <button type="P2_JOYSTICK_UP" tag=":9F0000" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON4" tag=":9F0000" mask="131072" defvalue="131072" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":9F0000" mask="131072" defvalue="131072" x="30" y="60" color="Blue" function="Quick Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON5" tag=":9F0000" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="P2_BUTTON5">
+      <button type="P2_BUTTON5" tag=":9F0000" mask="262144" defvalue="262144" x="30" y="60" color="Blue" function="Strong Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON6" tag=":9F0000" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="P2_BUTTON6">
+      <button type="P2_BUTTON6" tag=":9F0000" mask="524288" defvalue="524288" x="30" y="60" color="Blue" function="Fierce Kick">
         <mapping type="standard" name="JOY_r1" />
       </button>
     </layout>

@@ -14,16 +14,16 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":edge:joy:JOY1" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON1" tag=":edge:joy:JOY1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":edge:joy:JOY1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":edge:joy:JOY1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":edge:joy:JOY1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Jump">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON3" tag=":edge:joy:JOY1" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":edge:joy:JOY1" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Grenade">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON4" tag=":edge:joy:JOY1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":edge:joy:JOY1" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Special">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P2_JOYSTICK_UP" tag=":edge:joy:JOY2" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
@@ -38,16 +38,16 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":edge:joy:JOY2" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON1" tag=":edge:joy:JOY2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":edge:joy:JOY2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":edge:joy:JOY2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":edge:joy:JOY2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Jump">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON3" tag=":edge:joy:JOY2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":edge:joy:JOY2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Grenade">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON4" tag=":edge:joy:JOY2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":edge:joy:JOY2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Special">
         <mapping type="standard" name="JOY_north" />
       </button>
     </layout>
@@ -88,16 +88,16 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":edge:joy:JOY2" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON1" tag=":edge:joy:JOY2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":edge:joy:JOY2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":edge:joy:JOY2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":edge:joy:JOY2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Jump">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON3" tag=":edge:joy:JOY2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":edge:joy:JOY2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Grenade">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P2_BUTTON4" tag=":edge:joy:JOY2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":edge:joy:JOY2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Special">
         <mapping type="standard" name="JOY_l1" />
       </button>
     </layout>
@@ -138,16 +138,16 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":edge:joy:JOY2" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON1" tag=":edge:joy:JOY2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":edge:joy:JOY2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON2" tag=":edge:joy:JOY2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":edge:joy:JOY2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Jump">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON3" tag=":edge:joy:JOY2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":edge:joy:JOY2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Grenade">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P2_BUTTON4" tag=":edge:joy:JOY2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":edge:joy:JOY2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Special">
         <mapping type="standard" name="JOY_r2trigger" />
       </button>
     </layout>
@@ -188,16 +188,16 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":edge:joy:JOY2" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON1" tag=":edge:joy:JOY2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":edge:joy:JOY2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON2" tag=":edge:joy:JOY2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":edge:joy:JOY2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Jump">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON3" tag=":edge:joy:JOY2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":edge:joy:JOY2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Grenade">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON4" tag=":edge:joy:JOY2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":edge:joy:JOY2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Special">
         <mapping type="standard" name="JOY_l1" />
       </button>
     </layout>

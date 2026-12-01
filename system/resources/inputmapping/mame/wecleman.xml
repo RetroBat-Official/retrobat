@@ -7,10 +7,10 @@
         <mapping type="increment" name="NONE" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN0" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN0" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Shift">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="64" defvalue="0" x="30" y="60" color="Blue" function="Brake">
         <mapping type="standard" name="JOY_l2trigger" />
       </button>
       <button type="P1_PADDLE" tag=":STEER" mask="255" defvalue="128" x="30" y="60" color="Blue" function="P1_PADDLE">

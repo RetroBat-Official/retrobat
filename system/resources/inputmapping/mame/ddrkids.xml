@@ -2,10 +2,10 @@
 <game name="ddrkids" rom="ddrkids">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON2" tag=":PORT_F" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":PORT_F" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Select R">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON1" tag=":PORT_F" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":PORT_F" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Select L">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P1_BUTTON4" tag=":PORT_L" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON4">
@@ -28,10 +28,10 @@
       </button>
     </layout>
     <layout type="modern8" joystickcolor="Black">
-      <button type="P1_BUTTON2" tag=":PORT_F" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":PORT_F" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Select R">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON1" tag=":PORT_F" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":PORT_F" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Select L">
         <mapping type="standard" name="JOY_west" />
       </button>
       <button type="P1_BUTTON4" tag=":PORT_L" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON4">
@@ -54,10 +54,10 @@
       </button>
     </layout>
     <layout type="8alternative" joystickcolor="Black">
-      <button type="P1_BUTTON2" tag=":PORT_F" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":PORT_F" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Select R">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON1" tag=":PORT_F" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":PORT_F" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Select L">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_BUTTON4" tag=":PORT_L" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON4">
@@ -80,10 +80,10 @@
       </button>
     </layout>
     <layout type="6alternative" joystickcolor="Black">
-      <button type="P1_BUTTON2" tag=":PORT_F" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":PORT_F" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Select R">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON1" tag=":PORT_F" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":PORT_F" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Select L">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_BUTTON4" tag=":PORT_L" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON4">

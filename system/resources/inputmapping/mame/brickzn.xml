@@ -2,7 +2,7 @@
 <game name="brickzn" rom="brickzn">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":CHEATS" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":CHEATS" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Finish Stage (Cheat)">
         <mapping type="standard" name="NONE" />
       </button>
       <button type="P1_JOYSTICK_LEFT" tag=":P1" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_JOYSTICK_LEFT">

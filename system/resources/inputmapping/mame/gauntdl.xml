@@ -54,13 +54,13 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":8WAY_P1" mask="8" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON1" tag=":8WAY_P1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":8WAY_P1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Fight">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":8WAY_P1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":8WAY_P1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Magic">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON3" tag=":8WAY_P1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":8WAY_P1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="Turbo">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P2_JOYSTICK_UP" tag=":8WAY_P2" mask="256" defvalue="0" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
@@ -75,13 +75,13 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":8WAY_P2" mask="2048" defvalue="0" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON1" tag=":8WAY_P2" mask="4096" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":8WAY_P2" mask="4096" defvalue="0" x="30" y="60" color="Blue" function="Fight">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":8WAY_P2" mask="8192" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":8WAY_P2" mask="8192" defvalue="0" x="30" y="60" color="Blue" function="Magic">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON3" tag=":8WAY_P2" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":8WAY_P2" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="Turbo">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P3_JOYSTICK_UP" tag=":8WAY_P3" mask="1" defvalue="0" x="30" y="60" color="Blue" function="P3_JOYSTICK_UP">
@@ -96,13 +96,13 @@
       <button type="P3_JOYSTICK_RIGHT" tag=":8WAY_P3" mask="8" defvalue="0" x="30" y="60" color="Blue" function="P3_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P3_BUTTON1" tag=":8WAY_P3" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P3_BUTTON1">
+      <button type="P3_BUTTON1" tag=":8WAY_P3" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Fight">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P3_BUTTON2" tag=":8WAY_P3" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P3_BUTTON2">
+      <button type="P3_BUTTON2" tag=":8WAY_P3" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Magic">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P3_BUTTON3" tag=":8WAY_P3" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P3_BUTTON3">
+      <button type="P3_BUTTON3" tag=":8WAY_P3" mask="64" defvalue="0" x="30" y="60" color="Blue" function="Turbo">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P4_JOYSTICK_UP" tag=":8WAY_P4" mask="256" defvalue="0" x="30" y="60" color="Blue" function="P4_JOYSTICK_UP">
@@ -117,13 +117,13 @@
       <button type="P4_JOYSTICK_RIGHT" tag=":8WAY_P4" mask="2048" defvalue="0" x="30" y="60" color="Blue" function="P4_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P4_BUTTON1" tag=":8WAY_P4" mask="4096" defvalue="0" x="30" y="60" color="Blue" function="P4_BUTTON1">
+      <button type="P4_BUTTON1" tag=":8WAY_P4" mask="4096" defvalue="0" x="30" y="60" color="Blue" function="Fight">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P4_BUTTON2" tag=":8WAY_P4" mask="8192" defvalue="0" x="30" y="60" color="Blue" function="P4_BUTTON2">
+      <button type="P4_BUTTON2" tag=":8WAY_P4" mask="8192" defvalue="0" x="30" y="60" color="Blue" function="Magic">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P4_BUTTON3" tag=":8WAY_P4" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="P4_BUTTON3">
+      <button type="P4_BUTTON3" tag=":8WAY_P4" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="Turbo">
         <mapping type="standard" name="JOY_east" />
       </button>
     </layout>

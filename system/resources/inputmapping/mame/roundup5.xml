@@ -2,16 +2,16 @@
 <game name="roundup5" rom="roundup5">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON1" tag=":IN0" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN0" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Accelerator">
         <mapping type="standard" name="JOY_r2trigger" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN0" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN0" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Brake">
         <mapping type="standard" name="JOY_l2trigger" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN0" mask="8" defvalue="8" x="30" y="60" color="Blue" function="Shift">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON4" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":IN0" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Turbo">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_AD_STICK_X" tag=":STICKX" mask="255" defvalue="127" x="30" y="60" color="Blue" function="P1_AD_STICK_X">

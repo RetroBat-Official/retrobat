@@ -2,7 +2,7 @@
 <game name="topland" rom="topland">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON1" tag=":IN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN0" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Door Switch">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P2_AD_STICK_X" tag=":yokectrl:STICK_X" mask="4095" defvalue="0" x="30" y="60" color="Blue" function="P2_AD_STICK_X">

@@ -14,10 +14,10 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":PLAYERS12" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON1" tag=":PLAYERS12" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":PLAYERS12" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":PLAYERS12" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":PLAYERS12" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P2_JOYSTICK_UP" tag=":PLAYERS12" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
@@ -32,10 +32,10 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":PLAYERS12" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON1" tag=":PLAYERS12" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":PLAYERS12" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":PLAYERS12" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":PLAYERS12" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P3_JOYSTICK_UP" tag=":PLAYERS34" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P3_JOYSTICK_UP">
@@ -50,10 +50,10 @@
       <button type="P3_JOYSTICK_RIGHT" tag=":PLAYERS34" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P3_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P3_BUTTON1" tag=":PLAYERS34" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P3_BUTTON1">
+      <button type="P3_BUTTON1" tag=":PLAYERS34" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P3_BUTTON2" tag=":PLAYERS34" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P3_BUTTON2">
+      <button type="P3_BUTTON2" tag=":PLAYERS34" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P4_JOYSTICK_UP" tag=":PLAYERS34" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P4_JOYSTICK_UP">
@@ -68,10 +68,10 @@
       <button type="P4_JOYSTICK_RIGHT" tag=":PLAYERS34" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P4_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P4_BUTTON1" tag=":PLAYERS34" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P4_BUTTON1">
+      <button type="P4_BUTTON1" tag=":PLAYERS34" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P4_BUTTON2" tag=":PLAYERS34" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P4_BUTTON2">
+      <button type="P4_BUTTON2" tag=":PLAYERS34" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_south" />
       </button>
     </layout>
@@ -88,10 +88,10 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":PLAYERS12" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON1" tag=":PLAYERS12" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":PLAYERS12" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":PLAYERS12" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":PLAYERS12" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P2_JOYSTICK_UP" tag=":PLAYERS12" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
@@ -106,10 +106,10 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":PLAYERS12" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON1" tag=":PLAYERS12" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":PLAYERS12" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":PLAYERS12" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":PLAYERS12" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P3_JOYSTICK_UP" tag=":PLAYERS34" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P3_JOYSTICK_UP">
@@ -124,10 +124,10 @@
       <button type="P3_JOYSTICK_RIGHT" tag=":PLAYERS34" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P3_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P3_BUTTON1" tag=":PLAYERS34" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P3_BUTTON1">
+      <button type="P3_BUTTON1" tag=":PLAYERS34" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P3_BUTTON2" tag=":PLAYERS34" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P3_BUTTON2">
+      <button type="P3_BUTTON2" tag=":PLAYERS34" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P4_JOYSTICK_UP" tag=":PLAYERS34" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P4_JOYSTICK_UP">
@@ -142,10 +142,10 @@
       <button type="P4_JOYSTICK_RIGHT" tag=":PLAYERS34" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P4_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P4_BUTTON1" tag=":PLAYERS34" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P4_BUTTON1">
+      <button type="P4_BUTTON1" tag=":PLAYERS34" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P4_BUTTON2" tag=":PLAYERS34" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P4_BUTTON2">
+      <button type="P4_BUTTON2" tag=":PLAYERS34" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_north" />
       </button>
     </layout>
@@ -162,10 +162,10 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":PLAYERS12" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON1" tag=":PLAYERS12" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":PLAYERS12" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON2" tag=":PLAYERS12" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":PLAYERS12" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P2_JOYSTICK_UP" tag=":PLAYERS12" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
@@ -180,10 +180,10 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":PLAYERS12" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON1" tag=":PLAYERS12" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":PLAYERS12" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON2" tag=":PLAYERS12" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":PLAYERS12" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P3_JOYSTICK_UP" tag=":PLAYERS34" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P3_JOYSTICK_UP">
@@ -198,10 +198,10 @@
       <button type="P3_JOYSTICK_RIGHT" tag=":PLAYERS34" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P3_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P3_BUTTON1" tag=":PLAYERS34" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P3_BUTTON1">
+      <button type="P3_BUTTON1" tag=":PLAYERS34" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P3_BUTTON2" tag=":PLAYERS34" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P3_BUTTON2">
+      <button type="P3_BUTTON2" tag=":PLAYERS34" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P4_JOYSTICK_UP" tag=":PLAYERS34" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P4_JOYSTICK_UP">
@@ -216,10 +216,10 @@
       <button type="P4_JOYSTICK_RIGHT" tag=":PLAYERS34" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P4_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P4_BUTTON1" tag=":PLAYERS34" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P4_BUTTON1">
+      <button type="P4_BUTTON1" tag=":PLAYERS34" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P4_BUTTON2" tag=":PLAYERS34" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P4_BUTTON2">
+      <button type="P4_BUTTON2" tag=":PLAYERS34" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_east" />
       </button>
     </layout>
@@ -236,10 +236,10 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":PLAYERS12" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON1" tag=":PLAYERS12" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":PLAYERS12" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":PLAYERS12" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":PLAYERS12" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P2_JOYSTICK_UP" tag=":PLAYERS12" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
@@ -254,10 +254,10 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":PLAYERS12" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON1" tag=":PLAYERS12" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":PLAYERS12" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON2" tag=":PLAYERS12" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":PLAYERS12" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P3_JOYSTICK_UP" tag=":PLAYERS34" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P3_JOYSTICK_UP">
@@ -272,10 +272,10 @@
       <button type="P3_JOYSTICK_RIGHT" tag=":PLAYERS34" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P3_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P3_BUTTON1" tag=":PLAYERS34" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P3_BUTTON1">
+      <button type="P3_BUTTON1" tag=":PLAYERS34" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P3_BUTTON2" tag=":PLAYERS34" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P3_BUTTON2">
+      <button type="P3_BUTTON2" tag=":PLAYERS34" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P4_JOYSTICK_UP" tag=":PLAYERS34" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P4_JOYSTICK_UP">
@@ -290,10 +290,10 @@
       <button type="P4_JOYSTICK_RIGHT" tag=":PLAYERS34" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P4_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P4_BUTTON1" tag=":PLAYERS34" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P4_BUTTON1">
+      <button type="P4_BUTTON1" tag=":PLAYERS34" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="Shoot">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P4_BUTTON2" tag=":PLAYERS34" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P4_BUTTON2">
+      <button type="P4_BUTTON2" tag=":PLAYERS34" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="Pass">
         <mapping type="standard" name="JOY_north" />
       </button>
     </layout>

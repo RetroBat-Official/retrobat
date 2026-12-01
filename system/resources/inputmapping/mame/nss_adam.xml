@@ -2,16 +2,16 @@
 <game name="nss_adam" rom="nss_adam">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":SERIAL1_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":SERIAL1_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Button R">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON6" tag=":SERIAL1_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":SERIAL1_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Button L">
         <mapping type="standard" name="JOY_l1" />
       </button>
-      <button type="P1_BUTTON5" tag=":SERIAL1_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":SERIAL1_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="Button X">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON2" tag=":SERIAL1_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":SERIAL1_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="Button A">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":SERIAL1_DATA1" mask="256" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -26,22 +26,22 @@
       <button type="P1_JOYSTICK_UP" tag=":SERIAL1_DATA1" mask="2048" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P1_BUTTON4" tag=":SERIAL1_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":SERIAL1_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="Button Y">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON1" tag=":SERIAL1_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":SERIAL1_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="Button B">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON3" tag=":SERIAL2_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":SERIAL2_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Button R">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P2_BUTTON6" tag=":SERIAL2_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON6">
+      <button type="P2_BUTTON6" tag=":SERIAL2_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Button L">
         <mapping type="standard" name="JOY_l1" />
       </button>
-      <button type="P2_BUTTON5" tag=":SERIAL2_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON5">
+      <button type="P2_BUTTON5" tag=":SERIAL2_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="Button X">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON2" tag=":SERIAL2_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":SERIAL2_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="Button A">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P2_JOYSTICK_RIGHT" tag=":SERIAL2_DATA1" mask="256" defvalue="0" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
@@ -56,24 +56,24 @@
       <button type="P2_JOYSTICK_UP" tag=":SERIAL2_DATA1" mask="2048" defvalue="0" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON4" tag=":SERIAL2_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":SERIAL2_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="Button Y">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON1" tag=":SERIAL2_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":SERIAL2_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="Button B">
         <mapping type="standard" name="JOY_south" />
       </button>
     </layout>
     <layout type="modern8" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":SERIAL1_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":SERIAL1_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Button R">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON6" tag=":SERIAL1_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":SERIAL1_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Button L">
         <mapping type="standard" name="JOY_r2trigger" />
       </button>
-      <button type="P1_BUTTON5" tag=":SERIAL1_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":SERIAL1_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="Button X">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON2" tag=":SERIAL1_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":SERIAL1_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="Button A">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":SERIAL1_DATA1" mask="256" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -88,22 +88,22 @@
       <button type="P1_JOYSTICK_UP" tag=":SERIAL1_DATA1" mask="2048" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P1_BUTTON4" tag=":SERIAL1_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":SERIAL1_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="Button Y">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON1" tag=":SERIAL1_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":SERIAL1_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="Button B">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON3" tag=":SERIAL2_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":SERIAL2_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Button R">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P2_BUTTON6" tag=":SERIAL2_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON6">
+      <button type="P2_BUTTON6" tag=":SERIAL2_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Button L">
         <mapping type="standard" name="JOY_r2trigger" />
       </button>
-      <button type="P2_BUTTON5" tag=":SERIAL2_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON5">
+      <button type="P2_BUTTON5" tag=":SERIAL2_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="Button X">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON2" tag=":SERIAL2_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":SERIAL2_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="Button A">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P2_JOYSTICK_RIGHT" tag=":SERIAL2_DATA1" mask="256" defvalue="0" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
@@ -118,24 +118,24 @@
       <button type="P2_JOYSTICK_UP" tag=":SERIAL2_DATA1" mask="2048" defvalue="0" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON4" tag=":SERIAL2_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":SERIAL2_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="Button Y">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON1" tag=":SERIAL2_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":SERIAL2_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="Button B">
         <mapping type="standard" name="JOY_west" />
       </button>
     </layout>
     <layout type="8alternative" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":SERIAL1_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":SERIAL1_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Button R">
         <mapping type="standard" name="JOY_l1" />
       </button>
-      <button type="P1_BUTTON6" tag=":SERIAL1_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":SERIAL1_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Button L">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON5" tag=":SERIAL1_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":SERIAL1_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="Button X">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON2" tag=":SERIAL1_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":SERIAL1_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="Button A">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":SERIAL1_DATA1" mask="256" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -150,22 +150,22 @@
       <button type="P1_JOYSTICK_UP" tag=":SERIAL1_DATA1" mask="2048" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P1_BUTTON4" tag=":SERIAL1_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":SERIAL1_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="Button Y">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON1" tag=":SERIAL1_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":SERIAL1_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="Button B">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON3" tag=":SERIAL2_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":SERIAL2_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Button R">
         <mapping type="standard" name="JOY_l1" />
       </button>
-      <button type="P2_BUTTON6" tag=":SERIAL2_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON6">
+      <button type="P2_BUTTON6" tag=":SERIAL2_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Button L">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P2_BUTTON5" tag=":SERIAL2_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON5">
+      <button type="P2_BUTTON5" tag=":SERIAL2_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="Button X">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON2" tag=":SERIAL2_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":SERIAL2_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="Button A">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P2_JOYSTICK_RIGHT" tag=":SERIAL2_DATA1" mask="256" defvalue="0" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
@@ -180,24 +180,24 @@
       <button type="P2_JOYSTICK_UP" tag=":SERIAL2_DATA1" mask="2048" defvalue="0" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON4" tag=":SERIAL2_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":SERIAL2_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="Button Y">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON1" tag=":SERIAL2_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":SERIAL2_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="Button B">
         <mapping type="standard" name="JOY_west" />
       </button>
     </layout>
     <layout type="6alternative" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":SERIAL1_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":SERIAL1_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Button R">
         <mapping type="standard" name="JOY_l1" />
       </button>
-      <button type="P1_BUTTON6" tag=":SERIAL1_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":SERIAL1_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Button L">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P1_BUTTON5" tag=":SERIAL1_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":SERIAL1_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="Button X">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON2" tag=":SERIAL1_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":SERIAL1_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="Button A">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P1_JOYSTICK_RIGHT" tag=":SERIAL1_DATA1" mask="256" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
@@ -212,22 +212,22 @@
       <button type="P1_JOYSTICK_UP" tag=":SERIAL1_DATA1" mask="2048" defvalue="0" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P1_BUTTON4" tag=":SERIAL1_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":SERIAL1_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="Button Y">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON1" tag=":SERIAL1_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":SERIAL1_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="Button B">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON3" tag=":SERIAL2_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":SERIAL2_DATA1" mask="16" defvalue="0" x="30" y="60" color="Blue" function="Button R">
         <mapping type="standard" name="JOY_l1" />
       </button>
-      <button type="P2_BUTTON6" tag=":SERIAL2_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON6">
+      <button type="P2_BUTTON6" tag=":SERIAL2_DATA1" mask="32" defvalue="0" x="30" y="60" color="Blue" function="Button L">
         <mapping type="standard" name="JOY_r1" />
       </button>
-      <button type="P2_BUTTON5" tag=":SERIAL2_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON5">
+      <button type="P2_BUTTON5" tag=":SERIAL2_DATA1" mask="64" defvalue="0" x="30" y="60" color="Blue" function="Button X">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON2" tag=":SERIAL2_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":SERIAL2_DATA1" mask="128" defvalue="0" x="30" y="60" color="Blue" function="Button A">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P2_JOYSTICK_RIGHT" tag=":SERIAL2_DATA1" mask="256" defvalue="0" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
@@ -242,10 +242,10 @@
       <button type="P2_JOYSTICK_UP" tag=":SERIAL2_DATA1" mask="2048" defvalue="0" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
         <mapping type="standard" name="JOY_up OR JOY_lsup" />
       </button>
-      <button type="P2_BUTTON4" tag=":SERIAL2_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON4">
+      <button type="P2_BUTTON4" tag=":SERIAL2_DATA1" mask="16384" defvalue="0" x="30" y="60" color="Blue" function="Button Y">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON1" tag=":SERIAL2_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":SERIAL2_DATA1" mask="32768" defvalue="0" x="30" y="60" color="Blue" function="Button B">
         <mapping type="standard" name="JOY_west" />
       </button>
     </layout>

@@ -2,7 +2,7 @@
 <game name="ninclown" rom="ninclown">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":60" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":60" mask="256" defvalue="256" x="30" y="60" color="Blue" function="Throw">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P1_JOYSTICK_UP" tag=":60" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
@@ -17,13 +17,13 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":60" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON2" tag=":60" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":60" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON1" tag=":60" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":60" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON3" tag=":80" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":80" mask="256" defvalue="256" x="30" y="60" color="Blue" function="Throw">
         <mapping type="standard" name="JOY_east" />
       </button>
       <button type="P2_JOYSTICK_UP" tag=":80" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
@@ -38,15 +38,15 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":80" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON2" tag=":80" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":80" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="Kick">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON1" tag=":80" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":80" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
     </layout>
     <layout type="modern8" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":60" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":60" mask="256" defvalue="256" x="30" y="60" color="Blue" function="Throw">
         <mapping type="standard" name="JOY_r1" />
       </button>
       <button type="P1_JOYSTICK_UP" tag=":60" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
@@ -61,13 +61,13 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":60" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON2" tag=":60" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":60" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="Kick">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON1" tag=":60" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":60" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON3" tag=":80" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":80" mask="256" defvalue="256" x="30" y="60" color="Blue" function="Throw">
         <mapping type="standard" name="JOY_r1" />
       </button>
       <button type="P2_JOYSTICK_UP" tag=":80" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
@@ -82,15 +82,15 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":80" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON2" tag=":80" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":80" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="Kick">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON1" tag=":80" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":80" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
     </layout>
     <layout type="8alternative" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":60" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":60" mask="256" defvalue="256" x="30" y="60" color="Blue" function="Throw">
         <mapping type="standard" name="JOY_r1" />
       </button>
       <button type="P1_JOYSTICK_UP" tag=":60" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
@@ -105,13 +105,13 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":60" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON2" tag=":60" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":60" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON1" tag=":60" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":60" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="Punch">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P2_BUTTON3" tag=":80" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":80" mask="256" defvalue="256" x="30" y="60" color="Blue" function="Throw">
         <mapping type="standard" name="JOY_r1" />
       </button>
       <button type="P2_JOYSTICK_UP" tag=":80" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
@@ -126,15 +126,15 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":80" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON2" tag=":80" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":80" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="Kick">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P2_BUTTON1" tag=":80" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":80" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="Punch">
         <mapping type="standard" name="JOY_south" />
       </button>
     </layout>
     <layout type="6alternative" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":60" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":60" mask="256" defvalue="256" x="30" y="60" color="Blue" function="Throw">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P1_JOYSTICK_UP" tag=":60" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P1_JOYSTICK_UP">
@@ -149,13 +149,13 @@
       <button type="P1_JOYSTICK_RIGHT" tag=":60" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P1_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P1_BUTTON2" tag=":60" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":60" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="Kick">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON1" tag=":60" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":60" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P2_BUTTON3" tag=":80" mask="256" defvalue="256" x="30" y="60" color="Blue" function="P2_BUTTON3">
+      <button type="P2_BUTTON3" tag=":80" mask="256" defvalue="256" x="30" y="60" color="Blue" function="Throw">
         <mapping type="standard" name="JOY_l1" />
       </button>
       <button type="P2_JOYSTICK_UP" tag=":80" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P2_JOYSTICK_UP">
@@ -170,10 +170,10 @@
       <button type="P2_JOYSTICK_RIGHT" tag=":80" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P2_JOYSTICK_RIGHT">
         <mapping type="standard" name="JOY_right OR JOY_lsright" />
       </button>
-      <button type="P2_BUTTON2" tag=":80" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="P2_BUTTON2">
+      <button type="P2_BUTTON2" tag=":80" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="Kick">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P2_BUTTON1" tag=":80" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="P2_BUTTON1">
+      <button type="P2_BUTTON1" tag=":80" mask="32768" defvalue="32768" x="30" y="60" color="Blue" function="Punch">
         <mapping type="standard" name="JOY_west" />
       </button>
     </layout>

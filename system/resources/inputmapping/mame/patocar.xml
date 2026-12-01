@@ -14,7 +14,7 @@
       <button type="P1_BUTTON5" tag=":PORTB" mask="12" defvalue="12" x="30" y="60" color="Blue" function="P1_BUTTON5">
         <mapping type="standard" name="NONE" />
       </button>
-      <button type="P1_BUTTON1" tag=":PORTC" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":PORTC" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Power Button">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_TRACKBALL_X" tag=":PORTG.0" mask="65535" defvalue="0" x="30" y="60" color="Blue" function="P1_TRACKBALL_X">

@@ -10,28 +10,28 @@
         <mapping type="standard" name="JOY_l2" />
         <mapping type="increment" name="NONE" />
       </button>
-      <button type="P1_BUTTON8" tag=":IN0" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="P1_BUTTON8">
+      <button type="P1_BUTTON8" tag=":IN0" mask="1024" defvalue="1024" x="30" y="60" color="Blue" function="4th Gear">
         <mapping type="standard" name="JOY_rsright" />
       </button>
-      <button type="P1_BUTTON7" tag=":IN0" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="P1_BUTTON7">
+      <button type="P1_BUTTON7" tag=":IN0" mask="2048" defvalue="2048" x="30" y="60" color="Blue" function="3rd Gear">
         <mapping type="standard" name="JOY_rsleft" />
       </button>
-      <button type="P1_BUTTON6" tag=":IN0" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":IN0" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="2nd Gear">
         <mapping type="standard" name="JOY_rsdown" />
       </button>
-      <button type="P1_BUTTON5" tag=":IN0" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":IN0" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="1st Gear">
         <mapping type="standard" name="JOY_rsup" />
       </button>
-      <button type="P1_BUTTON1" tag=":IN1" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":IN1" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Radio">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON2" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":IN1" mask="16" defvalue="16" x="30" y="60" color="Blue" function="View 1">
         <mapping type="standard" name="JOY_up" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN1" mask="32" defvalue="32" x="30" y="60" color="Blue" function="View 2">
         <mapping type="standard" name="JOY_left" />
       </button>
-      <button type="P1_BUTTON4" tag=":IN1" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":IN1" mask="64" defvalue="64" x="30" y="60" color="Blue" function="View 3">
         <mapping type="standard" name="JOY_right" />
       </button>
       <button type="P1_PADDLE" tag=":WHEEL" mask="255" defvalue="128" x="30" y="60" color="Blue" function="P1_PADDLE">

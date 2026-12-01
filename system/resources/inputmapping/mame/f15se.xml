@@ -2,16 +2,16 @@
 <game name="f15se" rom="f15se">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":INPUTS_A_B" mask="512" defvalue="512" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":INPUTS_A_B" mask="512" defvalue="512" x="30" y="60" color="Blue" function="Decoy">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON1" tag=":INPUTS_C_D" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":INPUTS_C_D" mask="4096" defvalue="4096" x="30" y="60" color="Blue" function="Trigger">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON2" tag=":INPUTS_C_D" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":INPUTS_C_D" mask="8192" defvalue="8192" x="30" y="60" color="Blue" function="Missile">
         <mapping type="standard" name="JOY_south" />
       </button>
-      <button type="P1_BUTTON4" tag=":INPUTS_C_D" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":INPUTS_C_D" mask="16384" defvalue="16384" x="30" y="60" color="Blue" function="Target Select">
         <mapping type="standard" name="JOY_north" />
       </button>
       <button type="P1_AD_STICK_X" tag=":JOYSTICK_X" mask="4095" defvalue="0" x="30" y="60" color="Blue" function="P1_AD_STICK_X">

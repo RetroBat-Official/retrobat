@@ -7,7 +7,7 @@
         <mapping type="increment" name="NONE" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN0" mask="4" defvalue="0" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN0" mask="4" defvalue="0" x="30" y="60" color="Blue" function="Gear Shift">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_PEDAL" tag=":PEDAL" mask="255" defvalue="0" x="30" y="60" color="Blue" function="P1_PEDAL">

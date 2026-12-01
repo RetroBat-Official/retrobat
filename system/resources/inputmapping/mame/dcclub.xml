@@ -2,16 +2,16 @@
 <game name="dcclub" rom="dcclub">
   <layouts>
     <layout type="default" joystickcolor="Black">
-      <button type="P1_BUTTON3" tag=":P1" mask="1" defvalue="1" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":P1" mask="1" defvalue="1" x="30" y="60" color="Blue" function="Angle Left">
         <mapping type="standard" name="JOY_lsleft" />
       </button>
-      <button type="P1_BUTTON1" tag=":P1" mask="2" defvalue="2" x="30" y="60" color="Blue" function="P1_BUTTON1">
+      <button type="P1_BUTTON1" tag=":P1" mask="2" defvalue="2" x="30" y="60" color="Blue" function="Club">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON4" tag=":P1" mask="4" defvalue="4" x="30" y="60" color="Blue" function="P1_BUTTON4">
+      <button type="P1_BUTTON4" tag=":P1" mask="4" defvalue="4" x="30" y="60" color="Blue" function="Angle Right">
         <mapping type="standard" name="JOY_lsright" />
       </button>
-      <button type="P1_BUTTON2" tag=":P1" mask="8" defvalue="8" x="30" y="60" color="Blue" function="P1_BUTTON2">
+      <button type="P1_BUTTON2" tag=":P1" mask="8" defvalue="8" x="30" y="60" color="Blue" function="Stance">
         <mapping type="standard" name="JOY_south" />
       </button>
       <button type="P1_PEDAL" tag=":PADDLE" mask="255" defvalue="0" x="30" y="60" color="Blue" function="P1_PEDAL">

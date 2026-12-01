@@ -7,16 +7,16 @@
         <mapping type="increment" name="NONE" />
         <mapping type="decrement" name="NONE" />
       </button>
-      <button type="P1_BUTTON7" tag=":IN2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="P1_BUTTON7">
+      <button type="P1_BUTTON7" tag=":IN2" mask="16" defvalue="16" x="30" y="60" color="Blue" function="Weapon 3 / Test Menu Down">
         <mapping type="standard" name="JOY_east" />
       </button>
-      <button type="P1_BUTTON5" tag=":IN2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="P1_BUTTON5">
+      <button type="P1_BUTTON5" tag=":IN2" mask="32" defvalue="32" x="30" y="60" color="Blue" function="Weapon 1 / Test Menu Modify">
         <mapping type="standard" name="JOY_west" />
       </button>
-      <button type="P1_BUTTON6" tag=":IN2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="P1_BUTTON6">
+      <button type="P1_BUTTON6" tag=":IN2" mask="64" defvalue="64" x="30" y="60" color="Blue" function="Weapon 2 / Test Menu Up">
         <mapping type="standard" name="JOY_north" />
       </button>
-      <button type="P1_BUTTON3" tag=":IN2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="P1_BUTTON3">
+      <button type="P1_BUTTON3" tag=":IN2" mask="128" defvalue="128" x="30" y="60" color="Blue" function="Start / Jump">
         <mapping type="standard" name="JOY_south OR JOY_start" />
       </button>
       <button type="P1_PADDLE" tag=":WHEEL" mask="255" defvalue="128" x="30" y="60" color="Blue" function="P1_PADDLE">
