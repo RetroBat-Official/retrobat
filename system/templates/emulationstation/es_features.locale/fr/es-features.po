@@ -29558,3 +29558,19 @@ msgstr "Rendu à la résolution interne, puis image réduite à la résolution d
 msgctxt "game_options"
 msgid "1X"
 msgstr "1X"
+
+msgctxt "game_options"
+msgid "ON + WIDE BACKGROUND"
+msgstr "ACTIVÉ + FOND ÉLARGI"
+
+msgctxt "game_options"
+msgid "Native quad rendering, needs OpenGL 4.5. Off by default (quads split into triangles, faster)."
+msgstr "Rendu natif des quadrilatères, nécessite OpenGL 4.5. Désactivé par défaut (quadrilatères découpés en triangles, plus rapide)."
+
+msgctxt "game_options"
+msgid "LEGACY SOUND DSP"
+msgstr "ANCIEN DSP SONORE"
+
+msgctxt "game_options"
+msgid "Older ElSemi sound DSP. Try it on games with audio issues, such as Fighting Vipers 2."
+msgstr "Ancien DSP sonore d'ElSemi. À essayer sur les jeux qui ont des problèmes de son, comme Fighting Vipers 2."
