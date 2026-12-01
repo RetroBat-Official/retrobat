@@ -29494,3 +29494,67 @@ msgstr "Les jeux connus reçoivent leurs touches sur la manette, d'après leur m
 msgctxt "game_options"
 msgid "RCA Studio II cartridges"
 msgstr "Cartouches RCA Studio II"
+
+msgctxt "game_options"
+msgid "AUTOMATIC MODEL (FLOPPY)"
+msgstr "MODÈLE AUTOMATIQUE (DISQUETTE)"
+
+msgctxt "game_options"
+msgid "Model used for floppy games when MODEL is automatic."
+msgstr "Modèle utilisé pour les jeux sur disquette quand MODÈLE est sur automatique."
+
+msgctxt "game_options"
+msgid "AUTOMATIC MODEL (HARD DRIVE)"
+msgstr "MODÈLE AUTOMATIQUE (DISQUE DUR)"
+
+msgctxt "game_options"
+msgid "Model used for hard drive games (WHDLoad .lha, .hdf) when MODEL is automatic."
+msgstr "Modèle utilisé pour les jeux sur disque dur (WHDLoad .lha, .hdf) quand MODÈLE est sur automatique."
+
+msgctxt "game_options"
+msgid "CRT GUEST ADVANCED"
+msgstr "CRT GUEST ADVANCED"
+
+msgctxt "game_options"
+msgid "CRT LOTTES"
+msgstr "CRT LOTTES"
+
+msgctxt "game_options"
+msgid "CRT GEOM"
+msgstr "CRT GEOM"
+
+msgctxt "game_options"
+msgid "CRT BEAM SIMULATOR (120 HZ+)"
+msgstr "SIMULATEUR DE BALAYAGE CRT (120 HZ+)"
+
+msgctxt "game_options"
+msgid "ANALOG SIGNAL FILTER"
+msgstr "FILTRE DE SIGNAL ANALOGIQUE"
+
+msgctxt "game_options"
+msgid "Look of the console's analog cable, alone or under a CRT filter."
+msgstr "Rendu du câble analogique de la console, seul ou sous un filtre CRT."
+
+msgctxt "game_options"
+msgid "NTSC COMPOSITE"
+msgstr "NTSC COMPOSITE"
+
+msgctxt "game_options"
+msgid "NTSC S-VIDEO"
+msgstr "NTSC S-VIDÉO"
+
+msgctxt "game_options"
+msgid "PAL COMPOSITE"
+msgstr "PAL COMPOSITE"
+
+msgctxt "game_options"
+msgid "DOWNSAMPLING"
+msgstr "SOUS-ÉCHANTILLONNAGE"
+
+msgctxt "game_options"
+msgid "Draws at the internal resolution, then averages the picture down to the console's resolution (or 2x / 4x) before scaling it. Needs an internal resolution above the size chosen."
+msgstr "Rendu à la résolution interne, puis image réduite à la résolution de la console (ou 2x / 4x) avant la mise à l'échelle. Demande une résolution interne plus grande que la taille choisie."
+
+msgctxt "game_options"
+msgid "1X"
+msgstr "1X"

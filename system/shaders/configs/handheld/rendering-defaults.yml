@@ -43,7 +43,7 @@ ngp:
 ngpc:
   shader: handheld/zfast-lcd
   ares: handheld/zfast-lcd
-gw:
+gameandwatch:
   shader: crt/crt-geom
 lynx:
   shaderGL: crt/crt-guest-dr-venom-fast
