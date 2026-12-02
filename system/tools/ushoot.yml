@@ -1,0 +1,7 @@
+# U-Shoot : RetroBat games whose name differs from U-Shoot (system\tools\u-shoot\Data\Templates\Games)
+# romname  : U-Shoot RomName (field <RomName> of the template)
+# template : U-Shoot template file, without .xml (forces the template)
+#
+# Example :
+# mygame:
+#   romname: hotd4

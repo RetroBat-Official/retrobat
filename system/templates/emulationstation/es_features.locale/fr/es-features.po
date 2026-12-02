@@ -9723,6 +9723,18 @@ msgid "Launch DemulShooter for gun games."
 msgstr "Lancer DemulShooter pour les jeux de tir."
 
 msgctxt "game_options"
+msgid "GUN TOOL"
+msgstr "OUTIL POUR GUNS"
+
+msgctxt "game_options"
+msgid "Launch DemulShooter or U-Shoot for gun games."
+msgstr "Lancer DemulShooter ou U-Shoot pour les jeux de tir."
+
+msgctxt "game_options"
+msgid "U-SHOOT"
+msgstr "U-SHOOT"
+
+msgctxt "game_options"
 msgid "HIDE CROSSHAIR"
 msgstr "MASQUER LE VISEUR"
 
