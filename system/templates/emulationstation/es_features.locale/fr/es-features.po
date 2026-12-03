@@ -29678,3 +29678,11 @@ msgstr "Ancien DSP sonore d'ElSemi. À essayer sur les jeux qui ont des problèm
 msgctxt "game_options"
 msgid "Widens the main view of the game, nothing stretched, the 2D stays in the middle. Screen follows the shape of the display. No bezel nor CRT filter then, the older versions of the games stay in 4:3."
 msgstr "Élargit la vue principale du jeu, sans étirer l'image, la 2D reste au centre. Écran suit la forme de l'affichage. Ni bezel ni filtre CRT dans ce cas, les anciennes versions des jeux restent en 4:3."
+
+msgctxt "game_options"
+msgid "START IN TEST MODE"
+msgstr "DÉMARRER EN MODE TEST"
+
+msgctxt "game_options"
+msgid "Start the game directly in its operator test menu. Some games can only reach it this way."
+msgstr "Démarre le jeu directement dans son menu de test opérateur. Certains jeux ne peuvent l'atteindre que de cette façon."
