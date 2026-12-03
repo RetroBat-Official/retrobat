@@ -1200,6 +1200,23 @@
 		<region>wr</region>
 	</game>
 	<game>
+		<path>./recomplauncher.menu</path>
+		<name>RecompLauncher (Recompiled and Decompiled Ports)</name>
+		<desc>Run RecompLauncher to install and update recompiled and decompiled game ports.</desc>
+		<image>./media/recomplauncher-logo.png</image>
+		<marquee>./media/recomplauncher-logo.png</marquee>
+		<rating>0</rating>
+		<releasedate />
+		<developer>elripalda</developer>
+		<publisher></publisher>
+		<genre>Emulator</genre>
+		<playcount />
+		<lastplayed />
+		<gametime />
+		<lang>en</lang>
+		<region>wr</region>
+	</game>
+	<game>
 		<path>./raine.menu</path>
 		<name>Raine (Arcade, Neo Geo, Neo Geo CD)</name>
 		<desc>Run Raine Emulator (Arcade, Neo Geo, Neo Geo CD).</desc>

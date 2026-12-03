@@ -27992,8 +27992,8 @@ msgid "Reuse the shader cache built for the game. Auto lets the emulator decide.
 msgstr "Réutilise le cache de shaders créé pour le jeu. AUTO laisse l'émulateur décider."
 
 msgctxt "game_options"
-msgid "SCAN RECOMPILATION (QUIVERLAUNCHER)"
-msgstr "ANALYSE DES RECOMPILATIONS (QUIVERLAUNCHER)"
+msgid "SCAN RECOMPILATION (QUIVER / RECOMPLAUNCHER)"
+msgstr "ANALYSE DES RECOMPILATIONS (QUIVER / RECOMPLAUNCHER)"
 
 msgctxt "game_options"
 msgid "SCREEN LAYOUT"
@@ -29586,3 +29586,7 @@ msgstr "ANCIEN DSP SONORE"
 msgctxt "game_options"
 msgid "Older ElSemi sound DSP. Try it on games with audio issues, such as Fighting Vipers 2."
 msgstr "Ancien DSP sonore d'ElSemi. À essayer sur les jeux qui ont des problèmes de son, comme Fighting Vipers 2."
+
+msgctxt "game_options"
+msgid "Widens the main view of the game, nothing stretched, the 2D stays in the middle. Screen follows the shape of the display. No bezel nor CRT filter then, the older versions of the games stay in 4:3."
+msgstr "Élargit la vue principale du jeu, sans étirer l'image, la 2D reste au centre. Écran suit la forme de l'affichage. Ni bezel ni filtre CRT dans ce cas, les anciennes versions des jeux restent en 4:3."
