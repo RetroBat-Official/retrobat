@@ -29686,3 +29686,155 @@ msgstr "DÉMARRER EN MODE TEST"
 msgctxt "game_options"
 msgid "Start the game directly in its operator test menu. Some games can only reach it this way."
 msgstr "Démarre le jeu directement dans son menu de test opérateur. Certains jeux ne peuvent l'atteindre que de cette façon."
+
+msgctxt "game_options"
+msgid "PCW 8512 (512 KB) by default. Applies on restart."
+msgstr "PCW 8512 (512 Ko) par défaut. S'applique au redémarrage."
+
+msgctxt "game_options"
+msgid "PCW 8512 (512 KB)"
+msgstr "PCW 8512 (512 KO)"
+
+msgctxt "game_options"
+msgid "PCW 8256 (256 KB)"
+msgstr "PCW 8256 (256 KO)"
+
+msgctxt "game_options"
+msgid "CP/M AUTO-LAUNCH"
+msgstr "LANCEMENT AUTOMATIQUE DE CP/M"
+
+msgctxt "game_options"
+msgid "Boot CP/M and start the known titles that cannot boot on their own. On by default."
+msgstr "Démarre CP/M puis lance les jeux connus qui ne démarrent pas seuls. Activé par défaut."
+
+msgctxt "game_options"
+msgid "Monochrome by default. To keep the selected mode, turn off VIDEO MODE SWITCHING."
+msgstr "Monochrome par défaut. Pour garder le mode choisi, désactivez CHANGEMENT DE MODE VIDÉO."
+
+msgctxt "game_options"
+msgid "MONOCHROME (720X256)"
+msgstr "MONOCHROME (720X256)"
+
+msgctxt "game_options"
+msgid "4 COLORS (360X256)"
+msgstr "4 COULEURS (360X256)"
+
+msgctxt "game_options"
+msgid "16 COLORS, PACKED (180X256)"
+msgstr "16 COULEURS, COMPACT (180X256)"
+
+msgctxt "game_options"
+msgid "16 COLORS, ATTRIBUTE (360X256)"
+msgstr "16 COULEURS, ATTRIBUTS (360X256)"
+
+msgctxt "game_options"
+msgid "VIDEO MODE SWITCHING"
+msgstr "CHANGEMENT DE MODE VIDÉO"
+
+msgctxt "game_options"
+msgid "Let the software change the video mode. On by default."
+msgstr "Laisse le logiciel changer de mode vidéo. Activé par défaut."
+
+msgctxt "game_options"
+msgid "CGA PALETTE"
+msgstr "PALETTE CGA"
+
+msgctxt "game_options"
+msgid "Palette of the 4 colors mode."
+msgstr "Palette du mode 4 couleurs."
+
+msgctxt "game_options"
+msgid "GREEN / RED / BROWN"
+msgstr "VERT / ROUGE / MARRON"
+
+msgctxt "game_options"
+msgid "GREEN / RED / BROWN (BRIGHT)"
+msgstr "VERT / ROUGE / MARRON (CLAIR)"
+
+msgctxt "game_options"
+msgid "CYAN / MAGENTA / GREY"
+msgstr "CYAN / MAGENTA / GRIS"
+
+msgctxt "game_options"
+msgid "CYAN / MAGENTA / WHITE (BRIGHT)"
+msgstr "CYAN / MAGENTA / BLANC (CLAIR)"
+
+msgctxt "game_options"
+msgid "CROP TO GAME AREA"
+msgstr "RECADRER SUR LA ZONE DE JEU"
+
+msgctxt "game_options"
+msgid "Removes the blank border around the game. Smart keeps the full image when the game uses it."
+msgstr "Retire le bord vide autour du jeu. Intelligent garde l'image entière quand le jeu l'utilise."
+
+msgctxt "game_options"
+msgid "FIXED (256X192)"
+msgstr "FIXE (256X192)"
+
+msgctxt "game_options"
+msgid "Monitor color in monochrome mode. Green by default."
+msgstr "Couleur du moniteur en mode monochrome. Vert par défaut."
+
+msgctxt "game_options"
+msgid "AMBER"
+msgstr "AMBRE"
+
+msgctxt "game_options"
+msgid "AY SOUND CHIP"
+msgstr "PUCE SONORE AY"
+
+msgctxt "game_options"
+msgid "dk'tronics AY sound add-on, used by many games for music. On by default."
+msgstr "Extension sonore AY de dk'tronics, utilisée par de nombreux jeux pour la musique. Activée par défaut."
+
+msgctxt "game_options"
+msgid "INTERNAL BEEPER"
+msgstr "HAUT-PARLEUR INTERNE"
+
+msgctxt "game_options"
+msgid "15600 Hz (native) by default."
+msgstr "15600 Hz (natif) par défaut."
+
+msgctxt "game_options"
+msgid "Opens and closes the on-screen keyboard. L3 by default."
+msgstr "Ouvre et ferme le clavier à l'écran. L3 par défaut."
+
+msgctxt "game_options"
+msgid "VIRTUAL KEYBOARD LAYOUT"
+msgstr "DISPOSITION DU CLAVIER VIRTUEL"
+
+msgctxt "game_options"
+msgid "Key labels of the on-screen keyboard."
+msgstr "Inscriptions des touches du clavier à l'écran."
+
+msgctxt "game_options"
+msgid "VIRTUAL KEYBOARD OVERLAY"
+msgstr "AFFICHAGE DU CLAVIER VIRTUEL"
+
+msgctxt "game_options"
+msgid "SOLID PANEL"
+msgstr "PANNEAU OPAQUE"
+
+msgctxt "game_options"
+msgid "SOLID KEYS ONLY"
+msgstr "TOUCHES OPAQUES SEULEMENT"
+
+msgctxt "game_options"
+msgid "TRANSPARENT"
+msgstr "TRANSPARENT"
+
+msgctxt "game_options"
+msgid "VIRTUAL KEYBOARD MINIMUM KEY HOLD"
+msgstr "DURÉE MINIMALE D'APPUI DU CLAVIER VIRTUEL"
+
+msgctxt "game_options"
+msgid "Minimum time a key stays pressed after a short tap. 60 ms by default."
+msgstr "Durée minimale d'appui d'une touche après un appui bref. 60 ms par défaut."
+
+msgctxt "game_options"
+msgid "PHYSICAL KEYBOARD MAPPING"
+msgstr "ASSIGNATION DU CLAVIER PHYSIQUE"
+
+msgctxt "game_options"
+msgid "Custom uses the key assignments set in the RetroArch menu (Core Options)."
+msgstr "Personnalisé utilise les touches réglées dans le menu RetroArch (Options du cœur)."
