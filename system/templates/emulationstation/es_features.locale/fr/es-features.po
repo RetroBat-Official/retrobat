@@ -26532,8 +26532,96 @@ msgid "ADJUST FOR 4:3 CRT TV"
 msgstr "ADAPTER POUR TV CRT 4:3"
 
 msgctxt "game_options"
-msgid "Fit high resolution or widescreen games inside a 640x480 frame with black borders. Only useful on a 4:3 CRT TV."
-msgstr "Place les jeux haute résolution ou en écran large dans une image 640x480 avec des bandes noires. Utile uniquement sur une TV CRT 4:3."
+msgid "Fit games inside the CRT canvas. Auto enables this when CRT Screen Output is set."
+msgstr "Place les jeux dans le cadre CRT. En automatique, activé quand la sortie écran CRT est réglée."
+
+msgctxt "game_options"
+msgid "CRT OVERSIZE CANVAS WIDTH"
+msgstr "LARGEUR DU CADRE CRT (GRANDES IMAGES)"
+
+msgctxt "game_options"
+msgid "Choose the width used to fit oversized images when CRT fitting is enabled."
+msgstr "Largeur utilisée pour faire entrer les images trop grandes quand le cadrage CRT est activé."
+
+msgctxt "game_options"
+msgid "Keep game width"
+msgstr "Largeur du jeu"
+
+msgctxt "game_options"
+msgid "CRT OVERSIZE CANVAS HEIGHT"
+msgstr "HAUTEUR DU CADRE CRT (GRANDES IMAGES)"
+
+msgctxt "game_options"
+msgid "Choose the height used to fit oversized images when CRT fitting is enabled."
+msgstr "Hauteur utilisée pour faire entrer les images trop grandes quand le cadrage CRT est activé."
+
+msgctxt "game_options"
+msgid "Keep game height"
+msgstr "Hauteur du jeu"
+
+msgctxt "game_options"
+msgid "CRT SCREEN ORIENTATION"
+msgstr "ORIENTATION DE L'ÉCRAN CRT"
+
+msgctxt "game_options"
+msgid "Set the axes used by CRT fitting. Auto follows the configured screen rotation."
+msgstr "Axes utilisés par le cadrage CRT. En automatique, suit la rotation de l'écran configurée."
+
+msgctxt "game_options"
+msgid "GAME IMAGE ROTATION"
+msgstr "ROTATION DE L'IMAGE DU JEU"
+
+msgctxt "game_options"
+msgid "Rotate the image produced by the core, including its CRT framing."
+msgstr "Fait pivoter l'image produite par le core, cadrage CRT compris."
+
+msgctxt "game_options"
+msgid "Left"
+msgstr "Gauche"
+
+msgctxt "game_options"
+msgid "Right"
+msgstr "Droite"
+
+msgctxt "game_options"
+msgid "Upside down"
+msgstr "À l'envers"
+
+msgctxt "game_options"
+msgid "CONTENT PRESENTATION OVERRIDES"
+msgstr "RÉGLAGES D'AFFICHAGE DU JEU"
+
+msgctxt "game_options"
+msgid "Apply CRT and resolution settings declared by the game's content descriptor."
+msgstr "Applique les réglages CRT et de résolution déclarés par le descripteur du jeu."
+
+msgctxt "game_options"
+msgid "SAVE STATE CONTENT"
+msgstr "CONTENU DES SAUVEGARDES INSTANTANÉES"
+
+msgctxt "game_options"
+msgid "Smart reconstructs reproducible resources. Full stores complete engine memory and may shorten rewind history."
+msgstr "Intelligent reconstruit les ressources reproductibles. Complet enregistre toute la mémoire du moteur et peut raccourcir le retour arrière."
+
+msgctxt "game_options"
+msgid "Smart"
+msgstr "Intelligent"
+
+msgctxt "game_options"
+msgid "SAVE STATE COMPRESSION"
+msgstr "COMPRESSION DES SAUVEGARDES INSTANTANÉES"
+
+msgctxt "game_options"
+msgid "Compress saved states to reduce memory use for rewind."
+msgstr "Compresse les sauvegardes instantanées pour réduire la mémoire utilisée par le retour arrière."
+
+msgctxt "game_options"
+msgid "FORWARD GAME LOG"
+msgstr "JOURNAL DU JEU DANS RETROARCH"
+
+msgctxt "game_options"
+msgid "Include OpenBOR engine log messages in the RetroArch log when diagnosing a game."
+msgstr "Ajoute les messages du moteur OpenBOR au journal de RetroArch, pour diagnostiquer un jeu."
 
 msgctxt "game_options"
 msgid "Auto: west attack, south jump, east special, north attack 2, L1/R1 attack 3/4. OpenBOR standalone: same buttons as the OpenBOR standalone emulator."
@@ -27992,8 +28080,8 @@ msgid "Reuse the shader cache built for the game. Auto lets the emulator decide.
 msgstr "Réutilise le cache de shaders créé pour le jeu. AUTO laisse l'émulateur décider."
 
 msgctxt "game_options"
-msgid "SCAN RECOMPILATION (QUIVERLAUNCHER)"
-msgstr "ANALYSE DES RECOMPILATIONS (QUIVERLAUNCHER)"
+msgid "SCAN RECOMPILATION (QUIVER / RECOMPLAUNCHER)"
+msgstr "ANALYSE DES RECOMPILATIONS (QUIVER / RECOMPLAUNCHER)"
 
 msgctxt "game_options"
 msgid "SCREEN LAYOUT"
@@ -29586,3 +29674,15 @@ msgstr "ANCIEN DSP SONORE"
 msgctxt "game_options"
 msgid "Older ElSemi sound DSP. Try it on games with audio issues, such as Fighting Vipers 2."
 msgstr "Ancien DSP sonore d'ElSemi. À essayer sur les jeux qui ont des problèmes de son, comme Fighting Vipers 2."
+
+msgctxt "game_options"
+msgid "Widens the main view of the game, nothing stretched, the 2D stays in the middle. Screen follows the shape of the display. No bezel nor CRT filter then, the older versions of the games stay in 4:3."
+msgstr "Élargit la vue principale du jeu, sans étirer l'image, la 2D reste au centre. Écran suit la forme de l'affichage. Ni bezel ni filtre CRT dans ce cas, les anciennes versions des jeux restent en 4:3."
+
+msgctxt "game_options"
+msgid "START IN TEST MODE"
+msgstr "DÉMARRER EN MODE TEST"
+
+msgctxt "game_options"
+msgid "Start the game directly in its operator test menu. Some games can only reach it this way."
+msgstr "Démarre le jeu directement dans son menu de test opérateur. Certains jeux ne peuvent l'atteindre que de cette façon."
