@@ -17815,8 +17815,8 @@ msgid "Fast can improve performance but may be unstable on some drivers."
 msgstr "Rapide peut améliorer les performances mais peut être instable avec certains pilotes."
 
 msgctxt "game_options"
-msgid "Use Resizable BAR for GPU uploads when available. Disable if you encounter stuttering or instability on your driver."
-msgstr "Utilise le Resizable BAR pour les transferts GPU quand il est disponible. Désactiver en cas de saccades ou d'instabilité avec votre pilote."
+msgid "Use Resizable BAR for GPU uploads when available. May improve performance on some drivers."
+msgstr "Utilise le Resizable BAR pour les transferts GPU quand il est disponible. Peut améliorer les performances avec certains pilotes."
 
 msgctxt "game_options"
 msgid "Fast is less accurate, ordered and atomic is accurate but slower."
@@ -29838,3 +29838,19 @@ msgstr "ASSIGNATION DU CLAVIER PHYSIQUE"
 msgctxt "game_options"
 msgid "Custom uses the key assignments set in the RetroArch menu (Core Options)."
 msgstr "Personnalisé utilise les touches réglées dans le menu RetroArch (Options du cœur)."
+
+msgctxt "game_options"
+msgid "Frequency of the emulated vertical blank, which most games use to pace themselves. Only raise it for games running at 60 FPS (for example with a 60 FPS patch) that do not tie their speed to the frame rate, otherwise they run too fast. AUTO is 60Hz, the speed of the console."
+msgstr "Fréquence du vblank émulé, sur laquelle la plupart des jeux règlent leur vitesse. À n'augmenter que pour les jeux à 60 FPS (par exemple avec un patch 60 FPS) dont la vitesse ne dépend pas du nombre d'images, sinon ils tournent trop vite. AUTO = 60 Hz, la vitesse de la console."
+
+msgctxt "game_options"
+msgid "SCREEN REFRESH RATE"
+msgstr "FRÉQUENCE DE L'ÉCRAN"
+
+msgctxt "game_options"
+msgid "Memory of the emulated console. The PlayStation has 2MB: more is only for homebrew, mods and patches that need it, and might break games."
+msgstr "Mémoire de la console émulée. La PlayStation a 2MB : plus n'est utile qu'aux homebrews, mods et patchs qui le demandent, et peut faire planter certains jeux."
+
+msgctxt "game_options"
+msgid "GAME SETTINGS"
+msgstr "PARAMÈTRES DU JEU"
