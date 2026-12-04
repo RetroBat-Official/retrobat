@@ -1,4 +1,4 @@
-# RetroBat es_features translation template (generated from es_features.cfg, 2026-11-21).
+# RetroBat es_features translation template (generated from es_features.cfg, 2026-12-04).
 # Copy to es_features.locale\<language>\es-features.po, set Language and Plural-Forms, fill msgstr.
 # Leave msgstr empty when the text is the same as English. No ASCII double quote inside msgstr.
 # Comment above each entry: emulator / submenu (labels, descriptions) or emulator / feature (choices).
@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: emulationstation\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21\n"
+"POT-Creation-Date: 2026-12-04\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: Retrobat\n"
@@ -46,6 +46,11 @@ msgstr ""
 # flycast / EMULATION
 msgctxt "game_options"
 msgid "32MB RAM MOD"
+msgstr ""
+
+# xbased / AUDIO
+msgctxt "game_options"
+msgid "3D AUDIO (HRTF)"
 msgstr ""
 
 # gearsystem / VIDEO
@@ -428,6 +433,11 @@ msgctxt "game_options"
 msgid "ANALOG SENSITIVITY(CORE)"
 msgstr ""
 
+# xbased / VISUAL RENDERING
+msgctxt "game_options"
+msgid "ANALOG SIGNAL FILTER"
+msgstr ""
+
 # fbneo / CONTROLS
 msgctxt "game_options"
 msgid "ANALOG SPEED"
@@ -526,6 +536,11 @@ msgstr ""
 # teknoparrot / USER INTERFACE
 msgctxt "game_options"
 msgid "APM3ID (REQUIRE ONLINE PROFILE)"
+msgstr ""
+
+# pom2 / EXPANSION SLOTS
+msgctxt "game_options"
+msgid "APPLE MOUSE CARD"
 msgstr ""
 
 # snes / AUDIO
@@ -728,6 +743,16 @@ msgctxt "game_options"
 msgid "AUTOMATIC FRAME DELAY"
 msgstr ""
 
+# puae / EMULATION
+msgctxt "game_options"
+msgid "AUTOMATIC MODEL (FLOPPY)"
+msgstr ""
+
+# puae / EMULATION
+msgctxt "game_options"
+msgid "AUTOMATIC MODEL (HARD DRIVE)"
+msgstr ""
+
 # amiberry / CONTROLS
 msgctxt "game_options"
 msgid "AUTOMATIC PORT SWITCH"
@@ -761,6 +786,11 @@ msgstr ""
 # xenia-canary, xenia-manager / VIDEO
 msgctxt "game_options"
 msgid "AV PACK"
+msgstr ""
+
+# zesarpcw / AUDIO
+msgctxt "game_options"
+msgid "AY SOUND CHIP"
 msgstr ""
 
 # pcsx2x6 / CONTROLS
@@ -1143,6 +1173,11 @@ msgctxt "game_options"
 msgid "CGA MODE"
 msgstr ""
 
+# zesarpcw / VIDEO
+msgctxt "game_options"
+msgid "CGA PALETTE"
+msgstr ""
+
 # vita3k / EMULATION
 msgctxt "game_options"
 msgid "CHANGE PREF-PATH"
@@ -1238,7 +1273,7 @@ msgctxt "game_options"
 msgid "COLOR DISPLAY"
 msgstr ""
 
-# nosgba / VISUAL RENDERING
+# zesarpcw / VIDEO
 msgctxt "game_options"
 msgid "COLOR MODE"
 msgstr ""
@@ -1351,6 +1386,11 @@ msgstr ""
 # emuscv / EMULATION
 msgctxt "game_options"
 msgid "CONSOLE TYPE"
+msgstr ""
+
+# anybor / VIDEO
+msgctxt "game_options"
+msgid "CONTENT PRESENTATION OVERRIDES"
 msgstr ""
 
 # vpinball / DIRECT OUTPUT (DOF)
@@ -1523,6 +1563,11 @@ msgctxt "game_options"
 msgid "COUNT PER OP"
 msgstr ""
 
+# zesarpcw / EMULATION
+msgctxt "game_options"
+msgid "CP/M AUTO-LAUNCH"
+msgstr ""
+
 # amiberry / EMULATION
 msgctxt "game_options"
 msgid "CPU"
@@ -1678,6 +1723,11 @@ msgctxt "game_options"
 msgid "CROP SIZE TOP/BOTTOM"
 msgstr ""
 
+# zesarpcw / VIDEO
+msgctxt "game_options"
+msgid "CROP TO GAME AREA"
+msgstr ""
+
 # jgenesis / VISUAL RENDERING
 msgctxt "game_options"
 msgid "CROP VERTICAL"
@@ -1703,7 +1753,7 @@ msgctxt "game_options"
 msgid "CROSSHAIR STYLE"
 msgstr ""
 
-# model3-vulkan / VISUAL RENDERING
+# supermodel / VISUAL RENDERING
 msgctxt "game_options"
 msgid "CRT COLORS"
 msgstr ""
@@ -1726,6 +1776,21 @@ msgstr ""
 # mednafen / VISUAL RENDERING
 msgctxt "game_options"
 msgid "CRT MASK PATTERN"
+msgstr ""
+
+# anybor / VIDEO
+msgctxt "game_options"
+msgid "CRT OVERSIZE CANVAS HEIGHT"
+msgstr ""
+
+# anybor / VIDEO
+msgctxt "game_options"
+msgid "CRT OVERSIZE CANVAS WIDTH"
+msgstr ""
+
+# anybor / VIDEO
+msgctxt "game_options"
+msgid "CRT SCREEN ORIENTATION"
 msgstr ""
 
 # global
@@ -2048,7 +2113,7 @@ msgctxt "game_options"
 msgid "DISABLE MOUSE"
 msgstr ""
 
-# model3-vulkan / EMULATION
+# supermodel / EMULATION
 msgctxt "game_options"
 msgid "DISABLE MULTITHREADING"
 msgstr ""
@@ -2128,7 +2193,7 @@ msgctxt "game_options"
 msgid "DISABLE VIRTUAL SD CARD"
 msgstr ""
 
-# model3-vulkan / VISUAL RENDERING
+# supermodel / VISUAL RENDERING
 msgctxt "game_options"
 msgid "DISABLE WHITE FLASH"
 msgstr ""
@@ -2321,6 +2386,11 @@ msgstr ""
 # bk / EMULATION
 msgctxt "game_options"
 msgid "DOUBLE SPEED"
+msgstr ""
+
+# xbased / VISUAL RENDERING
+msgctxt "game_options"
+msgid "DOWNSAMPLING"
 msgstr ""
 
 # mupen64plus_next, mupen64plus_next_gles3 / PARALLEL PLUGIN
@@ -2583,11 +2653,6 @@ msgctxt "game_options"
 msgid "ENABLE 4MB RAM PACK"
 msgstr ""
 
-# duckstation / EMULATION
-msgctxt "game_options"
-msgid "ENABLE 8MB RAM"
-msgstr ""
-
 # global
 msgctxt "game_options"
 msgid "ENABLE AI TRANSLATION SERVICE"
@@ -2698,7 +2763,7 @@ msgctxt "game_options"
 msgid "ENABLE FM SOUND"
 msgstr ""
 
-# supermodel / WHEELS
+# keisho / WHEELS
 msgctxt "game_options"
 msgid "ENABLE FORCE FEEDBACK"
 msgstr ""
@@ -2891,11 +2956,6 @@ msgstr ""
 # hatari2014 / CONTROLS
 msgctxt "game_options"
 msgid "ENABLE SECOND JOYSTICK"
-msgstr ""
-
-# kronos / EMULATION
-msgctxt "game_options"
-msgid "ENABLE SERVICE MENU"
 msgstr ""
 
 # cdogs / VISUAL RENDERING
@@ -3176,6 +3236,11 @@ msgstr ""
 # mame / EXPANSION SLOTS
 msgctxt "game_options"
 msgid "FLOPPY DISK CONTROLLER CARD"
+msgstr ""
+
+# pom2 / AUDIO
+msgctxt "game_options"
+msgid "FLOPPY DRIVE SOUNDS"
 msgstr ""
 
 # amiberry / EMULATION
@@ -3483,6 +3548,11 @@ msgctxt "game_options"
 msgid "FORCE WHEEL INDEX"
 msgstr ""
 
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "FORWARD GAME LOG"
+msgstr ""
+
 # mgba_splitscreen / EMULATION
 msgctxt "game_options"
 msgid "FOUR SWORDS LINK ASSIST"
@@ -3491,11 +3561,6 @@ msgstr ""
 # emuscv / VIDEO
 msgctxt "game_options"
 msgid "FPS"
-msgstr ""
-
-# vita3k / EMULATION
-msgctxt "game_options"
-msgid "FPS HACK"
 msgstr ""
 
 # linuxloader / VIDEO
@@ -3633,6 +3698,16 @@ msgctxt "game_options"
 msgid "G-SYNC/FREESYNC COMPATIBILITY"
 msgstr ""
 
+# odin / VISUAL RENDERING
+msgctxt "game_options"
+msgid "GAELCO 3D INTERLACING"
+msgstr ""
+
+# odin / VISUAL RENDERING
+msgctxt "game_options"
+msgid "GAELCO 3D POLYGON EDGES"
+msgstr ""
+
 # devilutionx
 msgctxt "game_options"
 msgid "GAME"
@@ -3683,6 +3758,11 @@ msgctxt "game_options"
 msgid "GAME GENIE ADD-ON"
 msgstr ""
 
+# anybor / VIDEO
+msgctxt "game_options"
+msgid "GAME IMAGE ROTATION"
+msgstr ""
+
 # opengoal / EMULATION
 msgctxt "game_options"
 msgid "GAME LANGUAGE"
@@ -3701,6 +3781,11 @@ msgstr ""
 # pinballfx / GAME OPTIONS
 msgctxt "game_options"
 msgid "GAME OPTIONS"
+msgstr ""
+
+# pom2 / CONTROLS
+msgctxt "game_options"
+msgid "GAME PAD PROFILES"
 msgstr ""
 
 # dolphin / GAME PATCHES
@@ -3888,11 +3973,6 @@ msgctxt "game_options"
 msgid "GPU PALETTE CONVERSION"
 msgstr ""
 
-# xbased / VISUAL RENDERING
-msgctxt "game_options"
-msgid "GPU PRECISION"
-msgstr ""
-
 # pcsx2 / VIDEO
 msgctxt "game_options"
 msgid "GPU READBACK MODE"
@@ -4001,6 +4081,11 @@ msgstr ""
 # groovymame / GUNS
 msgctxt "game_options"
 msgid "GUN RELOAD WITH BUTTON"
+msgstr ""
+
+# linuxloader / GUNS
+msgctxt "game_options"
+msgid "GUN TOOL"
 msgstr ""
 
 # bsnes / GUNS
@@ -4428,6 +4513,11 @@ msgctxt "game_options"
 msgid "INTERNAL BASIC"
 msgstr ""
 
+# zesarpcw / AUDIO
+msgctxt "game_options"
+msgid "INTERNAL BEEPER"
+msgstr ""
+
 # freej2me
 msgctxt "game_options"
 msgid "INTERNAL GAME RESOLUTION"
@@ -4668,7 +4758,7 @@ msgctxt "game_options"
 msgid "JOYSTICK RELS VALUE"
 msgstr ""
 
-# supermodel / CONTROLS
+# dolphin,triforce / CONTROLS
 msgctxt "game_options"
 msgid "JOYSTICK SENSITIVITY"
 msgstr ""
@@ -4686,6 +4776,11 @@ msgstr ""
 # cemu / OUTPUT SCALING
 msgctxt "game_options"
 msgid "KEEP ASPECT RATIO"
+msgstr ""
+
+# odin / CONTROLS
+msgctxt "game_options"
+msgid "KEEP CALIBRATION"
 msgstr ""
 
 # global
@@ -4851,6 +4946,11 @@ msgstr ""
 # jzintv / CONTROLLER MAPPING
 msgctxt "game_options"
 msgid "LEFT TRIGGER"
+msgstr ""
+
+# supermodel / AUDIO
+msgctxt "game_options"
+msgid "LEGACY SOUND DSP"
 msgstr ""
 
 # vpinball / VISUAL RENDERING
@@ -5948,6 +6048,11 @@ msgctxt "game_options"
 msgid "PHOSPHOR MODE"
 msgstr ""
 
+# zesarpcw / CONTROLS
+msgctxt "game_options"
+msgid "PHYSICAL KEYBOARD MAPPING"
+msgstr ""
+
 # vpinball / VPINMAME
 msgctxt "game_options"
 msgid "PIN2DMD"
@@ -6773,6 +6878,16 @@ msgctxt "game_options"
 msgid "SAVE ON EXIT"
 msgstr ""
 
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "SAVE STATE COMPRESSION"
+msgstr ""
+
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "SAVE STATE CONTENT"
+msgstr ""
+
 # global / SWITCH
 msgctxt "game_options"
 msgid "SAVES IN RETROBAT SAVES FOLDER"
@@ -6825,7 +6940,7 @@ msgstr ""
 
 # global
 msgctxt "game_options"
-msgid "SCAN RECOMPILATION (QUIVERLAUNCHER)"
+msgid "SCAN RECOMPILATION (QUIVER / RECOMPLAUNCHER)"
 msgstr ""
 
 # bizhawk / VISUAL RENDERING
@@ -7006,16 +7121,6 @@ msgstr ""
 # flycast / NETWORK
 msgctxt "game_options"
 msgid "SERVER"
-msgstr ""
-
-# supermodel / CONTROLS
-msgctxt "game_options"
-msgid "SERVICE BUTTONS"
-msgstr ""
-
-# flycast / EMULATION
-msgctxt "game_options"
-msgid "SERVICE MODE"
 msgstr ""
 
 # eden / EMULATION
@@ -7443,6 +7548,11 @@ msgctxt "game_options"
 msgid "SOUND BOARDS"
 msgstr ""
 
+# pom2 / EXPANSION SLOTS
+msgctxt "game_options"
+msgid "SOUND CARD"
+msgstr ""
+
 # 81 / AUDIO
 msgctxt "game_options"
 msgid "SOUND EMULATION"
@@ -7591,6 +7701,11 @@ msgstr ""
 # pcsx2 / CONTROLS
 msgctxt "game_options"
 msgid "START IN ANALOG MODE"
+msgstr ""
+
+# global / EMULATION
+msgctxt "game_options"
+msgid "START IN TEST MODE"
 msgstr ""
 
 # gearboy / EMULATION
@@ -7928,12 +8043,7 @@ msgctxt "game_options"
 msgid "TEST & SERVICE BUTTONS"
 msgstr ""
 
-# linuxloader / EMULATION
-msgctxt "game_options"
-msgid "TEST MODE"
-msgstr ""
-
-# sm2 / CONTROLS
+# global / CONTROLS
 msgctxt "game_options"
 msgid "TEST/SERVICE ON L3/R3"
 msgstr ""
@@ -8271,6 +8381,11 @@ msgstr ""
 # pcsx2 / MANUAL HACKS
 msgctxt "game_options"
 msgid "UNSCALED PALETTE TEXTURE DRAWS"
+msgstr ""
+
+# ryujinx / EMULATION
+msgctxt "game_options"
+msgid "UPDATES AND DLC"
 msgstr ""
 
 # cemu / VISUAL RENDERING
@@ -8803,6 +8918,11 @@ msgctxt "game_options"
 msgid "VIDEO MODE"
 msgstr ""
 
+# zesarpcw / VIDEO
+msgctxt "game_options"
+msgid "VIDEO MODE SWITCHING"
+msgstr ""
+
 # vice_x128 / EMULATION
 msgctxt "game_options"
 msgid "VIDEO OUTPUT"
@@ -8858,9 +8978,24 @@ msgctxt "game_options"
 msgid "VIRTUAL DMD"
 msgstr ""
 
-# amiberry / CONTROLS
+# zesarpcw / CONTROLS
 msgctxt "game_options"
 msgid "VIRTUAL KEYBOARD BUTTON"
+msgstr ""
+
+# zesarpcw / CONTROLS
+msgctxt "game_options"
+msgid "VIRTUAL KEYBOARD LAYOUT"
+msgstr ""
+
+# zesarpcw / CONTROLS
+msgctxt "game_options"
+msgid "VIRTUAL KEYBOARD MINIMUM KEY HOLD"
+msgstr ""
+
+# zesarpcw / CONTROLS
+msgctxt "game_options"
+msgid "VIRTUAL KEYBOARD OVERLAY"
 msgstr ""
 
 # global / VISUAL RENDERING
@@ -8926,11 +9061,6 @@ msgstr ""
 # dolphin-triforce / GAME PATCHES
 msgctxt "game_options"
 msgid "VS4 BYPASS BOOT"
-msgstr ""
-
-# supermodel / VIDEO
-msgctxt "game_options"
-msgid "VSYNC (CORE)"
 msgstr ""
 
 # pcsx2 / GAME FIXES
@@ -9121,6 +9251,11 @@ msgstr ""
 # global / WINDOWS GAMES
 msgctxt "game_options"
 msgid "WINDOWS GAMES"
+msgstr ""
+
+# odin / AUDIO
+msgctxt "game_options"
+msgid "WOOFER CUTOFF"
 msgstr ""
 
 # gearcoleco / EMULATION
@@ -9509,6 +9644,11 @@ msgctxt "game_options"
 msgid "100 MHz"
 msgstr ""
 
+# zesarpcw / VIRTUAL KEYBOARD MINIMUM KEY HOLD
+msgctxt "game_options"
+msgid "100 MS"
+msgstr ""
+
 # dolphin / CPU OVERCLOCK
 msgctxt "game_options"
 msgid "100% (native)"
@@ -9532,6 +9672,11 @@ msgstr ""
 # mednafen_psx_hw / CPU OVERCLOCK
 msgctxt "game_options"
 msgid "100(native)"
+msgstr ""
+
+# zesarpcw / VIRTUAL KEYBOARD MINIMUM KEY HOLD
+msgctxt "game_options"
+msgid "1000 MS"
 msgstr ""
 
 # openlara / FRAMERATE
@@ -9727,6 +9872,11 @@ msgstr ""
 # snes9x / OVERSCAN
 msgctxt "game_options"
 msgid "12 PIXELS"
+msgstr ""
+
+# pom2 / STICK DEAD ZONE
+msgctxt "game_options"
+msgid "12.5% (DEFAULT)"
 msgstr ""
 
 # ghostship / INTERNAL RESOLUTION
@@ -9999,6 +10149,11 @@ msgctxt "game_options"
 msgid "144fps"
 msgstr ""
 
+# vita3k / VBLANK FREQUENCY
+msgctxt "game_options"
+msgid "144HZ"
+msgstr ""
+
 # citron / RAM SIZE
 msgctxt "game_options"
 msgid "14GB (Unsafe)"
@@ -10094,6 +10249,16 @@ msgctxt "game_options"
 msgid "16 bits"
 msgstr ""
 
+# zesarpcw / COLOR MODE
+msgctxt "game_options"
+msgid "16 COLORS, ATTRIBUTE (360X256)"
+msgstr ""
+
+# zesarpcw / COLOR MODE
+msgctxt "game_options"
+msgid "16 COLORS, PACKED (180X256)"
+msgstr ""
+
 # geartowns / MAIN RAM
 msgctxt "game_options"
 msgid "16 MB"
@@ -10122,6 +10287,11 @@ msgstr ""
 # snes9x / OVERSCAN
 msgctxt "game_options"
 msgid "16 PIXELS"
+msgstr ""
+
+# odin / WOOFER CUTOFF
+msgctxt "game_options"
+msgid "160 HZ"
 msgstr ""
 
 # hatarib / SAMPLE RATE
@@ -10167,6 +10337,11 @@ msgstr ""
 # vice_x128 / MEMORY EXPANSION
 msgctxt "game_options"
 msgid "16384kB"
+msgstr ""
+
+# vita3k / VBLANK FREQUENCY
+msgctxt "game_options"
+msgid "165HZ"
 msgstr ""
 
 # supermodel / POWERPC FREQUENCY
@@ -10227,6 +10402,11 @@ msgstr ""
 # kronos / ADD-ON CARTRIDGE
 msgctxt "game_options"
 msgid "16M EXTENDED RAM"
+msgstr ""
+
+# duckstation / RAM SIZE
+msgctxt "game_options"
+msgid "16MB"
 msgstr ""
 
 # Saturnus / EXPANSION CART
@@ -10644,6 +10824,11 @@ msgctxt "game_options"
 msgid "20 MHZ (HARP)"
 msgstr ""
 
+# odin / WOOFER CUTOFF
+msgctxt "game_options"
+msgid "200 HZ"
+msgstr ""
+
 # supermodel / POWERPC FREQUENCY
 msgctxt "game_options"
 msgid "200MHZ (MAX)"
@@ -10772,6 +10957,11 @@ msgstr ""
 # geartowns / MAIN RAM
 msgctxt "game_options"
 msgid "24 MB"
+msgstr ""
+
+# anybor / CRT OVERSIZE CANVAS HEIGHT
+msgctxt "game_options"
+msgid "240 px"
 msgstr ""
 
 # openlara / FRAMERATE
@@ -11219,6 +11409,11 @@ msgctxt "game_options"
 msgid "3 LOCAL PLAYERS (host 1-3 / guest 4-6)"
 msgstr ""
 
+# pom2 / AUXILIARY MEMORY (RAMWORKS)
+msgctxt "game_options"
+msgid "3 MB"
+msgstr ""
+
 # mupen64plus_next, mupen64plus_next_gles3 / BILINEAR FILTERING MODE
 msgctxt "game_options"
 msgid "3 POINT (ORIGINAL)"
@@ -11262,6 +11457,11 @@ msgstr ""
 # fceumm / TURBO DELAY
 msgctxt "game_options"
 msgid "30 FRAMES"
+msgstr ""
+
+# zesarpcw / VIRTUAL KEYBOARD MINIMUM KEY HOLD
+msgctxt "game_options"
+msgid "300 MS"
 msgstr ""
 
 # pcsx2 / EE CYCLE RATE
@@ -11322,6 +11522,11 @@ msgstr ""
 # quasi88 / CPU CLOCK
 msgctxt "game_options"
 msgid "32 MHz (overclock)"
+msgstr ""
+
+# anybor / CRT OVERSIZE CANVAS WIDTH
+msgctxt "game_options"
+msgid "320 px"
 msgstr ""
 
 # hatarib / SAMPLE RATE
@@ -11512,6 +11717,11 @@ msgstr ""
 # geolith / SPRITE PER LINE LIMIT (HACK)
 msgctxt "game_options"
 msgid "381 (MAXIMUM)"
+msgstr ""
+
+# anybor / CRT OVERSIZE CANVAS HEIGHT
+msgctxt "game_options"
+msgid "384 px"
 msgstr ""
 
 # dhewm3 / SCREEN RESOLUTION
@@ -11794,6 +12004,11 @@ msgctxt "game_options"
 msgid "4 CHANNELS"
 msgstr ""
 
+# zesarpcw / COLOR MODE
+msgctxt "game_options"
+msgid "4 COLORS (360X256)"
+msgstr ""
+
 # amiberry / FLOPPY DRIVES
 msgctxt "game_options"
 msgid "4 DRIVES"
@@ -11997,6 +12212,11 @@ msgstr ""
 # capriceforever / AMSTRAD MODEL
 msgctxt "game_options"
 msgid "464 PLUS UK"
+msgstr ""
+
+# anybor / CRT OVERSIZE CANVAS HEIGHT
+msgctxt "game_options"
+msgid "480 px"
 msgstr ""
 
 # hatarib / SAMPLE RATE
@@ -12304,6 +12524,11 @@ msgctxt "game_options"
 msgid "50% (UNDERCLOCK)"
 msgstr ""
 
+# zesarpcw / VIRTUAL KEYBOARD MINIMUM KEY HOLD
+msgctxt "game_options"
+msgid "500 MS"
+msgstr ""
+
 # applewin / VIDEO REFRESH RATE
 msgctxt "game_options"
 msgid "50HZ"
@@ -12319,7 +12544,7 @@ msgctxt "game_options"
 msgid "50x"
 msgstr ""
 
-# amiberry / CHIP RAM
+# pom2 / AUXILIARY MEMORY (RAMWORKS)
 msgctxt "game_options"
 msgid "512 KB"
 msgstr ""
@@ -12327,6 +12552,11 @@ msgstr ""
 # xemu-chihiro / MEDIA BOARD MEMORY
 msgctxt "game_options"
 msgid "512 MB"
+msgstr ""
+
+# anybor / CRT OVERSIZE CANVAS WIDTH
+msgctxt "game_options"
+msgid "512 px"
 msgstr ""
 
 # dhewm3 / SCREEN RESOLUTION
@@ -12657,6 +12887,11 @@ msgstr ""
 # jzintv / GRAM SIZE
 msgctxt "game_options"
 msgid "64 tiles (standard)"
+msgstr ""
+
+# anybor / CRT OVERSIZE CANVAS WIDTH
+msgctxt "game_options"
+msgid "640 px"
 msgstr ""
 
 # flycast / INTERNAL RESOLUTION
@@ -13084,6 +13319,11 @@ msgctxt "game_options"
 msgid "8-BUTTON"
 msgstr ""
 
+# odin / WOOFER CUTOFF
+msgctxt "game_options"
+msgid "80 HZ"
+msgstr ""
+
 # blastem / LOW-PASS FILTER
 msgctxt "game_options"
 msgid "8000 Hz (BRIGHTER)"
@@ -13439,12 +13679,12 @@ msgctxt "game_options"
 msgid "A1200 (2M CHIP, NO FAST RAM)"
 msgstr ""
 
-# puae / MODEL
+# puae / AUTOMATIC MODEL (HARD DRIVE)
 msgctxt "game_options"
 msgid "A1200 (v3.1, 2M Chip + 8M Fast)"
 msgstr ""
 
-# puae / MODEL
+# puae / AUTOMATIC MODEL (HARD DRIVE)
 msgctxt "game_options"
 msgid "A1200 (v3.1, 2M Chip)"
 msgstr ""
@@ -13929,6 +14169,11 @@ msgctxt "game_options"
 msgid "ALWAYS SWING"
 msgstr ""
 
+# zesarpcw / MONITOR TYPE
+msgctxt "game_options"
+msgid "AMBER"
+msgstr ""
+
 # vice_xpet / COLOR PALETTE
 msgctxt "game_options"
 msgid "Amber"
@@ -14154,6 +14399,11 @@ msgctxt "game_options"
 msgid "APPLE //e"
 msgstr ""
 
+# pom2 / MACHINE TYPE
+msgctxt "game_options"
+msgid "APPLE //e ENHANCED"
+msgstr ""
+
 # applewin / MACHINE TYPE
 msgctxt "game_options"
 msgid "APPLE //e ENHANCED (DEFAULT)"
@@ -14212,6 +14462,11 @@ msgstr ""
 # mame / FORCE SOFTLIST
 msgctxt "game_options"
 msgid "Apple II cleanly cracked disks"
+msgstr ""
+
+# pom2 / PLAYER 1 DEVICE
+msgctxt "game_options"
+msgid "APPLE II JOYSTICK (DEFAULT)"
 msgstr ""
 
 # mame / FORCE SOFTLIST
@@ -14429,7 +14684,7 @@ msgctxt "game_options"
 msgid "AREA SAMPLING"
 msgstr ""
 
-# model3-vulkan / CRT COLORS
+# supermodel / CRT COLORS
 msgctxt "game_options"
 msgid "ARI/D93 (JAPAN)"
 msgstr ""
@@ -14794,7 +15049,7 @@ msgctxt "game_options"
 msgid "Automatic"
 msgstr ""
 
-# pom2 / CHARACTER ROM
+# pom2 / MACHINE TYPE
 msgctxt "game_options"
 msgid "AUTOMATIC (DEFAULT)"
 msgstr ""
@@ -15179,7 +15434,7 @@ msgctxt "game_options"
 msgid "BIO SENSOR"
 msgstr ""
 
-# model3-vulkan / 2D LAYER UPSCALING
+# supermodel / 2D LAYER UPSCALING
 msgctxt "game_options"
 msgid "BIQUINTIC"
 msgstr ""
@@ -15584,17 +15839,17 @@ msgctxt "game_options"
 msgid "British"
 msgstr ""
 
-# model3-vulkan / CRT COLORS
+# supermodel / CRT COLORS
 msgctxt "game_options"
 msgid "BT.601 525/D65 (USA)"
 msgstr ""
 
-# model3-vulkan / CRT COLORS
+# supermodel / CRT COLORS
 msgctxt "game_options"
 msgid "BT.601 525/D93"
 msgstr ""
 
-# model3-vulkan / CRT COLORS
+# supermodel / CRT COLORS
 msgctxt "game_options"
 msgid "BT.601 625/D65 (EUROPE)"
 msgstr ""
@@ -16316,6 +16571,11 @@ msgstr ""
 
 # pom2 / SCREEN TYPE
 msgctxt "game_options"
+msgid "COLOR - COMPOSITE"
+msgstr ""
+
+# pom2 / SCREEN TYPE
+msgctxt "game_options"
 msgid "COLOR - COMPOSITE 4-BIT"
 msgstr ""
 
@@ -16341,12 +16601,22 @@ msgstr ""
 
 # pom2 / SCREEN TYPE
 msgctxt "game_options"
+msgid "COLOR - COMPOSITE SHARP"
+msgstr ""
+
+# pom2 / SCREEN TYPE
+msgctxt "game_options"
 msgid "COLOR - COMPOSITE, CPU"
 msgstr ""
 
 # pom2 / SCREEN TYPE
 msgctxt "game_options"
 msgid "COLOR - COMPOSITE, GPU (DEFAULT)"
+msgstr ""
+
+# pom2 / SCREEN TYPE
+msgctxt "game_options"
+msgid "COLOR - COMPOSITE, OPENEMULATOR"
 msgstr ""
 
 # pom2 / SCREEN TYPE
@@ -16729,9 +16999,29 @@ msgctxt "game_options"
 msgid "CRT AUTO MACHINE"
 msgstr ""
 
+# xbased / CRT FILTER
+msgctxt "game_options"
+msgid "CRT BEAM SIMULATOR (120 HZ+)"
+msgstr ""
+
 # citron / SCALING FILTER
 msgctxt "game_options"
 msgid "CRT EASY MODE"
+msgstr ""
+
+# xbased / CRT FILTER
+msgctxt "game_options"
+msgid "CRT GEOM"
+msgstr ""
+
+# xbased / CRT FILTER
+msgctxt "game_options"
+msgid "CRT GUEST ADVANCED"
+msgstr ""
+
+# xbased / CRT FILTER
+msgctxt "game_options"
+msgid "CRT LOTTES"
 msgstr ""
 
 # mednafen / SHADERSET
@@ -16949,6 +17239,16 @@ msgctxt "game_options"
 msgid "CYAN"
 msgstr ""
 
+# zesarpcw / CGA PALETTE
+msgctxt "game_options"
+msgid "CYAN / MAGENTA / GREY"
+msgstr ""
+
+# zesarpcw / CGA PALETTE
+msgctxt "game_options"
+msgid "CYAN / MAGENTA / WHITE (BRIGHT)"
+msgstr ""
+
 # puae / CPU COMPATIBILITY
 msgctxt "game_options"
 msgid "cycle exact(DMA/MEMORY)"
@@ -17107,6 +17407,11 @@ msgstr ""
 # xroar / CARTRIDGE
 msgctxt "game_options"
 msgid "DELTA"
+msgstr ""
+
+# linuxloader / GUN TOOL
+msgctxt "game_options"
+msgid "DEMULSHOOTER"
 msgstr ""
 
 # fceumm / REGION
@@ -18379,11 +18684,6 @@ msgctxt "game_options"
 msgid "EVERY MINUTE"
 msgstr ""
 
-# xbased / GPU PRECISION
-msgctxt "game_options"
-msgid "EXACT"
-msgstr ""
-
 # amiberry / SOUND EMULATION
 msgctxt "game_options"
 msgid "EXACT (RECOMMENDED)"
@@ -18727,6 +19027,11 @@ msgstr ""
 # bigpemu / OUTPUT SCALING
 msgctxt "game_options"
 msgid "FIT TO AXIS"
+msgstr ""
+
+# zesarpcw / CROP TO GAME AREA
+msgctxt "game_options"
+msgid "FIXED (256X192)"
 msgstr ""
 
 # fpinball / CAMERA
@@ -19949,6 +20254,16 @@ msgctxt "game_options"
 msgid "Green"
 msgstr ""
 
+# zesarpcw / CGA PALETTE
+msgctxt "game_options"
+msgid "GREEN / RED / BROWN"
+msgstr ""
+
+# zesarpcw / CGA PALETTE
+msgctxt "game_options"
+msgid "GREEN / RED / BROWN (BRIGHT)"
+msgstr ""
+
 # jynx / COLOR SET
 msgctxt "game_options"
 msgid "GREEN CHANNEL ONLY"
@@ -20349,7 +20664,7 @@ msgctxt "game_options"
 msgid "HORIZONTAL"
 msgstr ""
 
-# vice_x128 / CROP MODE
+# anybor / CRT SCREEN ORIENTATION
 msgctxt "game_options"
 msgid "Horizontal"
 msgstr ""
@@ -21179,6 +21494,16 @@ msgctxt "game_options"
 msgid "KEEP"
 msgstr ""
 
+# anybor / CRT OVERSIZE CANVAS HEIGHT
+msgctxt "game_options"
+msgid "Keep game height"
+msgstr ""
+
+# anybor / CRT OVERSIZE CANVAS WIDTH
+msgctxt "game_options"
+msgid "Keep game width"
+msgstr ""
+
 # zesarux / JOYSTICK TYPE
 msgctxt "game_options"
 msgid "KEMPSTON"
@@ -21232,6 +21557,21 @@ msgstr ""
 # dosbox_pure / PLAYER 1 CONTROLLER TYPE
 msgctxt "game_options"
 msgid "Keyboard + Mouse (Right An.)"
+msgstr ""
+
+# pom2 / PLAYER 1 DEVICE
+msgctxt "game_options"
+msgid "KEYBOARD - ARROWS, SPACE, RETURN"
+msgstr ""
+
+# pom2 / PLAYER 1 DEVICE
+msgctxt "game_options"
+msgid "KEYBOARD - I J K M, SPACE, RETURN"
+msgstr ""
+
+# pom2 / PLAYER 1 DEVICE
+msgctxt "game_options"
+msgid "KEYBOARD - W A S D, SPACE, RETURN"
 msgstr ""
 
 # duckstation / GUN MAPPING A/B
@@ -21489,11 +21829,6 @@ msgctxt "game_options"
 msgid "L + R + L2 + R2 + L3 + R3"
 msgstr ""
 
-# supermodel / SERVICE BUTTONS
-msgctxt "game_options"
-msgid "L/L2 - R/R2"
-msgstr ""
-
 # fbneo / BUTTON LAYOUT
 msgctxt "game_options"
 msgid "L/R as B/Y"
@@ -21732,6 +22067,11 @@ msgstr ""
 # vitaquake2, vitaquake2-rogue, vitaquake2-xatrix, vitaquake2-zaero / WEAPON POSITION
 msgctxt "game_options"
 msgid "LEFT"
+msgstr ""
+
+# anybor / GAME IMAGE ROTATION
+msgctxt "game_options"
+msgid "Left"
 msgstr ""
 
 # mupen64plus_next, mupen64plus_next_gles3 / CROP OVERSCAN
@@ -22619,7 +22959,7 @@ msgctxt "game_options"
 msgid "MMPX ENHANCED"
 msgstr ""
 
-# pom2 / SLOT 4 SOUND CARD
+# pom2 / SOUND CARD
 msgctxt "game_options"
 msgid "MOCKINGBOARD A/C (DEFAULT)"
 msgstr ""
@@ -22637,6 +22977,11 @@ msgstr ""
 # pom2 / SLOT 4 SOUND CARD
 msgctxt "game_options"
 msgid "MOCKINGBOARD C - SOUND II"
+msgstr ""
+
+# pom2 / SOUND CARD
+msgctxt "game_options"
+msgid "MOCKINGBOARD WITH SPEECH (SSI263)"
 msgstr ""
 
 # global / WIIMOTE CONNECTION MODE
@@ -22709,6 +23054,11 @@ msgctxt "game_options"
 msgid "Modern XL/XE(576K)"
 msgstr ""
 
+# supermodel / TRANSPARENCY
+msgctxt "game_options"
+msgid "MOIRE"
+msgstr ""
+
 # global / DSP PLUGIN
 msgctxt "game_options"
 msgid "MONO"
@@ -22717,6 +23067,11 @@ msgstr ""
 # fceumm / BLARGG VIDEO FILTER
 msgctxt "game_options"
 msgid "Monochrome"
+msgstr ""
+
+# zesarpcw / COLOR MODE
+msgctxt "game_options"
+msgid "MONOCHROME (720X256)"
 msgstr ""
 
 # applewin / SCREEN TYPE
@@ -23789,9 +24144,19 @@ msgctxt "game_options"
 msgid "ntsc auto"
 msgstr ""
 
+# xbased / ANALOG SIGNAL FILTER
+msgctxt "game_options"
+msgid "NTSC COMPOSITE"
+msgstr ""
+
 # genesis_plus_gx, genesis_plus_gx_wide, genesis_plus_gx_expanded / CONSOLE REGION
 msgctxt "game_options"
 msgid "NTSC JAPAN"
+msgstr ""
+
+# xbased / ANALOG SIGNAL FILTER
+msgctxt "game_options"
+msgid "NTSC S-VIDEO"
 msgstr ""
 
 # hatarib / PIXEL ASPECT RATIO
@@ -23954,6 +24319,11 @@ msgctxt "game_options"
 msgid "ON (wide)"
 msgstr ""
 
+# supermodel / WIDESCREEN HACK
+msgctxt "game_options"
+msgid "ON + WIDE BACKGROUND"
+msgstr ""
+
 # vpinball / DMD LOCATION
 msgctxt "game_options"
 msgid "ON BACKGLASS SCREEN"
@@ -23982,6 +24352,11 @@ msgstr ""
 # dosbox_pure / L3 BUTTON USAGE
 msgctxt "game_options"
 msgid "ON-SCREEN KEYBOARD ONLY (IN GAME)"
+msgstr ""
+
+# odin / GAELCO 3D INTERLACING
+msgctxt "game_options"
+msgid "ONE PICTURE (EXPERIMENTAL)"
 msgstr ""
 
 # dosbox-staging / TANDY SOUND
@@ -24414,6 +24789,11 @@ msgctxt "game_options"
 msgid "pal auto"
 msgstr ""
 
+# xbased / ANALOG SIGNAL FILTER
+msgctxt "game_options"
+msgid "PAL COMPOSITE"
+msgstr ""
+
 # pcsx2 / UNCAPPED FRAMERATE
 msgctxt "game_options"
 msgid "PAL TO NTSC (60FPS)"
@@ -24642,6 +25022,16 @@ msgstr ""
 # dosbox_pure / EMULATED GRAPHIC CHIP
 msgctxt "game_options"
 msgid "PCJR"
+msgstr ""
+
+# zesarpcw / MODEL TO EMULATE
+msgctxt "game_options"
+msgid "PCW 8256 (256 KB)"
+msgstr ""
+
+# zesarpcw / MODEL TO EMULATE
+msgctxt "game_options"
+msgid "PCW 8512 (512 KB)"
 msgstr ""
 
 # mame / MODEL TO EMULATE
@@ -25444,7 +25834,7 @@ msgctxt "game_options"
 msgid "PURUPURU"
 msgstr ""
 
-# model3-vulkan / CRT COLORS
+# supermodel / CRT COLORS
 msgctxt "game_options"
 msgid "PVM"
 msgstr ""
@@ -25607,6 +25997,11 @@ msgstr ""
 # rpcs3 / PS MOVE HANDLER
 msgctxt "game_options"
 msgid "RAW MOUSE"
+msgstr ""
+
+# mame / FORCE SOFTLIST
+msgctxt "game_options"
+msgid "RCA Studio II cartridges"
 msgstr ""
 
 # atari800 / PALETTE
@@ -25852,6 +26247,11 @@ msgstr ""
 # vitaquake2, vitaquake2-rogue, vitaquake2-xatrix, vitaquake2-zaero / WEAPON POSITION
 msgctxt "game_options"
 msgid "RIGHT"
+msgstr ""
+
+# anybor / GAME IMAGE ROTATION
+msgctxt "game_options"
+msgid "Right"
 msgstr ""
 
 # global / ANALOG TO DPAD MODE
@@ -26382,6 +26782,11 @@ msgstr ""
 # azahar,azahar-plus / TOUCH DEVICE
 msgctxt "game_options"
 msgid "SCREEN"
+msgstr ""
+
+# vita3k / VBLANK FREQUENCY
+msgctxt "game_options"
+msgid "SCREEN REFRESH RATE"
 msgstr ""
 
 # amiberry / MENU KEY
@@ -27304,6 +27709,11 @@ msgctxt "game_options"
 msgid "SMART"
 msgstr ""
 
+# anybor / SAVE STATE CONTENT
+msgctxt "game_options"
+msgid "Smart"
+msgstr ""
+
 # gsplus / DISK SLOT
 msgctxt "game_options"
 msgid "SMARTPORT (SLOT 7)"
@@ -27442,6 +27852,16 @@ msgstr ""
 # capriceforever / COMPUTER BRAND
 msgctxt "game_options"
 msgid "SOLAVOX"
+msgstr ""
+
+# zesarpcw / VIRTUAL KEYBOARD OVERLAY
+msgctxt "game_options"
+msgid "SOLID KEYS ONLY"
+msgstr ""
+
+# zesarpcw / VIRTUAL KEYBOARD OVERLAY
+msgctxt "game_options"
+msgid "SOLID PANEL"
 msgstr ""
 
 # genesis_plus_gx, genesis_plus_gx_wide, genesis_plus_gx_expanded / CARTRIDGE LOCK-ON
@@ -27794,7 +28214,7 @@ msgctxt "game_options"
 msgid "STANDARD RGB"
 msgstr ""
 
-# amiberry / HOTKEY BUTTON
+# zesarpcw / VIRTUAL KEYBOARD BUTTON
 msgctxt "game_options"
 msgid "START"
 msgstr ""
@@ -27852,11 +28272,6 @@ msgstr ""
 # dosbox-staging / PARALLEL PORT DAC TYPE
 msgctxt "game_options"
 msgid "STEREO-ON-1 DAC"
-msgstr ""
-
-# supermodel / SERVICE BUTTONS
-msgctxt "game_options"
-msgid "STICK BUTTONS"
 msgstr ""
 
 # project64 / SHADER SET
@@ -28724,6 +29139,11 @@ msgctxt "game_options"
 msgid "TRANSFER PACK"
 msgstr ""
 
+# zesarpcw / VIRTUAL KEYBOARD OVERLAY
+msgctxt "game_options"
+msgid "TRANSPARENT"
+msgstr ""
+
 # mednafen_wswan / COLOR PALETTE
 msgctxt "game_options"
 msgid "TRAVEL WOOD"
@@ -28989,6 +29409,11 @@ msgctxt "game_options"
 msgid "Türkçe"
 msgstr ""
 
+# linuxloader / GUN TOOL
+msgctxt "game_options"
+msgid "U-SHOOT"
+msgstr ""
+
 # ares / QUALITY
 msgctxt "game_options"
 msgid "UHD"
@@ -29162,6 +29587,11 @@ msgstr ""
 # melondsds / SCREEN LAYOUT POSITIONING 1
 msgctxt "game_options"
 msgid "UPSIDE DOWN"
+msgstr ""
+
+# anybor / GAME IMAGE ROTATION
+msgctxt "game_options"
+msgid "Upside down"
 msgstr ""
 
 # geargrafx / LASERACTIVE REGION
@@ -29599,7 +30029,7 @@ msgctxt "game_options"
 msgid "VERTICAL"
 msgstr ""
 
-# vice_x128 / CROP MODE
+# anybor / CRT SCREEN ORIENTATION
 msgctxt "game_options"
 msgid "Vertical"
 msgstr ""
@@ -29997,6 +30427,11 @@ msgstr ""
 # melonds / MICROPHONE EMULATION
 msgctxt "game_options"
 msgid "WHITE NOISE"
+msgstr ""
+
+# odin / GAELCO 3D POLYGON EDGES
+msgctxt "game_options"
+msgid "WIDE"
 msgstr ""
 
 # mesen / GAME ASPECT RATIO
@@ -31195,6 +31630,11 @@ msgctxt "game_options"
 msgid "130-140% is recommended with modern controllers."
 msgstr ""
 
+# zesarpcw / AUDIO
+msgctxt "game_options"
+msgid "15600 Hz (native) by default."
+msgstr ""
+
 # prboom / VISUAL RENDERING
 msgctxt "game_options"
 msgid "24 bits removes the color banding in dark areas and gradients. HDR requires an HDR display with HDR enabled in RetroArch, otherwise the core falls back to 24 bits."
@@ -31365,11 +31805,6 @@ msgctxt "game_options"
 msgid "Allow pressing opposite directions simultaneously."
 msgstr ""
 
-# vita3k / EMULATION
-msgctxt "game_options"
-msgid "Allow some 30fps games to run at 60fps."
-msgstr ""
-
 # xenia / VIDEO
 msgctxt "game_options"
 msgid "Allow texture and vertex fetch constants with invalid type, can be used to bypass fetch errors in certain games."
@@ -31465,6 +31900,16 @@ msgctxt "game_options"
 msgid "Anti-aliasing method and level."
 msgstr ""
 
+# pom2 / CONTROLS
+msgctxt "game_options"
+msgid "Apple II joystick for most games. The keyboard modes send keys instead, for the games played with the arrows or letters."
+msgstr ""
+
+# pom2 / EMULATION
+msgctxt "game_options"
+msgid "Apple II model to emulate. Automatic picks the model a WOZ disk asks for, then the first one whose ROMs are in bios\pom2. Changing this reboots the machine."
+msgstr ""
+
 # applewin / EMULATION
 msgctxt "game_options"
 msgid "Apple II model to emulate. Changing this reboots the machine."
@@ -31473,6 +31918,11 @@ msgstr ""
 # pom2 / EMULATION
 msgctxt "game_options"
 msgid "Apple II model to emulate. The PAL models run at 50Hz and are the ones European demos were written for. Changing this reboots the machine."
+msgstr ""
+
+# pom2 / EXPANSION SLOTS
+msgctxt "game_options"
+msgid "AppleMouse card in slot 4, needed by Apple II DeskTop and the other mouse programs. Needs mouse_341-0270-c.bin in bios\pom2, the //c has its mouse built in. Changing this reboots the machine."
 msgstr ""
 
 # duckstation / GUNS
@@ -31533,6 +31983,11 @@ msgstr ""
 # stella / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Apply core-specific filter to mimic old signal specific rendering."
+msgstr ""
+
+# anybor / VIDEO
+msgctxt "game_options"
+msgid "Apply CRT and resolution settings declared by the game's content descriptor."
 msgstr ""
 
 # pcsx_rearmed / EMULATION
@@ -31773,6 +32228,11 @@ msgstr ""
 # pcsx2 / EMULATION
 msgctxt "game_options"
 msgid "Boost emulation during boot."
+msgstr ""
+
+# zesarpcw / EMULATION
+msgctxt "game_options"
+msgid "Boot CP/M and start the known titles that cannot boot on their own. On by default."
 msgstr ""
 
 # desmume / EMULATION
@@ -32215,9 +32675,19 @@ msgctxt "game_options"
 msgid "Choose the extension attached to the controller."
 msgstr ""
 
+# anybor / VIDEO
+msgctxt "game_options"
+msgid "Choose the height used to fit oversized images when CRT fitting is enabled."
+msgstr ""
+
 # melondsds / VIDEO
 msgctxt "game_options"
 msgid "Choose the second disposition of the emulated screens."
+msgstr ""
+
+# anybor / VIDEO
+msgctxt "game_options"
+msgid "Choose the width used to fit oversized images when CRT fitting is enabled."
 msgstr ""
 
 # atari800 / EMULATION
@@ -32260,7 +32730,7 @@ msgctxt "game_options"
 msgid "Color palette for original Game Boy games."
 msgstr ""
 
-# model3-vulkan / VISUAL RENDERING
+# supermodel / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Color temperature of the arcade monitor."
 msgstr ""
@@ -32268,6 +32738,11 @@ msgstr ""
 # mednafen_wswan / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Colors of WonderSwan (mono) games. WS palettes mimic the original screens."
+msgstr ""
+
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "Compress saved states to reduce memory use for rewind."
 msgstr ""
 
 # desmume / VIDEO
@@ -32403,6 +32878,11 @@ msgstr ""
 # jgenesis / VIDEO
 msgctxt "game_options"
 msgid "Crops the image from 256x240 to 252x239."
+msgstr ""
+
+# zesarpcw / CONTROLS
+msgctxt "game_options"
+msgid "Custom uses the key assignments set in the RetroArch menu (Core Options)."
 msgstr ""
 
 # blastem / AUDIO
@@ -33105,6 +33585,11 @@ msgctxt "game_options"
 msgid "Divides the internal resolution: with a high internal resolution, higher values make the game bigger. Default: 1."
 msgstr ""
 
+# zesarpcw / AUDIO
+msgctxt "game_options"
+msgid "dk'tronics AY sound add-on, used by many games for music. On by default."
+msgstr ""
+
 # dhewm3 / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Doom 3 is a very dark game, increase to brighten the picture."
@@ -33123,6 +33608,11 @@ msgstr ""
 # keisho / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Draw the scenery up to the end of the course in the games that support it (Daytona USA). Model 1 and Model 2 only."
+msgstr ""
+
+# xbased / VISUAL RENDERING
+msgctxt "game_options"
+msgid "Draws at the internal resolution, then averages the picture down to the console's resolution (or 2x / 4x) before scaling it. Needs an internal resolution above the size chosen."
 msgstr ""
 
 # geartowns / EMULATION
@@ -33270,11 +33760,6 @@ msgctxt "game_options"
 msgid "Enable 32MB Ram mod for dreamcast, may affect compatibility."
 msgstr ""
 
-# duckstation / EMULATION
-msgctxt "game_options"
-msgid "Enable additional developer ram, might break games."
-msgstr ""
-
 # psxmame / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Enable antialiasing, smooth polygons edges."
@@ -33335,7 +33820,7 @@ msgctxt "game_options"
 msgid "Enable crosshairs in shooting games, options (DS) are only compatible with DemulShooter."
 msgstr ""
 
-# model3-vulkan / GUNS
+# supermodel / GUNS
 msgctxt "game_options"
 msgid "Enable crosshairs in shooting games."
 msgstr ""
@@ -33385,7 +33870,7 @@ msgctxt "game_options"
 msgid "Enable Floating Point Unit, usually useful for later 3D games."
 msgstr ""
 
-# supermodel / WHEELS
+# keisho / WHEELS
 msgctxt "game_options"
 msgid "Enable force feedback for supported controllers."
 msgstr ""
@@ -33503,11 +33988,6 @@ msgstr ""
 # jgenesis / EMULATION
 msgctxt "game_options"
 msgid "Enable Sega CD RAM cartridge."
-msgstr ""
-
-# flycast / EMULATION
-msgctxt "game_options"
-msgid "Enable Service button to enter settings."
 msgstr ""
 
 # dosbox_pure / AUDIO
@@ -33800,11 +34280,6 @@ msgctxt "game_options"
 msgid "Environmental reverb (EFX), enabled by default."
 msgstr ""
 
-# xbased / VISUAL RENDERING
-msgctxt "game_options"
-msgid "Exact is the closest to the console and the heaviest on the GPU. Fast is much lighter. Auto picks fast on weak or unstable GPUs."
-msgstr ""
-
 # ryujinx / VIDEO
 msgctxt "game_options"
 msgid "Executes Graphics backend on second thread, improves performance, reduces stutter and speeds up shader compilation."
@@ -33823,6 +34298,11 @@ msgstr ""
 # dosbox-staging / CONTROLS
 msgctxt "game_options"
 msgid "Experiment with this option, if your joystick drifts away (enabled by default)."
+msgstr ""
+
+# odin / CONTROLS
+msgctxt "game_options"
+msgid "Experimental (ATV Track, Smashing Drive, Speed Up, Rolling Extreme): start with the wheel, pedal and handlebar ranges learned last time. The cabinet learns them again at each power-on."
 msgstr ""
 
 # shadps4 / EMULATION
@@ -33932,7 +34412,7 @@ msgstr ""
 
 # anybor / VIDEO
 msgctxt "game_options"
-msgid "Fit high resolution or widescreen games inside a 640x480 frame with black borders. Only useful on a 4:3 CRT TV."
+msgid "Fit games inside the CRT canvas. Auto enables this when CRT Screen Output is set."
 msgstr ""
 
 # opencdi / EMULATION
@@ -34330,6 +34810,11 @@ msgctxt "game_options"
 msgid "Forces the engine compatibility level. Set MBF21 for WADs that require it."
 msgstr ""
 
+# vita3k / EMULATION
+msgctxt "game_options"
+msgid "Frequency of the emulated vertical blank, which most games use to pace themselves. Only raise it for games running at 60 FPS (for example with a 60 FPS patch) that do not tie their speed to the frame rate, otherwise they run too fast. AUTO is 60Hz, the speed of the console."
+msgstr ""
+
 # mednafen_pce / AUDIO
 msgctxt "game_options"
 msgid "Full precision of 12-bit for the MCM5205 ADPCM can reduce whining noise during ADPCM playback."
@@ -34343,6 +34828,16 @@ msgstr ""
 # dusklight / CONTROLS
 msgctxt "game_options"
 msgid "Fully control the camera with the right stick."
+msgstr ""
+
+# odin / VISUAL RENDERING
+msgctxt "game_options"
+msgid "Gaelco 3D above native resolution: fine by default. Wide draws each polygon half a board pixel wider, as the board does (fewer seams, a thin rim may show)."
+msgstr ""
+
+# odin / VISUAL RENDERING
+msgctxt "game_options"
+msgid "Gaelco 3D: by default both fields are shown as on the cabinet, a moving object is seen twice. One picture shows the new field, and the older one only where nothing moves (experimental)."
 msgstr ""
 
 # keisho / WHEELS
@@ -34605,6 +35100,11 @@ msgctxt "game_options"
 msgid "How the TV screen and the GamePad screen are displayed."
 msgstr ""
 
+# supermodel / VISUAL RENDERING
+msgctxt "game_options"
+msgid "How translucent polygons are drawn: original is a pixel checkerboard, moire scales it with the resolution, blend mixes the colors (Model 1, Model 2 only)."
+msgstr ""
+
 # xbased / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Hybrid draws new shaders at once while they build. Asynchronous can leave objects missing for a moment. Synchronous makes the game wait for each shader."
@@ -34790,6 +35290,11 @@ msgctxt "game_options"
 msgid "In OpenGL only."
 msgstr ""
 
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "Include OpenBOR engine log messages in the RetroArch log when diagnosing a game."
+msgstr ""
+
 # winuae / EMULATION
 msgctxt "game_options"
 msgid "Increase accuracy, can fix some issues of sound and speed."
@@ -34950,6 +35455,11 @@ msgctxt "game_options"
 msgid "Keep the original aspect ratio instead of stretching the picture."
 msgstr ""
 
+# zesarpcw / CONTROLS
+msgctxt "game_options"
+msgid "Key labels of the on-screen keyboard."
+msgstr ""
+
 # amiberry / CONTROLS
 msgctxt "game_options"
 msgid "Key that opens Amiberry's own menu. F12 is the only function key an Amiga never had, so it is the only one that stays free."
@@ -34965,12 +35475,17 @@ msgctxt "game_options"
 msgid "Keys used as a joystick when no controller is connected. Arrow keys fire with Right Ctrl. Numeric keypad fires with 0 or 5. WASD fires with Left Alt."
 msgstr ""
 
+# pom2 / CONTROLS
+msgctxt "game_options"
+msgid "Known games get their keys on the controller, read off their manuals. Joystick games keep the stick and buttons and only get their other keys. Applies when player 1 device is the Apple II joystick."
+msgstr ""
+
 # anybor / CONTROLS
 msgctxt "game_options"
 msgid "L2, R2, L3 and R3 perform the special moves of the current character, when the game lists them. On by default."
 msgstr ""
 
-# sm2 / CONTROLS
+# global / CONTROLS
 msgctxt "game_options"
 msgid "L3 = Service, R3 = Test, to open the operator menu of the games. On by default."
 msgstr ""
@@ -35003,6 +35518,11 @@ msgstr ""
 # cxbx, chihiro, chihiro-gun / GUNS
 msgctxt "game_options"
 msgid "Launch DemulShooter for gun games."
+msgstr ""
+
+# linuxloader / GUNS
+msgctxt "game_options"
+msgid "Launch DemulShooter or U-Shoot for gun games."
 msgstr ""
 
 # demul / GUNS
@@ -35095,6 +35615,11 @@ msgctxt "game_options"
 msgid "Let RetroBat try to retrieve the boot sequence from MAME hash file."
 msgstr ""
 
+# zesarpcw / VIDEO
+msgctxt "game_options"
+msgid "Let the software change the video mode. On by default."
+msgstr ""
+
 # vpinball / VIDEO
 msgctxt "game_options"
 msgid "Let Visual Pinball switch to the selected video mode itself instead of changing the desktop resolution."
@@ -35180,6 +35705,11 @@ msgctxt "game_options"
 msgid "Loads the whole disc image into memory. Faster loading, higher RAM usage."
 msgstr ""
 
+# xbased / VISUAL RENDERING
+msgctxt "game_options"
+msgid "Look of the console's analog cable, alone or under a CRT filter."
+msgstr ""
+
 # rpcs3 / VIDEO
 msgctxt "game_options"
 msgid "Low shader quality can improve performance but cause glitches."
@@ -35198,6 +35728,11 @@ msgstr ""
 # cemu / AUDIO
 msgctxt "game_options"
 msgid "Lower values reduce audio delay, higher values reduce crackling."
+msgstr ""
+
+# pom2 / EMULATION
+msgctxt "game_options"
+msgid "Machine timing. 60Hz is the American machine, 50Hz the European one, needed by the French Touch demos. Automatic picks 50Hz for DIX. Changing this reboots the machine."
 msgstr ""
 
 # applewin / EMULATION
@@ -35295,6 +35830,16 @@ msgctxt "game_options"
 msgid "May reduce stuttering at the cost of longer delay to start a game."
 msgstr ""
 
+# pom2 / AUDIO
+msgctxt "game_options"
+msgid "Mechanical noise of the floppy drives, played from the samples in bios\pom2\floppy_samples. Changing this reboots the machine."
+msgstr ""
+
+# duckstation / EMULATION
+msgctxt "game_options"
+msgid "Memory of the emulated console. The PlayStation has 2MB: more is only for homebrew, mods and patches that need it, and might break games."
+msgstr ""
+
 # ares / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Method used for interlaced video modes (not applied to Nintendo 64)."
@@ -35325,6 +35870,11 @@ msgctxt "game_options"
 msgid "Mimics the display characteristics of the Game Gear and Nomad LCD panels."
 msgstr ""
 
+# zesarpcw / CONTROLS
+msgctxt "game_options"
+msgid "Minimum time a key stays pressed after a short tap. 60 ms by default."
+msgstr ""
+
 # pcsx2 / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Mipmapping is necessary for some games."
@@ -35342,6 +35892,11 @@ msgstr ""
 
 # pom2 / EXPANSION SLOTS
 msgctxt "game_options"
+msgid "Mockingboard is the sound card supported by most games, the speech model adds a voice chip. Changing this reboots the machine."
+msgstr ""
+
+# pom2 / EXPANSION SLOTS
+msgctxt "game_options"
 msgid "Mockingboard is the sound card supported by most games. Ignored on the //c models, which have no expansion slots."
 msgstr ""
 
@@ -35350,9 +35905,29 @@ msgctxt "game_options"
 msgid "Mode preselected on the player selection screen. Download Play needs the original BIOS and firmware."
 msgstr ""
 
+# puae / EMULATION
+msgctxt "game_options"
+msgid "Model used for floppy games when MODEL is automatic."
+msgstr ""
+
+# puae / EMULATION
+msgctxt "game_options"
+msgid "Model used for hard drive games (WHDLoad .lha, .hdf) when MODEL is automatic."
+msgstr ""
+
 # flycast / EMULATION
 msgctxt "game_options"
 msgid "Modify the coin setting to Free Play."
+msgstr ""
+
+# zesarpcw / VISUAL RENDERING
+msgctxt "game_options"
+msgid "Monitor color in monochrome mode. Green by default."
+msgstr ""
+
+# zesarpcw / VIDEO
+msgctxt "game_options"
+msgid "Monochrome by default. To keep the selected mode, turn off VIDEO MODE SWITCHING."
 msgstr ""
 
 # hatari / VIDEO
@@ -35430,6 +36005,11 @@ msgctxt "game_options"
 msgid "Mute the mechanical noise of the floppy drives."
 msgstr ""
 
+# supermodel / VIDEO
+msgctxt "game_options"
+msgid "Native quad rendering, needs OpenGL 4.5. Off by default (quads split into triangles, faster)."
+msgstr ""
+
 # mugen
 msgctxt "game_options"
 msgid "Native resolution of the game. By default, the one set in the game."
@@ -35480,6 +36060,11 @@ msgctxt "game_options"
 msgid "Offset for the ST/UV texture coordinates."
 msgstr ""
 
+# supermodel / AUDIO
+msgctxt "game_options"
+msgid "Older ElSemi sound DSP. Try it on games with audio issues, such as Fighting Vipers 2."
+msgstr ""
+
 # xbased / VIDEO
 msgctxt "game_options"
 msgid "On a 120Hz or faster monitor without G-Sync or FreeSync, use its highest refresh rate that is a multiple of 60Hz."
@@ -35490,7 +36075,7 @@ msgctxt "game_options"
 msgid "On by default, switch off to use 11khz sound quality."
 msgstr ""
 
-# vkquake
+# zesarpcw / AUDIO
 msgctxt "game_options"
 msgid "On by default."
 msgstr ""
@@ -35600,9 +36185,14 @@ msgctxt "game_options"
 msgid "Opens a second window for the Gamepad view."
 msgstr ""
 
+# zesarpcw / CONTROLS
+msgctxt "game_options"
+msgid "Opens and closes the on-screen keyboard. L3 by default."
+msgstr ""
+
 # odin / AUDIO
 msgctxt "game_options"
-msgid "Optional sound board (Planet Harriers, NASCAR Arcade, Star Wars Racer Arcade) or woofer (Gaelco games). Mix by default, main board only for Star Wars Racer Arcade."
+msgid "Optional sound board (Planet Harriers, NASCAR Arcade, Star Wars Racer Arcade), seat speakers (Speed Up) or woofer (other Gaelco games). Mix by default, main board only for Star Wars Racer Arcade."
 msgstr ""
 
 # bsnes / EMULATION
@@ -35640,6 +36230,11 @@ msgctxt "game_options"
 msgid "PAL runs at 50 Hz and is correct for almost every European Amiga title. NTSC runs at 60 Hz and suits a handful of American releases."
 msgstr ""
 
+# zesarpcw / VIDEO
+msgctxt "game_options"
+msgid "Palette of the 4 colors mode."
+msgstr ""
+
 # hatari2014 / EMULATION
 msgctxt "game_options"
 msgid "Patch TOS file to boot faster."
@@ -35663,6 +36258,11 @@ msgstr ""
 # global
 msgctxt "game_options"
 msgid "Path to the folder where ExoWin9x is located, mandatory for RetroBat to be able to scan ExoWin9x games."
+msgstr ""
+
+# zesarpcw / EMULATION
+msgctxt "game_options"
+msgid "PCW 8512 (512 KB) by default. Applies on restart."
 msgstr ""
 
 # opencdi / EMULATION
@@ -35860,6 +36460,11 @@ msgctxt "game_options"
 msgid "Puts player 1's pad in port 1 instead of port 2. Needed by a few games, including several point and click titles."
 msgstr ""
 
+# pom2 / EMULATION
+msgctxt "game_options"
+msgid "Puts the next disk of a multi-disk game in drive 2 at startup, for the games that use two drives."
+msgstr ""
+
 # dusklight / EMULATION
 msgctxt "game_options"
 msgid "Quality of life tweaks: quick transform, bigger wallets, fast climbing, instant saves, autosave, improved map menus... Classic matches the GameCube game. Not set: Dusklight menu settings are kept."
@@ -36045,12 +36650,17 @@ msgctxt "game_options"
 msgid "Removes the black borders around the Amiga picture. Stronger settings cut more, and can clip the edges of a few games."
 msgstr ""
 
+# zesarpcw / VIDEO
+msgctxt "game_options"
+msgid "Removes the blank border around the game. Smart keeps the full image when the game uses it."
+msgstr ""
+
 # linuxloader / GAME FIXES
 msgctxt "game_options"
 msgid "Removes the picture flickering in Hummer."
 msgstr ""
 
-# model3-vulkan / VISUAL RENDERING
+# supermodel / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Removes the white flash shown when the games disable 3D rendering."
 msgstr ""
@@ -36248,6 +36858,11 @@ msgstr ""
 # mesen / CONTROLS
 msgctxt "game_options"
 msgid "Rotate face buttons to change layout."
+msgstr ""
+
+# anybor / VIDEO
+msgctxt "game_options"
+msgid "Rotate the image produced by the core, including its CRT framing."
 msgstr ""
 
 # duckstation / VIDEO
@@ -36670,11 +37285,6 @@ msgctxt "game_options"
 msgid "Send full rom path to MAME instead of just ROM name."
 msgstr ""
 
-# keisho / CONTROLS
-msgctxt "game_options"
-msgid "Send lamps and drive board outputs to external tools (MAMEHooker...) with Windows messages."
-msgstr ""
-
 # arcadeduck / CONTROLS
 msgctxt "game_options"
 msgid "Send lamps and gun recoil outputs to external tools (MAMEHooker, DemulShooter...)."
@@ -36720,11 +37330,6 @@ msgctxt "game_options"
 msgid "Set scaling filter for rendered content."
 msgstr ""
 
-# vita3k / VISUAL RENDERING
-msgctxt "game_options"
-msgid "Set scaling filter for rendered content. FSR requires Vulkan."
-msgstr ""
-
 # melondsds / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Set scaling filter for rendered content. OpenGL only."
@@ -36748,6 +37353,11 @@ msgstr ""
 # Atari2600Hawk / EMULATION
 msgctxt "game_options"
 msgid "Set the Atari 2600 difficulty switch."
+msgstr ""
+
+# anybor / VIDEO
+msgctxt "game_options"
+msgid "Set the axes used by CRT fitting. Auto follows the configured screen rotation."
 msgstr ""
 
 # dosbox_pure / USER INTERFACE
@@ -36868,11 +37478,6 @@ msgstr ""
 # supermodel / EMULATION
 msgctxt "game_options"
 msgid "Sets the PowerPC frequency in MHz. AUTO uses the frequency of the game hardware (Model 3 only)."
-msgstr ""
-
-# supermodel / EMULATION
-msgctxt "game_options"
-msgid "Sets the PowerPC frequency in MHz. The default is 50."
 msgstr ""
 
 # global
@@ -37225,6 +37830,11 @@ msgctxt "game_options"
 msgid "Slower, but required by a few games that depend on cache behaviour."
 msgstr ""
 
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "Smart reconstructs reproducible resources. Full stores complete engine memory and may shorten rewind history."
+msgstr ""
+
 # dosbox-staging / VOODOO
 msgctxt "game_options"
 msgid "Smooth 3D textures."
@@ -37415,6 +38025,11 @@ msgctxt "game_options"
 msgid "Speed up GD-ROM loading, may break some games."
 msgstr ""
 
+# odin / AUDIO
+msgctxt "game_options"
+msgid "Speed Up: the seat woofer plays the lows below this frequency. 120 Hz by default, off plays all of its sound."
+msgstr ""
+
 # xm6pro / EMULATION
 msgctxt "game_options"
 msgid "Speeds up floppy disk access to reduce loading times."
@@ -37455,9 +38070,9 @@ msgctxt "game_options"
 msgid "Start the disc directly instead of waiting on the PLAY CD-I menu. On by default."
 msgstr ""
 
-# linuxloader / EMULATION
+# global / EMULATION
 msgctxt "game_options"
-msgid "Start the game in test mode. Test: 0 key or R3, service: 9 key or L3."
+msgid "Start the game directly in its operator test menu. Some games can only reach it this way."
 msgstr ""
 
 # linuxloader / GAME FIXES
@@ -37570,16 +38185,6 @@ msgctxt "game_options"
 msgid "Switch the Player 1 controller type to none if the correct keyboard inputs aren't being read."
 msgstr ""
 
-# flycast / EMULATION
-msgctxt "game_options"
-msgid "Switch this on to activate service menu via R3 and L3 buttons."
-msgstr ""
-
-# kronos / EMULATION
-msgctxt "game_options"
-msgid "Switch this on to activate service menu."
-msgstr ""
-
 # flycast / CONTROLS
 msgctxt "game_options"
 msgid "Switch this on to use dpad instead of left analog stick."
@@ -37658,6 +38263,11 @@ msgstr ""
 # dosbox_pure / VIDEO
 msgctxt "game_options"
 msgid "The color scheme for Hercules emulation."
+msgstr ""
+
+# xbased / AUDIO
+msgctxt "game_options"
+msgid "The console's filter for the sounds a game places around you (3D sound)."
 msgstr ""
 
 # global
@@ -38020,12 +38630,17 @@ msgctxt "game_options"
 msgid "Up CPU frequency from 93.75 to 125 MHz. Can increase speed of some games that are CPU-dependant."
 msgstr ""
 
+# ryujinx / EMULATION
+msgctxt "game_options"
+msgid "Updates and DLC of the roms\switchupdates folder are enabled. Off: the game starts without them, the choices made in Ryujinx are kept."
+msgstr ""
+
 # desmume / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Upscale the game textures with a pixel-art filter."
 msgstr ""
 
-# model3-vulkan / VISUAL RENDERING
+# supermodel / VISUAL RENDERING
 msgctxt "game_options"
 msgid "Upscaling filter of the 2D layers (HUD, backgrounds)."
 msgstr ""
@@ -38227,7 +38842,7 @@ msgstr ""
 
 # rpcs3 / DRIVERS
 msgctxt "game_options"
-msgid "Use Resizable BAR for GPU uploads when available. Disable if you encounter stuttering or instability on your driver."
+msgid "Use Resizable BAR for GPU uploads when available. May improve performance on some drivers."
 msgstr ""
 
 # arcadeduck / DRIVERS
@@ -38425,7 +39040,7 @@ msgctxt "game_options"
 msgid "Useful for games with screenshake effects such as Wipeout Fusion, can make the picture blury."
 msgstr ""
 
-# model3-vulkan / EMULATION
+# supermodel / EMULATION
 msgctxt "game_options"
 msgid "Useful for single-threaded processors."
 msgstr ""
@@ -38602,7 +39217,7 @@ msgstr ""
 
 # pom2 / EMULATION
 msgctxt "game_options"
-msgid "Which disk of a multi-disk game is inserted at startup. POM2 loads one disk at a time, the others are swapped from the in-game menu."
+msgid "Which disk of a multi-disk game is inserted at startup. The other disks are in POM2's disk menu (START button, or F1)."
 msgstr ""
 
 # applewin / EMULATION
@@ -38628,6 +39243,11 @@ msgstr ""
 # xemu-chihiro / GUNS
 msgctxt "game_options"
 msgid "White border drawn by the emulator, needed by Sinden guns to aim."
+msgstr ""
+
+# odin
+msgctxt "game_options"
+msgid "Widens the main view of the game, nothing stretched, the 2D stays in the middle. Screen follows the shape of the display. No bezel nor CRT filter then, the older versions of the games stay in 4:3."
 msgstr ""
 
 # model3-vulkan / GUNS
@@ -38703,12 +39323,4 @@ msgstr ""
 # amiberry / EMULATION
 msgctxt "game_options"
 msgid "Zorro III memory. Useful for Workbench setups and a few demos."
-msgstr ""
-
-msgctxt "game_options"
-msgid "UPDATES AND DLC"
-msgstr ""
-
-msgctxt "game_options"
-msgid "Updates and DLC of the roms\switchupdates folder are enabled. Off: the game starts without them, the choices made in Ryujinx are kept."
 msgstr ""
