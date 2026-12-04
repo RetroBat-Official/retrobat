@@ -1,5 +1,61 @@
 # Changelog
 
+## RetroBat 8.4.1
+<details>
+
+### Emulators\cores:
+- Bump arcadeduck to 0.8.0-dev
+- Bump duckstation to 0.1-12870
+- Bump Keisho to 0.9.64
+- Bump linuxloader to 3.0.15
+- Bump Odin to 0.1.2 and add Gaelco 3D games
+- Bump PCSX2x6 to 0.2.22
+- Bump pom2 to 1.3.1
+- Bump quiverlauncher to 4.1.0
+- Bump RPCS3 to 0.0.44-20685
+- Bump vita3k to 4517
+- Bump xbased to 1.2.29
+- Bump libretro-anybor
+- Bump libretro-supermodel
+- Add libretro-pom2 for appleII
+- Add AMSTRAD PCW system with lr-zesarpcw
+- Add recomplauncher for those who prefer it over quiverlauncher
+- Add RCA Studio2 (mame and lr-mame)
+- Add MAME64 for gaelco
+- Add MAME64 and lr-mame to CPS games
+- Renamed gw system to gameandwatch
+
+### Fixes:
+- AZAHAR: fix controller hotkeys buttons
+- KEISHO: fix playing gun games with a mouse (non-lightgun)
+- MAME: when a game has a xml inputmapping file and is a gun game, if a real gun is connected, the file is now bypassed
+- PCSX2: fix crash with directinput option if controller of player 1 is not in gamecontrollerdb
+- XBASED: fix launch (issue with process change)
+- XBOX360: fix .xex folders with xenia-manager
+- RETROARCH: fixed D-pad on SDL2 controllers without gamecontroller mapping
+- RETROARCH: send a more precise refresh rate to RetroArch based on actual detection of target screen refresh rate
+- BIOS CHECK: fix ggenie.bin md5 (should be e8af7fe115a75c849f6aab3701e7799b)
+
+### Features:
+- EDUKE32: add ability to use the -addon arg in the eduke32 file
+- KEISHO: add mamehooker launch option
+- KEISHO: add output option
+- MODEL3-VULKAN: add outputs to NET option
+- LIBRETRO-PUAE: new AUTOMATIC MODEL (FLOPPY / HARD DRIVE) options for Amiga 500, 1200 and 4000 (issue #348).
+- RPCS3: automatic installation of .pkg packages (PSN game, updates, DLC) stored with their .rap / .edat licenses in a Game name.ps3 folder.
+- RYUJINX: updates and DLC stored in roms\switchupdates are added and enabled automatically at launch, and the latest update is selected.
+- SUPERMODEL: add outputs to NET option
+
+### Other stuff:
+- RETROBAT UPDATE: new emulators will be added to custom es_systems starting from next update
+- EMULATIONSTATION: first version of ROMM integration, people will have to test this one out as we don't know ROMM
+- RETROBAT: add option to send "LOG PACKAGE" which automatically generates a zip file to send to the RetroBat team
+- TATTOOS: add tattoos for arcade systems and for systems where it was missing (also aligned some controls between emulators while at it)
+- GUNS: first implementation of U-SHOOT as a alternative to demulshooter (ONLY FOR LINUXLOADER for now)
+- DEMULSHOOTER: RetroBat will now download demulshooter automatically if it is missing
+
+</details>
+
 ## RetroBat 8.4.0
 <details>
 
