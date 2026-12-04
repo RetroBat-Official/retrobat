@@ -182,5 +182,10 @@
     <rename path="user\padtokey\gw.keys" to="user\padtokey\gameandwatch.keys"/>
     <rename path="emulationstation\.emulationstation\padtokey\gw.keys" to="emulationstation\.emulationstation\padtokey\gameandwatch.keys"/>
     <delete path="bios\supermodel\Config\Supermodel.ini"/>
+    <delete path="emulators\retroarch\cores\hatari_libretro.dll"/>
+    <delete path="system\resources\inputmapping\lr-mame\asvp.cfg"/>
+    <delete path="system\resources\inputmapping\lr-mame\tmnht22pe.cfg"/>
+    <delete path="system\resources\inputmapping\lr-mame\tmnht24pe.cfg"/>
+    <delete path="system\resources\inputmapping\play_Arcade.yml"/>
   </actions>
 </upgradeinfo>
