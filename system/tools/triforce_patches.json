@@ -9,7 +9,6 @@
         "FeatureValue": "revd",
         "PatchName": "$Disable Motor Setup (Rev. D)",
         "isGecko": false,
-        "CrediarOnly": true,
         "Lines": [
           "0x8024E034:dword:0x80180D5C",
           "0x8024E038:dword:0x80180BC0"
@@ -20,7 +19,6 @@
         "FeatureValue": "reve",
         "PatchName": "$Disable Motor Setup (Rev. E)",
         "isGecko": false,
-        "CrediarOnly": true,
         "Lines": [
           "0x8024E4B4:dword:0x801812E8",
           "0x8024E4B8:dword:0x8018114C"
