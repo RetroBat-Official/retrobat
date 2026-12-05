@@ -29854,3 +29854,19 @@ msgstr "Mémoire de la console émulée. La PlayStation a 2MB : plus n'est utile
 msgctxt "game_options"
 msgid "GAME SETTINGS"
 msgstr "PARAMÈTRES DU JEU"
+
+msgctxt "game_options"
+msgid "USE RYUJINX PER-GAME CONFIG"
+msgstr "UTILISER LA CONFIG PAR JEU DE RYUJINX"
+
+msgctxt "game_options"
+msgid "Use the per-game settings saved in the Ryujinx interface. They override the RetroBat settings for this game."
+msgstr "Utilise les réglages par jeu enregistrés dans l'interface de Ryujinx. Ils remplacent les réglages RetroBat pour ce jeu."
+
+msgctxt "game_options"
+msgid "USE EDEN PER-GAME CONFIG"
+msgstr "UTILISER LA CONFIG PAR JEU D'EDEN"
+
+msgctxt "game_options"
+msgid "Use the per-game settings saved in the Eden interface. They override the RetroBat settings for this game."
+msgstr "Utilise les réglages par jeu enregistrés dans l'interface d'Eden. Ils remplacent les réglages RetroBat pour ce jeu."
