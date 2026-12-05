@@ -24,6 +24,8 @@
 - Add MAME64 for gaelco
 - Add MAME64 and lr-mame to CPS games
 - Renamed gw system to gameandwatch
+- Ryujinx: compatibility with version 1.4.0
+- Eden: compatible with nightly from december 3, 2026
 
 ### Fixes:
 - AZAHAR: fix controller hotkeys buttons
