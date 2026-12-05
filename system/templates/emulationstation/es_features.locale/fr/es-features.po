@@ -28616,8 +28616,8 @@ msgid "F-ZERO AX SKIP MOTOR SETUP"
 msgstr "F-ZERO AX IGNORER L'INIT. DU MOTEUR"
 
 msgctxt "game_options"
-msgid "Skip the long steering motor initialization at boot. Select the revision of your game."
-msgstr "Ignore la longue initialisation du moteur du volant au démarrage. Sélectionnez la révision de votre jeu."
+msgid "Skip the steering motor test at boot. Needed if the game stays on the motor setup screen. Select the revision of your game."
+msgstr "Ignore le test du moteur du volant au démarrage. Nécessaire si le jeu reste bloqué sur l'écran du moteur. Sélectionnez la révision de votre jeu."
 
 msgctxt "game_options"
 msgid "REV. D"
