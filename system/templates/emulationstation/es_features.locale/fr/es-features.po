@@ -30078,3 +30078,31 @@ msgstr "Modèle d'Electron à émuler, par défaut Electron 64."
 msgctxt "game_options"
 msgid "ELECTRON 64 (default)"
 msgstr "ELECTRON 64 (par défaut)"
+
+msgctxt "game_options"
+msgid "MOUSE DRIVES PADDLE 1"
+msgstr "LA SOURIS PILOTE LE PADDLE 1"
+
+msgctxt "game_options"
+msgid "Use the mouse as the paddle of player 1 (Pong, Breakout...)."
+msgstr "Utilise la souris comme paddle du joueur 1 (Pong, Breakout...)."
+
+msgctxt "game_options"
+msgid "STICK SETS PADDLE POSITION"
+msgstr "LE STICK DONNE LA POSITION DU PADDLE"
+
+msgctxt "game_options"
+msgid "The position of the left stick gives the position of the paddle, like the knob of the cabinet. Off: the stick moves the paddle."
+msgstr "La position du stick gauche donne celle du paddle, comme le bouton de la borne. Désactivé : le stick déplace le paddle."
+
+msgctxt "game_options"
+msgid "AUTO keeps the display mode of the TeknoParrot profile: TeknoParrot default, or the mode chosen in TeknoParrotUI."
+msgstr "AUTO garde le mode d'affichage du profil TeknoParrot : celui prévu par TeknoParrot, ou celui choisi dans TeknoParrotUI."
+
+msgctxt "game_options"
+msgid "GAMEPAD AS KEYBOARD"
+msgstr "MANETTE COMME CLAVIER"
+
+msgctxt "game_options"
+msgid "Controller buttons sent as the usual keys of Flash games: D-pad = arrows, SOUTH = Space, EAST = X, WEST = Z, NORTH = C, START = Enter. Turn off if pad2key is set for the game."
+msgstr "Les boutons de la manette envoient les touches habituelles des jeux Flash : croix = flèches, SUD = Espace, EST = X, OUEST = Z, NORD = C, START = Entrée. Désactivez si pad2key est réglé pour le jeu."
