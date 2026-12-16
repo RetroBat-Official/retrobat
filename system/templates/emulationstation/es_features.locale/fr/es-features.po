@@ -30106,3 +30106,115 @@ msgstr "MANETTE COMME CLAVIER"
 msgctxt "game_options"
 msgid "Controller buttons sent as the usual keys of Flash games: D-pad = arrows, SOUTH = Space, EAST = X, WEST = Z, NORTH = C, START = Enter. Turn off if pad2key is set for the game."
 msgstr "Les boutons de la manette envoient les touches habituelles des jeux Flash : croix = flèches, SUD = Espace, EST = X, OUEST = Z, NORD = C, START = Entrée. Désactivez si pad2key est réglé pour le jeu."
+
+msgctxt "game_options"
+msgid "AUTO (QUALITY)"
+msgstr "AUTO (QUALITÉ)"
+
+msgctxt "game_options"
+msgid "1.5X"
+msgstr "1.5X"
+
+msgctxt "game_options"
+msgid "1.67X"
+msgstr "1.67X"
+
+msgctxt "game_options"
+msgid "EMULATION TIMING"
+msgstr "CADENCE DE L'ÉMULATION"
+
+msgctxt "game_options"
+msgid "Auto (HLE uncapped) is the intended mode. HLE paced holds the console's speed. LLE is exact device timing, but much slower."
+msgstr "Auto (HLE non bridé) est le mode prévu. HLE cadencé garde la vitesse de la console. LLE reproduit exactement le timing des composants, mais est beaucoup plus lent."
+
+msgctxt "game_options"
+msgid "HLE PACED (CONSOLE SPEED)"
+msgstr "HLE CADENCÉ (VITESSE DE LA CONSOLE)"
+
+msgctxt "game_options"
+msgid "LLE (ACCURATE, SLOWER)"
+msgstr "LLE (PRÉCIS, PLUS LENT)"
+
+msgctxt "game_options"
+msgid "The console's region and TV standard. Auto follows the game disc. A game from another region can refuse to start."
+msgstr "Région et norme TV de la console. Auto suit le disque du jeu. Un jeu d'une autre région peut refuser de démarrer."
+
+msgctxt "game_options"
+msgid "GAME DISC LOADING"
+msgstr "CHARGEMENT DU DISQUE DE JEU"
+
+msgctxt "game_options"
+msgid "How the game disc reaches memory. Auto: in the background if the disc is under a quarter of the PC's memory, otherwise read ahead."
+msgstr "Façon dont le disque du jeu est chargé en mémoire. Auto : en arrière-plan si le disque fait moins d'un quart de la mémoire du PC, sinon lecture anticipée."
+
+msgctxt "game_options"
+msgid "INTO MEMORY, IN THE BACKGROUND"
+msgstr "EN MÉMOIRE, EN ARRIÈRE-PLAN"
+
+msgctxt "game_options"
+msgid "INTO MEMORY, BEFORE STARTING"
+msgstr "EN MÉMOIRE, AVANT LE DÉMARRAGE"
+
+msgctxt "game_options"
+msgid "READ AHEAD (SYSTEM CACHE)"
+msgstr "LECTURE ANTICIPÉE (CACHE SYSTÈME)"
+
+msgctxt "game_options"
+msgid "READ AS NEEDED (MINIMAL MEMORY)"
+msgstr "LECTURE À LA DEMANDE (MÉMOIRE MINIMALE)"
+
+msgctxt "game_options"
+msgid "The console's video setting. Auto: widescreen for the games known to support it."
+msgstr "Réglage vidéo de la console. Auto : écran large pour les jeux connus pour le gérer."
+
+msgctxt "game_options"
+msgid "NORMAL (4:3)"
+msgstr "NORMAL (4:3)"
+
+msgctxt "game_options"
+msgid "LETTERBOX"
+msgstr "LETTERBOX"
+
+msgctxt "game_options"
+msgid "Smoother edges, at 4 or 16 times the GPU work."
+msgstr "Contours plus lisses, pour 4 ou 16 fois plus de travail du GPU."
+
+msgctxt "game_options"
+msgid "4X (2X2)"
+msgstr "4X (2X2)"
+
+msgctxt "game_options"
+msgid "16X (4X4)"
+msgstr "16X (4X4)"
+
+msgctxt "game_options"
+msgid "ACCURATE RENDERING"
+msgstr "RENDU PRÉCIS"
+
+msgctxt "game_options"
+msgid "Exact shader arithmetic: effects drawn in several passes keep their colours, no stray colour lines above 1x. About 10% more GPU time."
+msgstr "Calculs exacts des shaders : les effets dessinés en plusieurs passes gardent leurs couleurs, sans liseré de couleur au-dessus de 1x. Environ 10 % de temps GPU en plus."
+
+msgctxt "game_options"
+msgid "SYMPHONY (FASTER, BUILT-IN REVERB)"
+msgstr "SYMPHONY (PLUS RAPIDE, RÉVERBÉRATION INTÉGRÉE)"
+
+msgctxt "game_options"
+msgid "OFF (FASTER, NO EFFECTS)"
+msgstr "DÉSACTIVÉ (PLUS RAPIDE, SANS EFFETS)"
+
+msgctxt "game_options"
+msgid "ON, SYMPHONY ON LOW-POWER PC"
+msgstr "ACTIVÉ, SYMPHONY SUR PC PEU PUISSANT"
+
+msgctxt "game_options"
+msgid "Experimental. Renders VDP1 and VDP2 on the GPU for much better performance. DirectX 12 only."
+msgstr "Expérimental. Rendu des VDP1 et VDP2 par le GPU, bien plus rapide. DirectX 12 uniquement."
+
+msgctxt "game_options"
+msgid "BOARD REGION"
+msgstr "RÉGION DE LA CARTE"
+
+msgctxt "game_options"
+msgid "Region stored in the Chihiro board. Some games show their text in English on a USA or Export board."
+msgstr "Région enregistrée dans la carte Chihiro. Certains jeux affichent leurs textes en anglais sur une carte USA ou Export."
