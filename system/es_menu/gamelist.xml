@@ -562,6 +562,23 @@
 		<region>wr</region>
 	</game>
 	<game>
+		<path>./emusyne.menu</path>
+		<name>Emusyne (Xbox)</name>
+		<desc>Run Emusyne (Xbox).</desc>
+		<image>./media/emusyne-logo.png</image>
+		<marquee>./media/emusyne-logo.png</marquee>
+		<rating>0</rating>
+		<releasedate />
+		<developer>raddad772</developer>
+		<publisher>raddad772</publisher>
+		<genre>Emulator</genre>
+		<playcount />
+		<lastplayed />
+		<gametime />
+		<lang>en</lang>
+		<region>wr</region>
+	</game>
+	<game>
 		<path>./fbneo.menu</path>
 		<name>FBNEO (Multi-System emulator)</name>
 		<desc>Run FBNEO.</desc>

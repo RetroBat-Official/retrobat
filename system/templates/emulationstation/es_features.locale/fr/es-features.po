@@ -9495,10 +9495,6 @@ msgid "Enabled by default."
 msgstr "Activé par défaut."
 
 msgctxt "game_options"
-msgid "Disables joypad rumble, by default rumble is only enabled when game and controller are compatible."
-msgstr "Désactiver les vibrations, par défaut elles ne sont activées que lorsque le jeu est compatible."
-
-msgctxt "game_options"
 msgid "RESOLUTION SCALE THRESHOLD"
 msgstr "SEUIL DE MISE À L'ÉCHELLE"
 
@@ -27200,8 +27196,12 @@ msgid "SCREEN ROTATION"
 msgstr "ROTATION DE L'ÉCRAN"
 
 msgctxt "game_options"
-msgid "Rotate the Windows display of the playfield screen while playing, restored on exit (Visual Pinball 10.8 and later)."
-msgstr "Fait pivoter l'affichage Windows de l'écran du plateau pendant la partie. L'orientation initiale est rétablie à la fermeture (Visual Pinball 10.8 et versions ultérieures)."
+msgid "Rotate the Windows display of the playfield screen while playing, restored on exit."
+msgstr "Fait pivoter l'affichage Windows de l'écran du plateau pendant la partie. L'orientation initiale est rétablie à la fermeture."
+
+msgctxt "game_options"
+msgid "LANDSCAPE (0 DEGREES)"
+msgstr "PAYSAGE (0 DEGRÉ)"
 
 msgctxt "game_options"
 msgid "PORTRAIT (90 DEGREES)"
@@ -27228,20 +27228,24 @@ msgid "TABLE VIEW"
 msgstr "VUE DU FLIPPER"
 
 msgctxt "game_options"
-msgid "View setup used by the table. AUTO follows SCREEN SETUP: desktop for one landscape screen, full single screen for one vertical screen, cabinet for multiple screens (desktop when SCREEN SETUP is not set)."
-msgstr "Mode d'affichage utilisé par le flipper. AUTO suit la configuration des écrans : bureau avec un seul écran en paysage, plein écran unique avec un seul écran en portrait, mode borne avec plusieurs écrans (mode bureau si aucune configuration des écrans n'est définie)."
+msgid "View setup used by the table. DESKTOP / FULL SINGLE SCREEN uses the full single screen view of the tables that have one. AUTO follows SCREEN SETUP: cabinet for multiple screens, desktop / full single screen otherwise."
+msgstr "Mode d'affichage utilisé par le flipper. BUREAU / PLEIN ÉCRAN SUR UN SEUL ÉCRAN utilise la vue plein écran unique des flippers qui en ont une. AUTO suit la configuration des écrans : mode borne avec plusieurs écrans, bureau / plein écran sur un seul écran sinon."
 
 msgctxt "game_options"
 msgid "DESKTOP"
 msgstr "BUREAU"
 
 msgctxt "game_options"
+msgid "DESKTOP / FULL SINGLE SCREEN"
+msgstr "BUREAU / PLEIN ÉCRAN SUR UN SEUL ÉCRAN"
+
+msgctxt "game_options"
 msgid "CABINET"
 msgstr "BORNE"
 
 msgctxt "game_options"
-msgid "FULL SINGLE SCREEN"
-msgstr "PLEIN ÉCRAN SUR UN SEUL ÉCRAN"
+msgid "DESKTOP (NO FULL SINGLE SCREEN)"
+msgstr "BUREAU (SANS PLEIN ÉCRAN SUR UN SEUL ÉCRAN)"
 
 msgctxt "game_options"
 msgid "SCREEN SETUP"
@@ -29874,3 +29878,343 @@ msgstr "Utilise les réglages par jeu enregistrés dans l'interface d'Eden. Ils 
 msgctxt "game_options"
 msgid "Patch the game to 16:9 with xbased's widescreen database, when the game is in it. Needs the WIDESCREEN option."
 msgstr "Passe le jeu en 16:9 avec la base écran large d'xbased, si le jeu y figure. Nécessite l'option ÉCRAN LARGE."
+
+msgctxt "game_options"
+msgid "MULTICOLOR PALETTE"
+msgstr "PALETTE MULTICOLORE"
+
+msgctxt "game_options"
+msgid "COLOR GRADIENT"
+msgstr "DÉGRADÉ DE COULEURS"
+
+msgctxt "game_options"
+msgid "TINT COLOR"
+msgstr "COULEUR DE TEINTE"
+
+msgctxt "game_options"
+msgid "USE COLOR PACKS"
+msgstr "UTILISER LES PACKS DE COULEURS"
+
+msgctxt "game_options"
+msgid "MULTICOLOR"
+msgstr "MULTICOLORE"
+
+msgctxt "game_options"
+msgid "GRADIENT"
+msgstr "DÉGRADÉ"
+
+msgctxt "game_options"
+msgid "TINT"
+msgstr "TEINTE"
+
+msgctxt "game_options"
+msgid "ARCADE"
+msgstr "ARCADE"
+
+msgctxt "game_options"
+msgid "NEON"
+msgstr "NÉON"
+
+msgctxt "game_options"
+msgid "FIRE AND LEAF"
+msgstr "FEU ET FEUILLE"
+
+msgctxt "game_options"
+msgid "TROPICAL"
+msgstr "TROPICAL"
+
+msgctxt "game_options"
+msgid "RETRO PC"
+msgstr "PC RÉTRO"
+
+msgctxt "game_options"
+msgid "JADE"
+msgstr "JADE"
+
+msgctxt "game_options"
+msgid "OCEAN"
+msgstr "OCÉAN"
+
+msgctxt "game_options"
+msgid "EMBER"
+msgstr "BRAISE"
+
+msgctxt "game_options"
+msgid "FROST"
+msgstr "GIVRE"
+
+msgctxt "game_options"
+msgid "LCD GREEN"
+msgstr "LCD VERT"
+
+msgctxt "game_options"
+msgid "LCD GREEN DARK"
+msgstr "LCD VERT FONCÉ"
+
+msgctxt "game_options"
+msgid "SUPER WARM"
+msgstr "TRÈS CHAUD"
+
+msgctxt "game_options"
+msgid "PAPER"
+msgstr "PAPIER"
+
+msgctxt "game_options"
+msgid "MINT"
+msgstr "MENTHE"
+
+msgctxt "game_options"
+msgid "LAVENDER"
+msgstr "LAVANDE"
+
+msgctxt "game_options"
+msgid "CORAL"
+msgstr "CORAIL"
+
+msgctxt "game_options"
+msgid "ANAGLYPH GREEN MAGENTA"
+msgstr "ANAGLYPHE VERT MAGENTA"
+
+msgctxt "game_options"
+msgid "SIDE BY SIDE (3D TV)"
+msgstr "CÔTE À CÔTE (TV 3D)"
+
+msgctxt "game_options"
+msgid "OVER-UNDER (3D TV)"
+msgstr "HAUT-BAS (TV 3D)"
+
+msgctxt "game_options"
+msgid "CROSS-EYED"
+msgstr "VISION CROISÉE"
+
+msgctxt "game_options"
+msgid "PER GAME: the game's color pack, or the colors that suit it best. AUTO: each element colored automatically. MULTICOLOR: one color per shade. GRADIENT and TINT: colored brightness, TINT RED is the original look."
+msgstr "PAR JEU : le pack de couleurs du jeu, ou les couleurs qui lui vont le mieux. AUTO : chaque élément colorisé automatiquement. MULTICOLORE : une couleur par nuance. DÉGRADÉ et TEINTE : luminosité colorisée, TEINTE ROUGE donne le rendu d'origine."
+
+msgctxt "game_options"
+msgid "Used when COLOR MODE is MULTICOLOR."
+msgstr "Utilisée quand MODE COULEUR est sur MULTICOLORE."
+
+msgctxt "game_options"
+msgid "Used when COLOR MODE is GRADIENT."
+msgstr "Utilisé quand MODE COULEUR est sur DÉGRADÉ."
+
+msgctxt "game_options"
+msgid "Used when COLOR MODE is TINT."
+msgstr "Utilisée quand MODE COULEUR est sur TEINTE."
+
+msgctxt "game_options"
+msgid "Hand-painted colors of the games that have a pack (AUTO and MULTICOLOR). A .vbcp file next to the game, or in the vboycolor folder of the bios folder, replaces the built-in pack."
+msgstr "Couleurs peintes à la main des jeux qui ont un pack (AUTO et MULTICOLORE). Un fichier .vbcp à côté du jeu, ou dans le dossier vboycolor du dossier bios, remplace le pack intégré."
+
+msgctxt "game_options"
+msgid "NO shows the left eye image only. Anaglyph needs 3D glasses of the same colors. Side by side and over-under are for VR headsets and 3D displays, 3D TV for the TV's own 3D mode, cross-eyed for viewing without glasses. Bezels are disabled except with NO and anaglyph."
+msgstr "NON affiche seulement l'image de l'œil gauche. L'anaglyphe demande des lunettes 3D des mêmes couleurs. Le côte à côte et le haut-bas servent aux casques de réalité virtuelle et aux écrans 3D, TV 3D au mode 3D du téléviseur, la vision croisée à regarder sans lunettes. Les bezels sont désactivés sauf avec NON et l'anaglyphe."
+
+msgctxt "game_options"
+msgid "Disables controller rumble. By default, the core simulates rumble from the game sounds."
+msgstr "Désactive les vibrations de la manette. Par défaut, le core simule des vibrations d'après les sons du jeu."
+
+msgctxt "game_options"
+msgid "Greenscale"
+msgstr "Niveaux de vert"
+
+msgctxt "game_options"
+msgid "Hokage Orange"
+msgstr "Orange Hokage"
+
+msgctxt "game_options"
+msgid "Labo Fawn"
+msgstr "Fauve Labo"
+
+msgctxt "game_options"
+msgid "Legendary Super Saiyan"
+msgstr "Super Saiyan légendaire"
+
+msgctxt "game_options"
+msgid "Microvision"
+msgstr "Microvision"
+
+msgctxt "game_options"
+msgid "Million Live Gold"
+msgstr "Or Million Live"
+
+msgctxt "game_options"
+msgid "Odyssey Gold"
+msgstr "Or Odyssey"
+
+msgctxt "game_options"
+msgid "Shiny Sky Blue"
+msgstr "Bleu ciel brillant"
+
+msgctxt "game_options"
+msgid "Slime Blue"
+msgstr "Bleu Slime"
+
+msgctxt "game_options"
+msgid "TI-83"
+msgstr "TI-83"
+
+msgctxt "game_options"
+msgid "Travel Wood"
+msgstr "Bois de voyage"
+
+msgctxt "game_options"
+msgid "Virtual Boy"
+msgstr "Virtual Boy"
+
+msgctxt "game_options"
+msgid "TV-Link"
+msgstr "TV-Link"
+
+msgctxt "game_options"
+msgid "TV-Link Inverted"
+msgstr "TV-Link inversé"
+
+msgctxt "game_options"
+msgid "Type of Electron to emulate, default to Electron 64."
+msgstr "Modèle d'Electron à émuler, par défaut Electron 64."
+
+msgctxt "game_options"
+msgid "ELECTRON 64 (default)"
+msgstr "ELECTRON 64 (par défaut)"
+
+msgctxt "game_options"
+msgid "MOUSE DRIVES PADDLE 1"
+msgstr "LA SOURIS PILOTE LE PADDLE 1"
+
+msgctxt "game_options"
+msgid "Use the mouse as the paddle of player 1 (Pong, Breakout...)."
+msgstr "Utilise la souris comme paddle du joueur 1 (Pong, Breakout...)."
+
+msgctxt "game_options"
+msgid "STICK SETS PADDLE POSITION"
+msgstr "LE STICK DONNE LA POSITION DU PADDLE"
+
+msgctxt "game_options"
+msgid "The position of the left stick gives the position of the paddle, like the knob of the cabinet. Off: the stick moves the paddle."
+msgstr "La position du stick gauche donne celle du paddle, comme le bouton de la borne. Désactivé : le stick déplace le paddle."
+
+msgctxt "game_options"
+msgid "AUTO keeps the display mode of the TeknoParrot profile: TeknoParrot default, or the mode chosen in TeknoParrotUI."
+msgstr "AUTO garde le mode d'affichage du profil TeknoParrot : celui prévu par TeknoParrot, ou celui choisi dans TeknoParrotUI."
+
+msgctxt "game_options"
+msgid "GAMEPAD AS KEYBOARD"
+msgstr "MANETTE COMME CLAVIER"
+
+msgctxt "game_options"
+msgid "Controller buttons sent as the usual keys of Flash games: D-pad = arrows, SOUTH = Space, EAST = X, WEST = Z, NORTH = C, START = Enter. Turn off if pad2key is set for the game."
+msgstr "Les boutons de la manette envoient les touches habituelles des jeux Flash : croix = flèches, SUD = Espace, EST = X, OUEST = Z, NORD = C, START = Entrée. Désactivez si pad2key est réglé pour le jeu."
+
+msgctxt "game_options"
+msgid "AUTO (QUALITY)"
+msgstr "AUTO (QUALITÉ)"
+
+msgctxt "game_options"
+msgid "1.5X"
+msgstr "1.5X"
+
+msgctxt "game_options"
+msgid "1.67X"
+msgstr "1.67X"
+
+msgctxt "game_options"
+msgid "EMULATION TIMING"
+msgstr "CADENCE DE L'ÉMULATION"
+
+msgctxt "game_options"
+msgid "Auto (HLE uncapped) is the intended mode. HLE paced holds the console's speed. LLE is exact device timing, but much slower."
+msgstr "Auto (HLE non bridé) est le mode prévu. HLE cadencé garde la vitesse de la console. LLE reproduit exactement le timing des composants, mais est beaucoup plus lent."
+
+msgctxt "game_options"
+msgid "HLE PACED (CONSOLE SPEED)"
+msgstr "HLE CADENCÉ (VITESSE DE LA CONSOLE)"
+
+msgctxt "game_options"
+msgid "LLE (ACCURATE, SLOWER)"
+msgstr "LLE (PRÉCIS, PLUS LENT)"
+
+msgctxt "game_options"
+msgid "The console's region and TV standard. Auto follows the game disc. A game from another region can refuse to start."
+msgstr "Région et norme TV de la console. Auto suit le disque du jeu. Un jeu d'une autre région peut refuser de démarrer."
+
+msgctxt "game_options"
+msgid "GAME DISC LOADING"
+msgstr "CHARGEMENT DU DISQUE DE JEU"
+
+msgctxt "game_options"
+msgid "How the game disc reaches memory. Auto: in the background if the disc is under a quarter of the PC's memory, otherwise read ahead."
+msgstr "Façon dont le disque du jeu est chargé en mémoire. Auto : en arrière-plan si le disque fait moins d'un quart de la mémoire du PC, sinon lecture anticipée."
+
+msgctxt "game_options"
+msgid "INTO MEMORY, IN THE BACKGROUND"
+msgstr "EN MÉMOIRE, EN ARRIÈRE-PLAN"
+
+msgctxt "game_options"
+msgid "INTO MEMORY, BEFORE STARTING"
+msgstr "EN MÉMOIRE, AVANT LE DÉMARRAGE"
+
+msgctxt "game_options"
+msgid "READ AHEAD (SYSTEM CACHE)"
+msgstr "LECTURE ANTICIPÉE (CACHE SYSTÈME)"
+
+msgctxt "game_options"
+msgid "READ AS NEEDED (MINIMAL MEMORY)"
+msgstr "LECTURE À LA DEMANDE (MÉMOIRE MINIMALE)"
+
+msgctxt "game_options"
+msgid "The console's video setting. Auto: widescreen for the games known to support it."
+msgstr "Réglage vidéo de la console. Auto : écran large pour les jeux connus pour le gérer."
+
+msgctxt "game_options"
+msgid "NORMAL (4:3)"
+msgstr "NORMAL (4:3)"
+
+msgctxt "game_options"
+msgid "LETTERBOX"
+msgstr "LETTERBOX"
+
+msgctxt "game_options"
+msgid "Smoother edges, at 4 or 16 times the GPU work."
+msgstr "Contours plus lisses, pour 4 ou 16 fois plus de travail du GPU."
+
+msgctxt "game_options"
+msgid "4X (2X2)"
+msgstr "4X (2X2)"
+
+msgctxt "game_options"
+msgid "16X (4X4)"
+msgstr "16X (4X4)"
+
+msgctxt "game_options"
+msgid "ACCURATE RENDERING"
+msgstr "RENDU PRÉCIS"
+
+msgctxt "game_options"
+msgid "Exact shader arithmetic: effects drawn in several passes keep their colours, no stray colour lines above 1x. About 10% more GPU time."
+msgstr "Calculs exacts des shaders : les effets dessinés en plusieurs passes gardent leurs couleurs, sans liseré de couleur au-dessus de 1x. Environ 10 % de temps GPU en plus."
+
+msgctxt "game_options"
+msgid "SYMPHONY (FASTER, BUILT-IN REVERB)"
+msgstr "SYMPHONY (PLUS RAPIDE, RÉVERBÉRATION INTÉGRÉE)"
+
+msgctxt "game_options"
+msgid "OFF (FASTER, NO EFFECTS)"
+msgstr "DÉSACTIVÉ (PLUS RAPIDE, SANS EFFETS)"
+
+msgctxt "game_options"
+msgid "ON, SYMPHONY ON LOW-POWER PC"
+msgstr "ACTIVÉ, SYMPHONY SUR PC PEU PUISSANT"
+
+msgctxt "game_options"
+msgid "Experimental. Renders VDP1 and VDP2 on the GPU for much better performance. DirectX 12 only."
+msgstr "Expérimental. Rendu des VDP1 et VDP2 par le GPU, bien plus rapide. DirectX 12 uniquement."
+
+msgctxt "game_options"
+msgid "BOARD REGION"
+msgstr "RÉGION DE LA CARTE"
+
+msgctxt "game_options"
+msgid "Region stored in the Chihiro board. Some games show their text in English on a USA or Export board."
+msgstr "Région enregistrée dans la carte Chihiro. Certains jeux affichent leurs textes en anglais sur une carte USA ou Export."
