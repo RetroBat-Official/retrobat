@@ -1,4 +1,4 @@
-# AnyBOR 0.3.5 engine profiles (core option labels), one per line.
+# AnyBOR 0.3.138 engine profiles (core option labels), one per line.
 # Used to translate "[XXXX]" file name build tags. Regenerate when updating the core.
 v3.0 3020-dev
 v3.0 3057
@@ -356,3 +356,7 @@ v4.0 7612-dev
 v4.0 7735
 v4.0 8020-dev
 v4.0 8023-dev
+v4.0 8023-ncc-dev
+v4.0 8025-dev
+v4.0 8028-dev
+v4.0 8028-fab
