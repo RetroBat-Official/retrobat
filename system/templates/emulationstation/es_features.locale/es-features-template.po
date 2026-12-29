@@ -35482,7 +35482,192 @@ msgstr ""
 
 # anybor / CONTROLS
 msgctxt "game_options"
-msgid "L2, R2, L3 and R3 perform the special moves of the current character, when the game lists them. On by default."
+msgid "L3 and R3 perform the first and second special moves of the current character, when the game lists them. On by default."
+msgstr ""
+
+# anybor / CONTROLS
+msgctxt "game_options"
+msgid "Force vibration on or off. Auto follows the game's own vibration setting."
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "DIP SWITCHES"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "Play as a game console (default) or as a coin-operated arcade machine."
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "GAME CONSOLE"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "ARCADE MACHINE"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "COINS PER CREDIT"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "Price of a credit in arcade machine mode. 1 by default."
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "ALLOW INSERTING COINS"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "Add credits with Select during play in game console mode. Off by default."
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "COIN SLOTS"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "Share one credit pool or give each player their own."
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "INDIVIDUAL"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "UNLOCK ALL SECRETS"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "Unlock modes and characters without changing the saved game. Off by default."
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "LIVES"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "Lives each player starts with. Auto keeps the value of the game."
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "CREDITS"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "Continues per game mode in game console mode. Auto keeps the value of the game."
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "INFINITE (FREE PLAY)"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "HEALTH"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "The game's health cheat."
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "ENERGY"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "The game's energy cheat, where the engine has it."
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "IMPLACABLE MARCH"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "Scroll forward without clearing the enemies."
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "MULTIHIT GLITCH"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "Attacks can hit the same target repeatedly."
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "TOUCH OF DEATH"
+msgstr ""
+
+# anybor / DIP SWITCHES
+msgctxt "game_options"
+msgid "Player attacks take all of the target's health."
+msgstr ""
+
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "ZIP LOADING MODE"
+msgstr ""
+
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "Read uncompressed ZIP content in place (default) or always extract it to the cache."
+msgstr ""
+
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "READ IN PLACE"
+msgstr ""
+
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "ALWAYS EXTRACT"
+msgstr ""
+
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "SCREENSHOT KEY SAVES IMAGES"
+msgstr ""
+
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "R2 saves an image to the game ScreenShots folder. Off by default."
+msgstr ""
+
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "ENGINE LOG FILES"
+msgstr ""
+
+# anybor / EMULATION
+msgctxt "game_options"
+msgid "Write the engine logs to the game Logs folder. On by default."
 msgstr ""
 
 # global / CONTROLS
