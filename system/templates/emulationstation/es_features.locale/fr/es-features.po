@@ -1130,8 +1130,8 @@ msgid "AUTOCONFIGURE EMULATOR"
 msgstr "AUTOCONFIGURATION DE L'ÉMULATEUR"
 
 msgctxt "game_options"
-msgid "Force emulator in fullscreen even if RetroBat is windowed"
-msgstr "Forcer l'émulateur en plein écran même si RetroBat est fenêtré."
+msgid "AUTO follows the RetroBat display mode. ON forces fullscreen, OFF runs standalone emulators in a window."
+msgstr "AUTO suit le mode d'affichage de RetroBat. OUI force le plein écran, NON lance les émulateurs autonomes en fenêtré."
 
 msgctxt "game_options"
 msgid "Place custom 'crosshair.png' file in 'cross' subfolder of the emulator."
