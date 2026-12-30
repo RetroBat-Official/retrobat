@@ -26628,8 +26628,156 @@ msgid "SPECIAL MOVE MACROS"
 msgstr "MACROS DES COUPS SPÉCIAUX"
 
 msgctxt "game_options"
-msgid "L2, R2, L3 and R3 perform the special moves of the current character, when the game lists them. On by default."
-msgstr "L2, R2, L3 et R3 exécutent les coups spéciaux du personnage, quand le jeu les décrit. Activé par défaut."
+msgid "L3 and R3 perform the first and second special moves of the current character, when the game lists them. On by default."
+msgstr "L3 et R3 exécutent le premier et le deuxième coup spécial du personnage, quand le jeu les décrit. Activé par défaut."
+
+msgctxt "game_options"
+msgid "Force vibration on or off. Auto follows the game's own vibration setting."
+msgstr "Force les vibrations ou les coupe. Auto suit le réglage de vibration du jeu."
+
+msgctxt "game_options"
+msgid "DIP SWITCHES"
+msgstr "DIP SWITCHES"
+
+msgctxt "game_options"
+msgid "Play as a game console (default) or as a coin-operated arcade machine."
+msgstr "Jouer comme sur une console (par défaut) ou comme sur une borne d'arcade à pièces."
+
+msgctxt "game_options"
+msgid "GAME CONSOLE"
+msgstr "CONSOLE DE JEU"
+
+msgctxt "game_options"
+msgid "ARCADE MACHINE"
+msgstr "BORNE D'ARCADE"
+
+msgctxt "game_options"
+msgid "COINS PER CREDIT"
+msgstr "PIÈCES PAR CRÉDIT"
+
+msgctxt "game_options"
+msgid "Price of a credit in arcade machine mode. 1 by default."
+msgstr "Prix d'un crédit en mode borne d'arcade. 1 par défaut."
+
+msgctxt "game_options"
+msgid "ALLOW INSERTING COINS"
+msgstr "AUTORISER L'INSERTION DE PIÈCES"
+
+msgctxt "game_options"
+msgid "Add credits with Select during play in game console mode. Off by default."
+msgstr "Ajouter des crédits avec SELECT en cours de partie, en mode console. Désactivé par défaut."
+
+msgctxt "game_options"
+msgid "COIN SLOTS"
+msgstr "MONNAYEURS"
+
+msgctxt "game_options"
+msgid "Share one credit pool or give each player their own."
+msgstr "Un seul stock de crédits pour tous les joueurs, ou un par joueur."
+
+msgctxt "game_options"
+msgid "INDIVIDUAL"
+msgstr "INDIVIDUEL"
+
+msgctxt "game_options"
+msgid "UNLOCK ALL SECRETS"
+msgstr "DÉBLOQUER TOUS LES SECRETS"
+
+msgctxt "game_options"
+msgid "Unlock modes and characters without changing the saved game. Off by default."
+msgstr "Débloque les modes et les personnages sans modifier la sauvegarde du jeu. Désactivé par défaut."
+
+msgctxt "game_options"
+msgid "LIVES"
+msgstr "VIES"
+
+msgctxt "game_options"
+msgid "Lives each player starts with. Auto keeps the value of the game."
+msgstr "Nombre de vies de chaque joueur au départ. Auto garde la valeur du jeu."
+
+msgctxt "game_options"
+msgid "CREDITS"
+msgstr "CRÉDITS"
+
+msgctxt "game_options"
+msgid "Continues per game mode in game console mode. Auto keeps the value of the game."
+msgstr "Nombre de continues par mode de jeu, en mode console. Auto garde la valeur du jeu."
+
+msgctxt "game_options"
+msgid "INFINITE (FREE PLAY)"
+msgstr "ILLIMITÉS (JEU GRATUIT)"
+
+msgctxt "game_options"
+msgid "HEALTH"
+msgstr "SANTÉ"
+
+msgctxt "game_options"
+msgid "The game's health cheat."
+msgstr "Code de triche du jeu pour la santé."
+
+msgctxt "game_options"
+msgid "ENERGY"
+msgstr "ÉNERGIE"
+
+msgctxt "game_options"
+msgid "The game's energy cheat, where the engine has it."
+msgstr "Code de triche du jeu pour l'énergie, quand le moteur le propose."
+
+msgctxt "game_options"
+msgid "IMPLACABLE MARCH"
+msgstr "AVANCÉE IMPLACABLE"
+
+msgctxt "game_options"
+msgid "Scroll forward without clearing the enemies."
+msgstr "Avancer dans le niveau sans éliminer les ennemis."
+
+msgctxt "game_options"
+msgid "MULTIHIT GLITCH"
+msgstr "BUG DES COUPS MULTIPLES"
+
+msgctxt "game_options"
+msgid "Attacks can hit the same target repeatedly."
+msgstr "Les attaques peuvent toucher plusieurs fois la même cible."
+
+msgctxt "game_options"
+msgid "TOUCH OF DEATH"
+msgstr "COUP FATAL"
+
+msgctxt "game_options"
+msgid "Player attacks take all of the target's health."
+msgstr "Les attaques du joueur retirent toute la santé de la cible."
+
+msgctxt "game_options"
+msgid "ZIP LOADING MODE"
+msgstr "CHARGEMENT DES ZIP"
+
+msgctxt "game_options"
+msgid "Read uncompressed ZIP content in place (default) or always extract it to the cache."
+msgstr "Lire le contenu non compressé directement dans le ZIP (par défaut) ou toujours l'extraire dans le cache."
+
+msgctxt "game_options"
+msgid "READ IN PLACE"
+msgstr "LECTURE DIRECTE"
+
+msgctxt "game_options"
+msgid "ALWAYS EXTRACT"
+msgstr "TOUJOURS EXTRAIRE"
+
+msgctxt "game_options"
+msgid "SCREENSHOT KEY SAVES IMAGES"
+msgstr "LA TOUCHE DE CAPTURE ENREGISTRE DES IMAGES"
+
+msgctxt "game_options"
+msgid "R2 saves an image to the game ScreenShots folder. Off by default."
+msgstr "R2 enregistre une image dans le dossier ScreenShots du jeu. Désactivé par défaut."
+
+msgctxt "game_options"
+msgid "ENGINE LOG FILES"
+msgstr "FICHIERS JOURNAUX DU MOTEUR"
+
+msgctxt "game_options"
+msgid "Write the engine logs to the game Logs folder. On by default."
+msgstr "Écrit les journaux du moteur dans le dossier Logs du jeu. Activé par défaut."
 
 msgctxt "game_options"
 msgid "ROM CRC VERIFICATION"
@@ -30218,3 +30366,11 @@ msgstr "RÉGION DE LA CARTE"
 msgctxt "game_options"
 msgid "Region stored in the Chihiro board. Some games show their text in English on a USA or Export board."
 msgstr "Région enregistrée dans la carte Chihiro. Certains jeux affichent leurs textes en anglais sur une carte USA ou Export."
+
+msgctxt "game_options"
+msgid "INTERNET (WITHOUT RYULDN)"
+msgstr "INTERNET (SANS RYULDN)"
+
+msgctxt "game_options"
+msgid "LOCAL and INTERNET use RyuLDN (local wireless play). Use INTERNET (WITHOUT RYULDN) for custom online services."
+msgstr "LOCAL et INTERNET utilisent RyuLDN (jeu local sans fil). Choisir INTERNET (SANS RYULDN) pour les services en ligne personnalisés."
