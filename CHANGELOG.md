@@ -15,7 +15,7 @@
 - Bump RPCS3 to 0.0.44-20685
 - Bump vita3k to 4517
 - Bump xbased to 1.2.29
-- Bump libretro-anybor
+- Bump libretro-anybor to 0.3.138
 - Bump libretro-supermodel
 - Add libretro-pom2 for appleII
 - Add AMSTRAD PCW system with lr-zesarpcw
