@@ -34582,7 +34582,7 @@ msgstr ""
 
 # global
 msgctxt "game_options"
-msgid "Force emulator in fullscreen even if RetroBat is windowed"
+msgid "AUTO follows the RetroBat display mode. ON forces fullscreen, OFF runs standalone emulators in a window."
 msgstr ""
 
 # bennugd / EMULATION
