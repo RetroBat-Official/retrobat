@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <upgradeinfo>
   <neveroverwrite path="emulationstation\.emulationstation\es_settings.cfg"/>
+  <neveroverwrite path="emulationstation\.emulationstation\es_gamesettings.cfg"/>
   <neveroverwrite path="emulationstation\.emulationstation\es_input.cfg"/>
   <neveroverwrite path="bios\groovymame\ini\mame.ini"/>
   <neveroverwrite path="bios\groovymame\ini\ui.ini"/>
