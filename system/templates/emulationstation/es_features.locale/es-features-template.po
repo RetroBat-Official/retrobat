@@ -33082,7 +33082,7 @@ msgstr ""
 
 # bk / EMULATION
 msgctxt "game_options"
-msgid "Define model, default to BK-0010."
+msgid "Model of the emulated computer. Default: BK-0010, or BK-0010.01 + FDD for a disk image."
 msgstr ""
 
 # cap32 / EMULATION

@@ -19127,8 +19127,8 @@ msgid "Force frame limiter."
 msgstr "Force le limiteur d'images."
 
 msgctxt "game_options"
-msgid "Define model, default to BK-0010."
-msgstr "Définit le modèle, BK-0010 par défaut."
+msgid "Model of the emulated computer. Default: BK-0010, or BK-0010.01 + FDD for a disk image."
+msgstr "Modèle d'ordinateur émulé. Par défaut : BK-0010, ou BK-0010.01 + FDD pour une image disquette."
 
 msgctxt "game_options"
 msgid "Blurs adjacent pixels to simulate SDTV resolution, can be required by some games to emulate transparency."
@@ -30374,3 +30374,11 @@ msgstr "INTERNET (SANS RYULDN)"
 msgctxt "game_options"
 msgid "LOCAL and INTERNET use RyuLDN (local wireless play). Use INTERNET (WITHOUT RYULDN) for custom online services."
 msgstr "LOCAL et INTERNET utilisent RyuLDN (jeu local sans fil). Choisir INTERNET (SANS RYULDN) pour les services en ligne personnalisés."
+
+msgctxt "game_options"
+msgid "ENABLE ZEDMDHD"
+msgstr "ACTIVER ZEDMDHD"
+
+msgctxt "game_options"
+msgid "For a 256x64 ZeDMD connected by USB. Turn ENABLE ZEDMD off."
+msgstr "Pour une ZeDMD 256x64 branchée en USB. Désactivez ACTIVER ZEDMD."
