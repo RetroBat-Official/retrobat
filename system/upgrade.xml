@@ -3,6 +3,8 @@
   <neveroverwrite path="emulationstation\.emulationstation\es_settings.cfg"/>
   <neveroverwrite path="emulationstation\.emulationstation\es_gamesettings.cfg"/>
   <neveroverwrite path="emulationstation\.emulationstation\es_input.cfg"/>
+  <neveroverwrite path="emulationstation\ShaderBay.ini"/>
+  <neveroverwrite path="emulationstation\SynthBay.ini"/>
   <neveroverwrite path="bios\groovymame\ini\mame.ini"/>
   <neveroverwrite path="bios\groovymame\ini\ui.ini"/>
   <neveroverwrite path="bios\hbmame\ini\hbmame.ini"/>
