@@ -6956,11 +6956,11 @@ msgstr "ARRONDIR LES SPRITES (FIX)"
 
 msgctxt "game_options"
 msgid "ROUND SPRITE"
-msgstr "ARRONDIR LES SPRITES"
+msgstr "ARRONDIR LES COORDONNÉES DES SPRITES"
 
 msgctxt "game_options"
 msgid "Correct the sampling of 2D sprite textures when upscaling."
-msgstr "Corrige l'échantillonnage des textures des images 2D lors de la mise à l'échelle."
+msgstr "Supprime les lignes parasites sur les images 2D lors de la mise à l'échelle."
 
 msgctxt "game_options"
 msgid "HALF"
@@ -30382,3 +30382,75 @@ msgstr "ACTIVER ZEDMDHD"
 msgctxt "game_options"
 msgid "For a 256x64 ZeDMD connected by USB. Turn ENABLE ZEDMD off."
 msgstr "Pour une ZeDMD 256x64 branchée en USB. Désactivez ACTIVER ZEDMD."
+
+msgctxt "game_options"
+msgid "3 MB by default. Increase it if a game stops with an EMS or memory error. Save states get larger."
+msgstr "3 Mo par défaut. À augmenter si un jeu s'arrête sur une erreur EMS ou de mémoire. Les sauvegardes instantanées sont plus lourdes."
+
+msgctxt "game_options"
+msgid "7 MB"
+msgstr "7 Mo"
+
+msgctxt "game_options"
+msgid "11 MB"
+msgstr "11 Mo"
+
+msgctxt "game_options"
+msgid "13 MB"
+msgstr "13 Mo"
+
+msgctxt "game_options"
+msgid "32 MB"
+msgstr "32 Mo"
+
+msgctxt "game_options"
+msgid "64 MB"
+msgstr "64 Mo"
+
+msgctxt "game_options"
+msgid "120 MB"
+msgstr "120 Mo"
+
+msgctxt "game_options"
+msgid "80386 by default. Some late games need a 486 or a Pentium."
+msgstr "80386 par défaut. Certains jeux tardifs demandent un 486 ou un Pentium."
+
+msgctxt "game_options"
+msgid "10 MHz by default. Increase it if a game is slow, older games may run too fast."
+msgstr "10 MHz par défaut. À augmenter si un jeu est lent, les jeux plus anciens peuvent alors tourner trop vite."
+
+msgctxt "game_options"
+msgid "FAST MEMORY CHECK"
+msgstr "TEST MÉMOIRE RAPIDE"
+
+msgctxt "game_options"
+msgid "Shortens the memory test at startup."
+msgstr "Raccourcit le test de la mémoire au démarrage."
+
+msgctxt "game_options"
+msgid "DRIVE 2 (DEFAULT)"
+msgstr "LECTEUR 2 (PAR DÉFAUT)"
+
+msgctxt "game_options"
+msgid "DRIVE 1"
+msgstr "LECTEUR 1"
+
+msgctxt "game_options"
+msgid "PC-9801-86 by default. Change it if a game has no music or sound effects."
+msgstr "PC-9801-86 par défaut. À changer si un jeu n'a pas de musique ou d'effets sonores."
+
+msgctxt "game_options"
+msgid "Right stick by default. Press the stick for left click, hold R1 and press it for right click."
+msgstr "Stick droit par défaut. Appuyer sur le stick pour le clic gauche, maintenir R1 et appuyer dessus pour le clic droit."
+
+msgctxt "game_options"
+msgid "Layout of the emulated keyboard. Japanese by default."
+msgstr "Disposition du clavier émulé. Japonais par défaut."
+
+msgctxt "game_options"
+msgid "ENGLISH (US)"
+msgstr "ANGLAIS (US)"
+
+msgctxt "game_options"
+msgid "Opens the NP2kai menu (disks, reset, settings). L2 by default."
+msgstr "Ouvre le menu de NP2kai (disquettes, redémarrage, réglages). L2 par défaut."
